@@ -1,21 +1,21 @@
 {
-  "totalItems": 2315,
-  "last24h": 5,
+  "totalItems": 2321,
+  "last24h": 9,
   "last7d": 53,
   "byCategory": {
-    "core": 340,
+    "core": 341,
     "client": 347,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 497,
+    "dns_rules": 499,
     "security": 143,
-    "ecosystem": 897,
+    "ecosystem": 900,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 426
+      "count": 428
     },
     {
       "project": "mihomo",
@@ -27,7 +27,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 213
+      "count": 214
     },
     {
       "project": "meta-rules-dat",
@@ -35,11 +35,11 @@
     },
     {
       "project": "Sub-Store",
-      "count": 202
+      "count": 203
     },
     {
       "project": "metacubexd",
-      "count": 104
+      "count": 105
     },
     {
       "project": "sing-box",
@@ -47,7 +47,7 @@
     },
     {
       "project": "gost",
-      "count": 58
+      "count": 59
     },
     {
       "project": "ClashMetaForAndroid",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1128
+      "count": 1134
     },
     {
       "tag": "geosite",
-      "count": 473
+      "count": 475
     },
     {
       "tag": "mihomo",
-      "count": 426
+      "count": 427
     },
     {
       "tag": "MetaCubeX",
@@ -73,7 +73,7 @@
     },
     {
       "tag": "domain-list",
-      "count": 296
+      "count": 298
     },
     {
       "tag": "ruleset",
@@ -89,11 +89,11 @@
     },
     {
       "tag": "xray-core",
-      "count": 189
+      "count": 190
     },
     {
       "tag": "clash",
-      "count": 133
+      "count": 134
     },
     {
       "tag": "sing-box",
@@ -101,11 +101,11 @@
     },
     {
       "tag": "x-ui",
-      "count": 131
+      "count": 132
     },
     {
       "tag": "panel",
-      "count": 131
+      "count": 132
     },
     {
       "tag": "Sub-Store",
@@ -136,8 +136,8 @@
       "count": 88
     }
   ],
-  "importantCount": 1146,
+  "importantCount": 1150,
   "breakingCount": 115,
   "securityCount": 197,
-  "updatedAt": "2026-11-28T07:57:18.013Z"
+  "updatedAt": "2026-11-28T15:38:57.997Z"
 }

@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1128,
-    "category": "dns_rules"
+    "count": 1134,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
-    "count": 473,
+    "count": 475,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 426,
-    "category": "dns_rules"
+    "count": 427,
+    "category": "ecosystem"
   },
   {
     "tag": "MetaCubeX",
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 296,
+    "count": 298,
     "category": "dns_rules"
   },
   {
@@ -41,12 +41,12 @@
   },
   {
     "tag": "xray-core",
-    "count": 189,
+    "count": 190,
     "category": "security"
   },
   {
     "tag": "clash",
-    "count": 133,
+    "count": 134,
     "category": "ecosystem"
   },
   {
@@ -56,12 +56,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 131,
+    "count": 132,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 131,
+    "count": 132,
     "category": "security"
   },
   {
@@ -100,18 +100,18 @@
     "category": "ecosystem"
   },
   {
-    "tag": "Loyalsoldier",
+    "tag": "sub-store",
     "count": 86,
     "category": "ecosystem"
   },
   {
-    "tag": "sub-store",
-    "count": 85,
+    "tag": "subscription",
+    "count": 86,
     "category": "ecosystem"
   },
   {
-    "tag": "subscription",
-    "count": 85,
+    "tag": "Loyalsoldier",
+    "count": 86,
     "category": "ecosystem"
   },
   {
@@ -136,8 +136,8 @@
   },
   {
     "tag": "hysteria2",
-    "count": 74,
-    "category": "core"
+    "count": 75,
+    "category": "ecosystem"
   },
   {
     "tag": "网络代理",
@@ -275,6 +275,11 @@
     "category": "core"
   },
   {
+    "tag": "gost",
+    "count": 32,
+    "category": "core"
+  },
+  {
     "tag": "sudoku",
     "count": 32,
     "category": "security"
@@ -303,11 +308,6 @@
     "tag": "transparent-proxy",
     "count": 31,
     "category": "client"
-  },
-  {
-    "tag": "gost",
-    "count": 31,
-    "category": "core"
   },
   {
     "tag": "Tailscale",
@@ -350,6 +350,11 @@
     "category": "protocol"
   },
   {
+    "tag": "tunnel",
+    "count": 23,
+    "category": "core"
+  },
+  {
     "tag": "script",
     "count": 23,
     "category": "ecosystem"
@@ -373,11 +378,6 @@
     "tag": "luci",
     "count": 22,
     "category": "router"
-  },
-  {
-    "tag": "tunnel",
-    "count": 22,
-    "category": "core"
   },
   {
     "tag": "用户界面",
@@ -410,6 +410,11 @@
     "category": "core"
   },
   {
+    "tag": "dashboard",
+    "count": 19,
+    "category": "ecosystem"
+  },
+  {
     "tag": "ssrplus",
     "count": 19,
     "category": "router"
@@ -422,11 +427,6 @@
   {
     "tag": "CHACHA20-POLY1305",
     "count": 19,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "dashboard",
-    "count": 18,
     "category": "ecosystem"
   },
   {
