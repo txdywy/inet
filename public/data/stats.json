@@ -1,25 +1,25 @@
 {
-  "totalItems": 2323,
-  "last24h": 10,
-  "last7d": 54,
+  "totalItems": 2328,
+  "last24h": 11,
+  "last7d": 56,
   "byCategory": {
-    "core": 341,
+    "core": 342,
     "client": 347,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 500,
+    "dns_rules": 503,
     "security": 143,
-    "ecosystem": 901,
+    "ecosystem": 902,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 428
+      "count": 430
     },
     {
       "project": "mihomo",
-      "count": 245
+      "count": 246
     },
     {
       "project": "v2ray-rules-dat",
@@ -31,11 +31,11 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 209
+      "count": 210
     },
     {
       "project": "Sub-Store",
-      "count": 204
+      "count": 205
     },
     {
       "project": "metacubexd",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1136
+      "count": 1141
     },
     {
       "tag": "geosite",
-      "count": 476
+      "count": 479
     },
     {
       "tag": "mihomo",
-      "count": 427
+      "count": 429
     },
     {
       "tag": "MetaCubeX",
@@ -73,15 +73,15 @@
     },
     {
       "tag": "domain-list",
-      "count": 298
+      "count": 300
     },
     {
       "tag": "ruleset",
-      "count": 246
+      "count": 247
     },
     {
       "tag": "geoip",
-      "count": 246
+      "count": 247
     },
     {
       "tag": "v2fly",
@@ -93,7 +93,7 @@
     },
     {
       "tag": "clash",
-      "count": 134
+      "count": 135
     },
     {
       "tag": "sing-box",
@@ -121,7 +121,7 @@
     },
     {
       "tag": "xhttp",
-      "count": 101
+      "count": 103
     },
     {
       "tag": "v2ray",
@@ -129,15 +129,15 @@
     },
     {
       "tag": "meta",
-      "count": 98
+      "count": 99
     },
     {
-      "tag": "meta-rules-dat",
+      "tag": "sub-store",
       "count": 88
     }
   ],
-  "importantCount": 1152,
+  "importantCount": 1156,
   "breakingCount": 115,
   "securityCount": 197,
-  "updatedAt": "2026-11-28T23:38:41.009Z"
+  "updatedAt": "2026-11-29T07:36:45.309Z"
 }
