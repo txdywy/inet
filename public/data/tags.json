@@ -1,7 +1,7 @@
 [
   {
     "tag": "release",
-    "count": 1141,
+    "count": 1143,
     "category": "ecosystem"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 190,
+    "count": 191,
     "category": "security"
   },
   {
@@ -50,19 +50,19 @@
     "category": "ecosystem"
   },
   {
-    "tag": "sing-box",
-    "count": 132,
-    "category": "core"
-  },
-  {
     "tag": "x-ui",
-    "count": 132,
+    "count": 133,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 132,
+    "count": 133,
     "category": "security"
+  },
+  {
+    "tag": "sing-box",
+    "count": 132,
+    "category": "core"
   },
   {
     "tag": "Sub-Store",
@@ -76,8 +76,8 @@
   },
   {
     "tag": "vless",
-    "count": 105,
-    "category": "core"
+    "count": 106,
+    "category": "ecosystem"
   },
   {
     "tag": "xhttp",
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 88,
+    "count": 89,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 88,
+    "count": 89,
     "category": "ecosystem"
   },
   {
@@ -495,6 +495,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "grpc",
+    "count": 15,
+    "category": "ecosystem"
+  },
+  {
     "tag": "warp",
     "count": 15,
     "category": "security"
@@ -523,11 +528,6 @@
     "tag": "v2ray-core",
     "count": 14,
     "category": "core"
-  },
-  {
-    "tag": "grpc",
-    "count": 14,
-    "category": "security"
   },
   {
     "tag": "v2rayA",

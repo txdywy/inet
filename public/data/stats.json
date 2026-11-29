@@ -1,7 +1,7 @@
 {
-  "totalItems": 2328,
-  "last24h": 11,
-  "last7d": 56,
+  "totalItems": 2330,
+  "last24h": 7,
+  "last7d": 53,
   "byCategory": {
     "core": 342,
     "client": 347,
@@ -9,7 +9,7 @@
     "protocol": 57,
     "dns_rules": 503,
     "security": 143,
-    "ecosystem": 902,
+    "ecosystem": 904,
     "trend": 0
   },
   "topProjects": [
@@ -27,7 +27,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 214
+      "count": 215
     },
     {
       "project": "meta-rules-dat",
@@ -35,7 +35,7 @@
     },
     {
       "project": "Sub-Store",
-      "count": 205
+      "count": 206
     },
     {
       "project": "metacubexd",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1141
+      "count": 1143
     },
     {
       "tag": "geosite",
@@ -89,22 +89,22 @@
     },
     {
       "tag": "xray-core",
-      "count": 190
+      "count": 191
     },
     {
       "tag": "clash",
       "count": 135
     },
     {
-      "tag": "sing-box",
-      "count": 132
-    },
-    {
       "tag": "x-ui",
-      "count": 132
+      "count": 133
     },
     {
       "tag": "panel",
+      "count": 133
+    },
+    {
+      "tag": "sing-box",
       "count": 132
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "tag": "vless",
-      "count": 105
+      "count": 106
     },
     {
       "tag": "xhttp",
@@ -133,11 +133,11 @@
     },
     {
       "tag": "sub-store",
-      "count": 88
+      "count": 89
     }
   ],
-  "importantCount": 1156,
+  "importantCount": 1158,
   "breakingCount": 115,
   "securityCount": 197,
-  "updatedAt": "2026-11-29T07:36:45.309Z"
+  "updatedAt": "2026-11-29T15:40:21.321Z"
 }
