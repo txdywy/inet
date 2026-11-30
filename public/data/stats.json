@@ -1,5 +1,5 @@
 {
-  "totalItems": 2332,
+  "totalItems": 2333,
   "last24h": 7,
   "last7d": 54,
   "byCategory": {
@@ -7,7 +7,7 @@
     "client": 347,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 503,
+    "dns_rules": 504,
     "security": 144,
     "ecosystem": 905,
     "trend": 0
@@ -22,12 +22,12 @@
       "count": 246
     },
     {
-      "project": "3x-ui",
+      "project": "v2ray-rules-dat",
       "count": 217
     },
     {
-      "project": "v2ray-rules-dat",
-      "count": 216
+      "project": "3x-ui",
+      "count": 217
     },
     {
       "project": "meta-rules-dat",
@@ -57,11 +57,11 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1145
+      "count": 1146
     },
     {
       "tag": "geosite",
-      "count": 479
+      "count": 480
     },
     {
       "tag": "mihomo",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 247
+      "count": 248
     },
     {
       "tag": "geoip",
-      "count": 247
+      "count": 248
     },
     {
       "tag": "v2fly",
@@ -136,8 +136,8 @@
       "count": 89
     }
   ],
-  "importantCount": 1159,
+  "importantCount": 1160,
   "breakingCount": 116,
   "securityCount": 198,
-  "updatedAt": "2026-11-29T20:37:50.014Z"
+  "updatedAt": "2026-11-30T00:06:24.471Z"
 }

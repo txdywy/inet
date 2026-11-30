@@ -1,5 +1,41 @@
 [
   {
+    "id": "66a09a91dae6525b",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202611292204",
+    "summary": "Released on 202611292204",
+    "rawTitle": "Released on 202611292204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202611292204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202611292204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-11-29T22:04:51Z",
+    "fetchedAt": "2026-11-30T00:06:22.064Z",
+    "firstSeenAt": "2026-11-30T00:06:24.029Z",
+    "updatedAt": "2026-11-30T00:06:24.029Z",
+    "hash": "66a09a91dae6525b"
+  },
+  {
     "id": "d4dc9355143d737e",
     "title": "MHSanaei/3x-ui v3.12.0",
     "summary": "v3.12.0",

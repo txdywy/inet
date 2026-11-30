@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1145,
-    "category": "security"
+    "count": 1146,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 479,
+    "count": 480,
     "category": "dns_rules"
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 247,
+    "count": 248,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 247,
+    "count": 248,
     "category": "dns_rules"
   },
   {
