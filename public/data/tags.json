@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1148,
-    "category": "dns_rules"
+    "count": 1155,
+    "category": "security"
   },
   {
     "tag": "geosite",
-    "count": 482,
+    "count": 485,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 430,
+    "count": 431,
     "category": "dns_rules"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 301,
+    "count": 304,
     "category": "dns_rules"
   },
   {
@@ -41,22 +41,22 @@
   },
   {
     "tag": "xray-core",
-    "count": 193,
+    "count": 194,
     "category": "security"
   },
   {
     "tag": "x-ui",
-    "count": 135,
+    "count": 136,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 135,
+    "count": 136,
     "category": "security"
   },
   {
     "tag": "clash",
-    "count": 135,
+    "count": 136,
     "category": "ecosystem"
   },
   {
@@ -76,23 +76,23 @@
   },
   {
     "tag": "vless",
-    "count": 107,
+    "count": 108,
     "category": "security"
   },
   {
     "tag": "xhttp",
-    "count": 104,
+    "count": 106,
+    "category": "security"
+  },
+  {
+    "tag": "meta",
+    "count": 100,
     "category": "security"
   },
   {
     "tag": "v2ray",
     "count": 100,
     "category": "ecosystem"
-  },
-  {
-    "tag": "meta",
-    "count": 99,
-    "category": "security"
   },
   {
     "tag": "sub-store",
@@ -126,7 +126,7 @@
   },
   {
     "tag": "ech",
-    "count": 80,
+    "count": 81,
     "category": "security"
   },
   {
@@ -205,6 +205,11 @@
     "category": "core"
   },
   {
+    "tag": "snell",
+    "count": 40,
+    "category": "ecosystem"
+  },
+  {
     "tag": "hiddify",
     "count": 40,
     "category": "client"
@@ -215,14 +220,14 @@
     "category": "client"
   },
   {
-    "tag": "snell",
-    "count": 39,
-    "category": "ecosystem"
-  },
-  {
     "tag": "openwrt",
     "count": 39,
     "category": "router"
+  },
+  {
+    "tag": "reality",
+    "count": 38,
+    "category": "security"
   },
   {
     "tag": "Linux",
@@ -233,11 +238,6 @@
     "tag": "Windows",
     "count": 38,
     "category": "client"
-  },
-  {
-    "tag": "reality",
-    "count": 37,
-    "category": "security"
   },
   {
     "tag": "naiveproxy",
@@ -255,6 +255,11 @@
     "category": "security"
   },
   {
+    "tag": "gost",
+    "count": 34,
+    "category": "core"
+  },
+  {
     "tag": "WireGuard",
     "count": 34,
     "category": "core"
@@ -263,11 +268,6 @@
     "tag": "ClashMetaForAndroid",
     "count": 34,
     "category": "client"
-  },
-  {
-    "tag": "gost",
-    "count": 33,
-    "category": "core"
   },
   {
     "tag": "Snell",
@@ -280,6 +280,11 @@
     "category": "core"
   },
   {
+    "tag": "v2ray-agent",
+    "count": 32,
+    "category": "security"
+  },
+  {
     "tag": "sudoku",
     "count": 32,
     "category": "security"
@@ -287,11 +292,6 @@
   {
     "tag": "自动构建",
     "count": 32,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "v2ray-agent",
-    "count": 31,
     "category": "ecosystem"
   },
   {
@@ -345,6 +345,16 @@
     "category": "ecosystem"
   },
   {
+    "tag": "script",
+    "count": 24,
+    "category": "security"
+  },
+  {
+    "tag": "vps",
+    "count": 24,
+    "category": "security"
+  },
+  {
     "tag": "HTTP/2",
     "count": 24,
     "category": "protocol"
@@ -353,16 +363,6 @@
     "tag": "tunnel",
     "count": 23,
     "category": "core"
-  },
-  {
-    "tag": "script",
-    "count": 23,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "vps",
-    "count": 23,
-    "category": "ecosystem"
   },
   {
     "tag": "依赖更新",
@@ -470,6 +470,11 @@
     "category": "client"
   },
   {
+    "tag": "warp",
+    "count": 16,
+    "category": "security"
+  },
+  {
     "tag": "mosdns",
     "count": 16,
     "category": "router"
@@ -495,14 +500,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "v2ray-core",
+    "count": 15,
+    "category": "security"
+  },
+  {
     "tag": "grpc",
     "count": 15,
     "category": "ecosystem"
-  },
-  {
-    "tag": "warp",
-    "count": 15,
-    "category": "security"
   },
   {
     "tag": "v2rayn",
@@ -523,11 +528,6 @@
     "tag": "网络规则",
     "count": 15,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2ray-core",
-    "count": 14,
-    "category": "core"
   },
   {
     "tag": "v2rayA",
