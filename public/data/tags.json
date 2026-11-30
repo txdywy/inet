@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1146,
+    "count": 1148,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 480,
+    "count": 482,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 429,
+    "count": 430,
     "category": "dns_rules"
   },
   {
@@ -21,17 +21,17 @@
   },
   {
     "tag": "domain-list",
-    "count": 300,
+    "count": 301,
     "category": "dns_rules"
   },
   {
     "tag": "ruleset",
-    "count": 248,
+    "count": 249,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 248,
+    "count": 249,
     "category": "dns_rules"
   },
   {

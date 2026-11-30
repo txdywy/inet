@@ -1,5 +1,77 @@
 [
   {
+    "id": "0cd87ab164b1435e",
+    "title": "MetaCubeX/meta-rules-dat Release 2026-11-30 11:36",
+    "summary": "Release 2026-11-30 11:36",
+    "rawTitle": "Release 2026-11-30 11:36",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/meta-rules-dat",
+    "sourceUrl": "https://github.com/MetaCubeX/meta-rules-dat/releases/tag/latest",
+    "project": "meta-rules-dat",
+    "repo": "MetaCubeX/meta-rules-dat",
+    "slug": "meta-rules-dat",
+    "version": "latest",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "mihomo",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-11-30T03:38:50Z",
+    "fetchedAt": "2026-11-30T08:34:49.653Z",
+    "firstSeenAt": "2026-11-30T08:34:51.888Z",
+    "updatedAt": "2026-11-30T08:34:51.888Z",
+    "hash": "0cd87ab164b1435e"
+  },
+  {
+    "id": "77eb1ac5dede691f",
+    "title": "v2fly/domain-list-community 20261130013709",
+    "summary": "20261130013709",
+    "rawTitle": "20261130013709",
+    "rawBody": "## What's Changed\n* category-flight-simulator: add flightfactor domains by @TripleA150 in https://github.com/v2fly/domain-list-community/pull/4337\n\n\n**Full Changelog**: https://github.com/v2fly/domain-list-community/compare/20261129021924...20261130013709",
+    "sourceType": "github_release",
+    "sourceName": "v2fly/domain-list-community",
+    "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/tag/20261130013709",
+    "project": "domain-list-community",
+    "repo": "v2fly/domain-list-community",
+    "slug": "domain-list-community",
+    "version": "20261130013709",
+    "category": "dns_rules",
+    "tags": [
+      "geosite",
+      "domain-list",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-11-30T01:37:18Z",
+    "fetchedAt": "2026-11-30T08:34:51.034Z",
+    "firstSeenAt": "2026-11-30T08:34:52.714Z",
+    "updatedAt": "2026-11-30T08:34:52.714Z",
+    "hash": "77eb1ac5dede691f"
+  },
+  {
     "id": "66a09a91dae6525b",
     "title": "Loyalsoldier/v2ray-rules-dat Released on 202611292204",
     "summary": "Released on 202611292204",
