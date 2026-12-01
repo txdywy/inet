@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1160,
+    "count": 1167,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 487,
+    "count": 490,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 432,
-    "category": "ecosystem"
+    "count": 433,
+    "category": "dns_rules"
   },
   {
     "tag": "MetaCubeX",
@@ -21,17 +21,17 @@
   },
   {
     "tag": "domain-list",
-    "count": 305,
+    "count": 307,
     "category": "dns_rules"
   },
   {
     "tag": "ruleset",
-    "count": 250,
+    "count": 251,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 250,
+    "count": 251,
     "category": "dns_rules"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "tag": "sing-box",
-    "count": 132,
+    "count": 134,
     "category": "core"
   },
   {
@@ -71,8 +71,8 @@
   },
   {
     "tag": "vless",
-    "count": 109,
-    "category": "security"
+    "count": 111,
+    "category": "core"
   },
   {
     "tag": "domain-list-community",
@@ -81,8 +81,8 @@
   },
   {
     "tag": "xhttp",
-    "count": 106,
-    "category": "security"
+    "count": 108,
+    "category": "ecosystem"
   },
   {
     "tag": "meta",
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 89,
+    "count": 90,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 89,
+    "count": 90,
     "category": "ecosystem"
   },
   {
@@ -136,8 +136,8 @@
   },
   {
     "tag": "hysteria2",
-    "count": 76,
-    "category": "security"
+    "count": 78,
+    "category": "core"
   },
   {
     "tag": "网络代理",
@@ -161,8 +161,8 @@
   },
   {
     "tag": "tuic",
-    "count": 59,
-    "category": "security"
+    "count": 61,
+    "category": "core"
   },
   {
     "tag": "开发版本",
@@ -220,14 +220,14 @@
     "category": "client"
   },
   {
+    "tag": "reality",
+    "count": 39,
+    "category": "security"
+  },
+  {
     "tag": "openwrt",
     "count": 39,
     "category": "router"
-  },
-  {
-    "tag": "reality",
-    "count": 38,
-    "category": "security"
   },
   {
     "tag": "Linux",
@@ -270,6 +270,11 @@
     "category": "client"
   },
   {
+    "tag": "v2ray-agent",
+    "count": 33,
+    "category": "security"
+  },
+  {
     "tag": "Snell",
     "count": 33,
     "category": "protocol"
@@ -278,11 +283,6 @@
     "tag": "xhttp-opts",
     "count": 33,
     "category": "core"
-  },
-  {
-    "tag": "v2ray-agent",
-    "count": 32,
-    "category": "security"
   },
   {
     "tag": "sudoku",
@@ -335,6 +335,16 @@
     "category": "dns_rules"
   },
   {
+    "tag": "script",
+    "count": 25,
+    "category": "security"
+  },
+  {
+    "tag": "vps",
+    "count": 25,
+    "category": "security"
+  },
+  {
     "tag": "dns",
     "count": 25,
     "category": "router"
@@ -343,16 +353,6 @@
     "tag": "网络工具",
     "count": 25,
     "category": "ecosystem"
-  },
-  {
-    "tag": "script",
-    "count": 24,
-    "category": "security"
-  },
-  {
-    "tag": "vps",
-    "count": 24,
-    "category": "security"
   },
   {
     "tag": "HTTP/2",
@@ -445,6 +445,11 @@
     "category": "core"
   },
   {
+    "tag": "warp",
+    "count": 17,
+    "category": "security"
+  },
+  {
     "tag": "desktop",
     "count": 17,
     "category": "client"
@@ -471,11 +476,6 @@
   },
   {
     "tag": "v2ray-core",
-    "count": 16,
-    "category": "security"
-  },
-  {
-    "tag": "warp",
     "count": 16,
     "category": "security"
   },
