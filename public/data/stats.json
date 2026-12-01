@@ -1,21 +1,21 @@
 {
-  "totalItems": 2342,
-  "last24h": 9,
-  "last7d": 55,
+  "totalItems": 2347,
+  "last24h": 10,
+  "last7d": 58,
   "byCategory": {
     "core": 343,
     "client": 347,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 509,
-    "security": 146,
-    "ecosystem": 906,
+    "dns_rules": 511,
+    "security": 147,
+    "ecosystem": 908,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 434
+      "count": 435
     },
     {
       "project": "mihomo",
@@ -23,11 +23,11 @@
     },
     {
       "project": "3x-ui",
-      "count": 218
+      "count": 219
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 217
+      "count": 218
     },
     {
       "project": "meta-rules-dat",
@@ -39,7 +39,7 @@
     },
     {
       "project": "metacubexd",
-      "count": 105
+      "count": 106
     },
     {
       "project": "sing-box",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1155
+      "count": 1160
     },
     {
       "tag": "geosite",
-      "count": 485
+      "count": 487
     },
     {
       "tag": "mihomo",
-      "count": 431
+      "count": 432
     },
     {
       "tag": "MetaCubeX",
@@ -73,15 +73,15 @@
     },
     {
       "tag": "domain-list",
-      "count": 304
+      "count": 305
     },
     {
       "tag": "ruleset",
-      "count": 249
+      "count": 250
     },
     {
       "tag": "geoip",
-      "count": 249
+      "count": 250
     },
     {
       "tag": "v2fly",
@@ -89,19 +89,19 @@
     },
     {
       "tag": "xray-core",
-      "count": 194
-    },
-    {
-      "tag": "x-ui",
-      "count": 136
-    },
-    {
-      "tag": "panel",
-      "count": 136
+      "count": 195
     },
     {
       "tag": "clash",
-      "count": 136
+      "count": 137
+    },
+    {
+      "tag": "x-ui",
+      "count": 137
+    },
+    {
+      "tag": "panel",
+      "count": 137
     },
     {
       "tag": "sing-box",
@@ -112,12 +112,12 @@
       "count": 117
     },
     {
-      "tag": "domain-list-community",
+      "tag": "vless",
       "count": 109
     },
     {
-      "tag": "vless",
-      "count": 108
+      "tag": "domain-list-community",
+      "count": 109
     },
     {
       "tag": "xhttp",
@@ -136,8 +136,8 @@
       "count": 89
     }
   ],
-  "importantCount": 1167,
+  "importantCount": 1171,
   "breakingCount": 117,
-  "securityCount": 200,
-  "updatedAt": "2026-11-30T19:26:09.737Z"
+  "securityCount": 201,
+  "updatedAt": "2026-12-01T02:19:44.177Z"
 }

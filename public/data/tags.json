@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1155,
-    "category": "security"
+    "count": 1160,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 485,
+    "count": 487,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 431,
-    "category": "dns_rules"
+    "count": 432,
+    "category": "ecosystem"
   },
   {
     "tag": "MetaCubeX",
@@ -21,17 +21,17 @@
   },
   {
     "tag": "domain-list",
-    "count": 304,
+    "count": 305,
     "category": "dns_rules"
   },
   {
     "tag": "ruleset",
-    "count": 249,
+    "count": 250,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 249,
+    "count": 250,
     "category": "dns_rules"
   },
   {
@@ -41,23 +41,23 @@
   },
   {
     "tag": "xray-core",
-    "count": 194,
-    "category": "security"
-  },
-  {
-    "tag": "x-ui",
-    "count": 136,
-    "category": "security"
-  },
-  {
-    "tag": "panel",
-    "count": 136,
+    "count": 195,
     "category": "security"
   },
   {
     "tag": "clash",
-    "count": 136,
+    "count": 137,
     "category": "ecosystem"
+  },
+  {
+    "tag": "x-ui",
+    "count": 137,
+    "category": "security"
+  },
+  {
+    "tag": "panel",
+    "count": 137,
+    "category": "security"
   },
   {
     "tag": "sing-box",
@@ -70,14 +70,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "vless",
+    "count": 109,
+    "category": "security"
+  },
+  {
     "tag": "domain-list-community",
     "count": 109,
     "category": "ecosystem"
-  },
-  {
-    "tag": "vless",
-    "count": 108,
-    "category": "security"
   },
   {
     "tag": "xhttp",
@@ -390,6 +390,11 @@
     "category": "core"
   },
   {
+    "tag": "dashboard",
+    "count": 20,
+    "category": "ecosystem"
+  },
+  {
     "tag": "v2rayng",
     "count": 20,
     "category": "security"
@@ -408,11 +413,6 @@
     "tag": "rematch",
     "count": 20,
     "category": "core"
-  },
-  {
-    "tag": "dashboard",
-    "count": 19,
-    "category": "ecosystem"
   },
   {
     "tag": "ssrplus",
@@ -470,6 +470,11 @@
     "category": "client"
   },
   {
+    "tag": "v2ray-core",
+    "count": 16,
+    "category": "security"
+  },
+  {
     "tag": "warp",
     "count": 16,
     "category": "security"
@@ -498,11 +503,6 @@
     "tag": "Alpha",
     "count": 16,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2ray-core",
-    "count": 15,
-    "category": "security"
   },
   {
     "tag": "grpc",
