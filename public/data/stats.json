@@ -1,7 +1,7 @@
 {
   "totalItems": 2347,
-  "last24h": 10,
-  "last7d": 58,
+  "last24h": 9,
+  "last7d": 56,
   "byCategory": {
     "core": 343,
     "client": 347,
@@ -139,5 +139,5 @@
   "importantCount": 1171,
   "breakingCount": 117,
   "securityCount": 201,
-  "updatedAt": "2026-12-01T02:19:44.177Z"
+  "updatedAt": "2026-12-01T08:30:34.057Z"
 }
