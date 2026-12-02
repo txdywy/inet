@@ -1,7 +1,7 @@
 [
   {
     "tag": "release",
-    "count": 1174,
+    "count": 1175,
     "category": "dns_rules"
   },
   {
@@ -41,17 +41,17 @@
   },
   {
     "tag": "xray-core",
-    "count": 197,
+    "count": 198,
     "category": "security"
   },
   {
     "tag": "x-ui",
-    "count": 138,
+    "count": 139,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 138,
+    "count": 139,
     "category": "security"
   },
   {
