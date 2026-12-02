@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1170,
+    "count": 1174,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 492,
+    "count": 494,
     "category": "dns_rules"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 308,
+    "count": 310,
     "category": "dns_rules"
   },
   {
@@ -41,23 +41,23 @@
   },
   {
     "tag": "xray-core",
-    "count": 195,
+    "count": 197,
+    "category": "security"
+  },
+  {
+    "tag": "x-ui",
+    "count": 138,
+    "category": "security"
+  },
+  {
+    "tag": "panel",
+    "count": 138,
     "category": "security"
   },
   {
     "tag": "clash",
     "count": 137,
     "category": "ecosystem"
-  },
-  {
-    "tag": "x-ui",
-    "count": 137,
-    "category": "security"
-  },
-  {
-    "tag": "panel",
-    "count": 137,
-    "category": "security"
   },
   {
     "tag": "sing-box",
@@ -245,14 +245,14 @@
     "category": "core"
   },
   {
+    "tag": "android",
+    "count": 36,
+    "category": "security"
+  },
+  {
     "tag": "go-gost",
     "count": 36,
     "category": "core"
-  },
-  {
-    "tag": "android",
-    "count": 35,
-    "category": "security"
   },
   {
     "tag": "gost",
@@ -390,14 +390,14 @@
     "category": "core"
   },
   {
+    "tag": "v2rayng",
+    "count": 21,
+    "category": "security"
+  },
+  {
     "tag": "dashboard",
     "count": 20,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2rayng",
-    "count": 20,
-    "category": "security"
   },
   {
     "tag": "anytls",
@@ -430,6 +430,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "warp",
+    "count": 18,
+    "category": "security"
+  },
+  {
     "tag": "xtls",
     "count": 18,
     "category": "security"
@@ -443,11 +448,6 @@
     "tag": "Xray",
     "count": 18,
     "category": "core"
-  },
-  {
-    "tag": "warp",
-    "count": 17,
-    "category": "security"
   },
   {
     "tag": "desktop",
