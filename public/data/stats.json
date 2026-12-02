@@ -1,15 +1,15 @@
 {
-  "totalItems": 2362,
-  "last24h": 6,
-  "last7d": 57,
+  "totalItems": 2365,
+  "last24h": 8,
+  "last7d": 58,
   "byCategory": {
     "core": 345,
     "client": 347,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 518,
+    "dns_rules": 519,
     "security": 149,
-    "ecosystem": 912,
+    "ecosystem": 914,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 221
+      "count": 222
     },
     {
       "project": "v2ray-rules-dat",
@@ -31,11 +31,11 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 212
+      "count": 213
     },
     {
       "project": "Sub-Store",
-      "count": 208
+      "count": 209
     },
     {
       "project": "metacubexd",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1175
+      "count": 1178
     },
     {
       "tag": "geosite",
-      "count": 494
+      "count": 495
     },
     {
       "tag": "mihomo",
-      "count": 433
+      "count": 434
     },
     {
       "tag": "MetaCubeX",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 252
+      "count": 253
     },
     {
       "tag": "geoip",
-      "count": 252
+      "count": 253
     },
     {
       "tag": "v2fly",
@@ -89,15 +89,15 @@
     },
     {
       "tag": "xray-core",
-      "count": 198
+      "count": 199
     },
     {
       "tag": "x-ui",
-      "count": 139
+      "count": 140
     },
     {
       "tag": "panel",
-      "count": 139
+      "count": 140
     },
     {
       "tag": "clash",
@@ -113,7 +113,7 @@
     },
     {
       "tag": "vless",
-      "count": 111
+      "count": 112
     },
     {
       "tag": "domain-list-community",
@@ -133,11 +133,11 @@
     },
     {
       "tag": "sub-store",
-      "count": 91
+      "count": 92
     }
   ],
-  "importantCount": 1186,
+  "importantCount": 1189,
   "breakingCount": 117,
   "securityCount": 203,
-  "updatedAt": "2026-12-02T15:06:07.443Z"
+  "updatedAt": "2026-12-02T21:39:39.611Z"
 }
