@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1183,
-    "category": "dns_rules"
+    "count": 1189,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
-    "count": 498,
+    "count": 499,
     "category": "dns_rules"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 312,
+    "count": 313,
     "category": "dns_rules"
   },
   {
@@ -41,17 +41,17 @@
   },
   {
     "tag": "xray-core",
-    "count": 200,
+    "count": 201,
     "category": "security"
   },
   {
     "tag": "x-ui",
-    "count": 141,
+    "count": 142,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 141,
+    "count": 142,
     "category": "security"
   },
   {
@@ -75,13 +75,13 @@
     "category": "ecosystem"
   },
   {
-    "tag": "domain-list-community",
+    "tag": "xhttp",
     "count": 109,
     "category": "ecosystem"
   },
   {
-    "tag": "xhttp",
-    "count": 108,
+    "tag": "domain-list-community",
+    "count": 109,
     "category": "ecosystem"
   },
   {
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 92,
+    "count": 93,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 92,
+    "count": 93,
     "category": "ecosystem"
   },
   {
@@ -256,8 +256,13 @@
   },
   {
     "tag": "gost",
-    "count": 34,
+    "count": 35,
     "category": "core"
+  },
+  {
+    "tag": "v2ray-agent",
+    "count": 34,
+    "category": "ecosystem"
   },
   {
     "tag": "WireGuard",
@@ -270,11 +275,6 @@
     "category": "client"
   },
   {
-    "tag": "v2ray-agent",
-    "count": 33,
-    "category": "security"
-  },
-  {
     "tag": "Snell",
     "count": 33,
     "category": "protocol"
@@ -285,6 +285,21 @@
     "category": "core"
   },
   {
+    "tag": "v2raya",
+    "count": 32,
+    "category": "security"
+  },
+  {
+    "tag": "web",
+    "count": 32,
+    "category": "security"
+  },
+  {
+    "tag": "transparent-proxy",
+    "count": 32,
+    "category": "security"
+  },
+  {
     "tag": "sudoku",
     "count": 32,
     "category": "security"
@@ -293,21 +308,6 @@
     "tag": "自动构建",
     "count": 32,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2raya",
-    "count": 31,
-    "category": "client"
-  },
-  {
-    "tag": "web",
-    "count": 31,
-    "category": "client"
-  },
-  {
-    "tag": "transparent-proxy",
-    "count": 31,
-    "category": "client"
   },
   {
     "tag": "Tailscale",
@@ -330,19 +330,19 @@
     "category": "ecosystem"
   },
   {
-    "tag": "DNS",
-    "count": 26,
-    "category": "dns_rules"
-  },
-  {
     "tag": "script",
-    "count": 25,
-    "category": "security"
+    "count": 26,
+    "category": "ecosystem"
   },
   {
     "tag": "vps",
-    "count": 25,
-    "category": "security"
+    "count": 26,
+    "category": "ecosystem"
+  },
+  {
+    "tag": "DNS",
+    "count": 26,
+    "category": "dns_rules"
   },
   {
     "tag": "dns",
@@ -355,14 +355,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "tunnel",
+    "count": 24,
+    "category": "core"
+  },
+  {
     "tag": "HTTP/2",
     "count": 24,
     "category": "protocol"
-  },
-  {
-    "tag": "tunnel",
-    "count": 23,
-    "category": "core"
   },
   {
     "tag": "依赖更新",
