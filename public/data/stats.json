@@ -1,15 +1,15 @@
 {
-  "totalItems": 2376,
-  "last24h": 11,
+  "totalItems": 2378,
+  "last24h": 10,
   "last7d": 63,
   "byCategory": {
-    "core": 346,
+    "core": 347,
     "client": 347,
     "router": 34,
     "protocol": 57,
     "dns_rules": 523,
     "security": 150,
-    "ecosystem": 919,
+    "ecosystem": 920,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 224
+      "count": 225
     },
     {
       "project": "v2ray-rules-dat",
@@ -47,7 +47,7 @@
     },
     {
       "project": "gost",
-      "count": 60
+      "count": 61
     },
     {
       "project": "ClashMetaForAndroid",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1189
+      "count": 1191
     },
     {
       "tag": "geosite",
@@ -89,15 +89,15 @@
     },
     {
       "tag": "xray-core",
-      "count": 201
+      "count": 202
     },
     {
       "tag": "x-ui",
-      "count": 142
+      "count": 143
     },
     {
       "tag": "panel",
-      "count": 142
+      "count": 143
     },
     {
       "tag": "clash",
@@ -136,8 +136,8 @@
       "count": 93
     }
   ],
-  "importantCount": 1198,
+  "importantCount": 1200,
   "breakingCount": 118,
   "securityCount": 204,
-  "updatedAt": "2026-12-03T15:05:59.602Z"
+  "updatedAt": "2026-12-03T19:29:37.027Z"
 }

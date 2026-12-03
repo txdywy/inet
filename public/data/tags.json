@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1189,
-    "category": "ecosystem"
+    "count": 1191,
+    "category": "core"
   },
   {
     "tag": "geosite",
@@ -41,17 +41,17 @@
   },
   {
     "tag": "xray-core",
-    "count": 201,
+    "count": 202,
     "category": "security"
   },
   {
     "tag": "x-ui",
-    "count": 142,
+    "count": 143,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 142,
+    "count": 143,
     "category": "security"
   },
   {
@@ -245,6 +245,11 @@
     "category": "core"
   },
   {
+    "tag": "gost",
+    "count": 36,
+    "category": "core"
+  },
+  {
     "tag": "android",
     "count": 36,
     "category": "security"
@@ -252,11 +257,6 @@
   {
     "tag": "go-gost",
     "count": 36,
-    "category": "core"
-  },
-  {
-    "tag": "gost",
-    "count": 35,
     "category": "core"
   },
   {
@@ -345,6 +345,11 @@
     "category": "dns_rules"
   },
   {
+    "tag": "tunnel",
+    "count": 25,
+    "category": "core"
+  },
+  {
     "tag": "dns",
     "count": 25,
     "category": "router"
@@ -353,11 +358,6 @@
     "tag": "网络工具",
     "count": 25,
     "category": "ecosystem"
-  },
-  {
-    "tag": "tunnel",
-    "count": 24,
-    "category": "core"
   },
   {
     "tag": "HTTP/2",
