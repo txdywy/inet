@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1178,
+    "count": 1183,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 495,
+    "count": 498,
     "category": "dns_rules"
   },
   {
@@ -21,17 +21,17 @@
   },
   {
     "tag": "domain-list",
-    "count": 310,
+    "count": 312,
     "category": "dns_rules"
   },
   {
     "tag": "ruleset",
-    "count": 253,
+    "count": 254,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 253,
+    "count": 254,
     "category": "dns_rules"
   },
   {
@@ -41,17 +41,17 @@
   },
   {
     "tag": "xray-core",
-    "count": 199,
+    "count": 200,
     "category": "security"
   },
   {
     "tag": "x-ui",
-    "count": 140,
+    "count": 141,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 140,
+    "count": 141,
     "category": "security"
   },
   {
@@ -156,8 +156,8 @@
   },
   {
     "tag": "wireguard",
-    "count": 63,
-    "category": "security"
+    "count": 64,
+    "category": "ecosystem"
   },
   {
     "tag": "tuic",
@@ -545,6 +545,11 @@
     "category": "core"
   },
   {
+    "tag": "tailscale",
+    "count": 13,
+    "category": "ecosystem"
+  },
+  {
     "tag": "amneziawg",
     "count": 13,
     "category": "security"
@@ -565,7 +570,7 @@
     "category": "client"
   },
   {
-    "tag": "tailscale",
+    "tag": "mesh",
     "count": 12,
     "category": "ecosystem"
   },
@@ -583,11 +588,6 @@
     "tag": "mihomo-party",
     "count": 11,
     "category": "client"
-  },
-  {
-    "tag": "mesh",
-    "count": 11,
-    "category": "ecosystem"
   },
   {
     "tag": "TUN",
