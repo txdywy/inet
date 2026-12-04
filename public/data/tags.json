@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1191,
-    "category": "core"
+    "count": 1194,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 499,
+    "count": 501,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 434,
+    "count": 435,
     "category": "dns_rules"
   },
   {
@@ -26,13 +26,18 @@
   },
   {
     "tag": "ruleset",
-    "count": 254,
+    "count": 256,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 254,
+    "count": 256,
     "category": "dns_rules"
+  },
+  {
+    "tag": "xray-core",
+    "count": 203,
+    "category": "security"
   },
   {
     "tag": "v2fly",
@@ -40,18 +45,13 @@
     "category": "ecosystem"
   },
   {
-    "tag": "xray-core",
-    "count": 202,
-    "category": "security"
-  },
-  {
     "tag": "x-ui",
-    "count": 143,
+    "count": 144,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 143,
+    "count": 144,
     "category": "security"
   },
   {
