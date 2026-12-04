@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1199,
-    "category": "dns_rules"
+    "count": 1203,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
-    "count": 503,
+    "count": 504,
     "category": "dns_rules"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 314,
+    "count": 315,
     "category": "dns_rules"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 205,
+    "count": 206,
     "category": "client"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 145,
+    "count": 146,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 145,
+    "count": 146,
     "category": "security"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "tag": "sing-box",
-    "count": 134,
-    "category": "core"
+    "count": 135,
+    "category": "client"
   },
   {
     "tag": "Sub-Store",
@@ -71,7 +71,7 @@
   },
   {
     "tag": "vless",
-    "count": 112,
+    "count": 113,
     "category": "ecosystem"
   },
   {
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 93,
+    "count": 94,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 93,
+    "count": 94,
     "category": "ecosystem"
   },
   {
@@ -200,29 +200,29 @@
     "category": "core"
   },
   {
+    "tag": "hiddify",
+    "count": 41,
+    "category": "client"
+  },
+  {
+    "tag": "universal",
+    "count": 41,
+    "category": "client"
+  },
+  {
     "tag": "SagerNet",
     "count": 41,
     "category": "core"
   },
   {
-    "tag": "snell",
+    "tag": "reality",
     "count": 40,
     "category": "ecosystem"
   },
   {
-    "tag": "hiddify",
+    "tag": "snell",
     "count": 40,
-    "category": "client"
-  },
-  {
-    "tag": "universal",
-    "count": 40,
-    "category": "client"
-  },
-  {
-    "tag": "reality",
-    "count": 39,
-    "category": "security"
+    "category": "ecosystem"
   },
   {
     "tag": "openwrt",

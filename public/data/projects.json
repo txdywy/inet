@@ -167,6 +167,25 @@
     ]
   },
   {
+    "slug": "hiddify-next",
+    "name": "hiddify-next",
+    "repo": "hiddify/hiddify-next",
+    "description": "各平台代理客户端应用",
+    "category": "client",
+    "platforms": [
+      "android",
+      "ios",
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "tags": [
+      "hiddify",
+      "sing-box",
+      "universal"
+    ]
+  },
+  {
     "slug": "v2raya",
     "name": "v2rayA",
     "repo": "v2rayA/v2rayA",
@@ -196,25 +215,6 @@
       "v2rayn",
       "windows",
       "xray-core"
-    ]
-  },
-  {
-    "slug": "hiddify-next",
-    "name": "hiddify-next",
-    "repo": "hiddify/hiddify-next",
-    "description": "各平台代理客户端应用",
-    "category": "client",
-    "platforms": [
-      "android",
-      "ios",
-      "windows",
-      "macos",
-      "linux"
-    ],
-    "tags": [
-      "hiddify",
-      "sing-box",
-      "universal"
     ]
   },
   {
