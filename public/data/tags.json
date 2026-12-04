@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1194,
+    "count": 1199,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 501,
+    "count": 503,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 435,
+    "count": 436,
     "category": "dns_rules"
   },
   {
@@ -21,23 +21,23 @@
   },
   {
     "tag": "domain-list",
-    "count": 313,
+    "count": 314,
     "category": "dns_rules"
   },
   {
     "tag": "ruleset",
-    "count": 256,
+    "count": 257,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 256,
+    "count": 257,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 203,
-    "category": "security"
+    "count": 205,
+    "category": "client"
   },
   {
     "tag": "v2fly",
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 144,
+    "count": 145,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 144,
+    "count": 145,
     "category": "security"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "tag": "wireguard",
-    "count": 64,
+    "count": 65,
     "category": "ecosystem"
   },
   {
@@ -415,6 +415,11 @@
     "category": "core"
   },
   {
+    "tag": "warp",
+    "count": 19,
+    "category": "client"
+  },
+  {
     "tag": "ssrplus",
     "count": 19,
     "category": "router"
@@ -428,11 +433,6 @@
     "tag": "CHACHA20-POLY1305",
     "count": 19,
     "category": "ecosystem"
-  },
-  {
-    "tag": "warp",
-    "count": 18,
-    "category": "security"
   },
   {
     "tag": "xtls",
@@ -475,6 +475,16 @@
     "category": "client"
   },
   {
+    "tag": "v2rayn",
+    "count": 16,
+    "category": "client"
+  },
+  {
+    "tag": "windows",
+    "count": 16,
+    "category": "client"
+  },
+  {
     "tag": "v2ray-core",
     "count": 16,
     "category": "security"
@@ -510,16 +520,6 @@
     "category": "ecosystem"
   },
   {
-    "tag": "v2rayn",
-    "count": 15,
-    "category": "client"
-  },
-  {
-    "tag": "windows",
-    "count": 15,
-    "category": "client"
-  },
-  {
     "tag": "xray",
     "count": 15,
     "category": "security"
@@ -527,6 +527,11 @@
   {
     "tag": "网络规则",
     "count": 15,
+    "category": "ecosystem"
+  },
+  {
+    "tag": "tailscale",
+    "count": 14,
     "category": "ecosystem"
   },
   {
@@ -545,7 +550,7 @@
     "category": "core"
   },
   {
-    "tag": "tailscale",
+    "tag": "mesh",
     "count": 13,
     "category": "ecosystem"
   },
@@ -568,11 +573,6 @@
     "tag": "SOCKS",
     "count": 13,
     "category": "client"
-  },
-  {
-    "tag": "mesh",
-    "count": 12,
-    "category": "ecosystem"
   },
   {
     "tag": "clash-verge",
