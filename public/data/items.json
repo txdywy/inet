@@ -1,5 +1,41 @@
 [
   {
+    "id": "deab516d59992dfa",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612042204",
+    "summary": "Released on 202612042204",
+    "rawTitle": "Released on 202612042204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612042204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612042204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-04T22:04:39Z",
+    "fetchedAt": "2026-12-05T00:54:28.454Z",
+    "firstSeenAt": "2026-12-05T00:54:32.028Z",
+    "updatedAt": "2026-12-05T00:54:32.028Z",
+    "hash": "deab516d59992dfa"
+  },
+  {
     "id": "f53d560364974360",
     "title": "sub-store-org/Sub-Store 2.44.40",
     "summary": "2.44.40",
@@ -45953,6 +45989,40 @@
     "hash": "e54a070ca4e6a5bf"
   },
   {
+    "id": "df17c6a06d853b62",
+    "title": "MHSanaei/3x-ui Dev build 01afd5ec",
+    "summary": "Dev build 01afd5ec",
+    "rawTitle": "Dev build 01afd5ec",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=01afd5eccab59385ad21d734c473c90e12d5cc29\nbuilt=2026-12-04T23:44:14Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-05T00:54:27.135Z",
+    "firstSeenAt": "2026-12-05T00:54:31.215Z",
+    "updatedAt": "2026-12-05T00:54:31.215Z",
+    "hash": "df17c6a06d853b62"
+  },
+  {
     "id": "bcdf3df5ebe445f5",
     "title": "MHSanaei/3x-ui Dev build 9ab509ba",
     "summary": "Dev build 9ab509ba",
@@ -73917,6 +73987,47 @@
     "firstSeenAt": "2026-05-07T04:09:04.362Z",
     "updatedAt": "2026-05-07T04:09:04.362Z",
     "hash": "5e6adb84fbb7f312"
+  },
+  {
+    "id": "d4e4d09f4598d703",
+    "title": "MetaCubeX/mihomo Prerelease-Alpha",
+    "summary": "Prerelease-Alpha",
+    "rawTitle": "Prerelease-Alpha",
+    "rawBody": "Release created at  Sat Dec  5 08:22:11 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n<br>\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: use correct format verb for subscription-userinfo parse errors by @AaronChen0 in https://github.com/MetaCubeX/mihomo/pull/3455\n* feat(snell): support optional userkey for Snell v6 outbound by @CatMsg in https://github.com/MetaCubeX/mihomo/pull/3460\n* fix(xhttp): skip expired entries when picking reusable connections by @echoowall in https://github.com/MetaCubeX/mihomo/pull/3479\n* feat: allow disable redir-host mapping in fake-ip mode by @i40e in https://github.com/MetaCubeX/mihomo/pull/3496\n* fix: correct msftncsi hostname typo in default fake-ip-filter by @xiky in https://github.com/MetaCubeX/mihomo/pull/3481\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3514\n* feat: add WebSocket support to GOST relay by @ztywyj in https://github.com/MetaCubeX/mihomo/pull/3507\n* fix(adapter): close the outbound when smux options are invalid by @lovitus in https://github.com/MetaCubeX/mihomo/pull/3517\n* fix: avoid xhttp init panic when the system clock is wrong by @BukeLy in https://github.com/MetaCubeX/mihomo/pull/3521\n* fix: pass valid rAddrPort in Tailscale SystemPacketListener by @chenx-dust in https://github.com/MetaCubeX/mihomo/pull/3535\n* fix(hysteria): reset defragger when FragCount does not match by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3537\n* feat: allow configuring XHTTP HTTP/2 stream receive window by @Chen017 in https://github.com/MetaCubeX/mihomo/pull/3331\n* fix(vmess): validate websocket upgrade and Hijacker before writing 101 by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3538\n* fix(dns): forget in-flight lookups on ResetConnection by @abh1g in https://github.com/MetaCubeX/mihomo/pull/3533\n* fix: do not cache zero-byte closed connections in sniffer skipList by @semanym in https://github.com/MetaCubeX/mihomo/pull/3550\n* fix: apply ech-opts in tuic outbound dial by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3564\n\n## New Contributors\n* @CatMsg made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3460\n* @echoowall made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3479\n* @i40e made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3496\n* @xiky made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3481\n* @lovitus made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3517\n* @BukeLy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3521\n* @Rerowros made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3537\n* @Chen017 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3331\n* @abh1g made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3533\n* @semanym made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3550\n* @Henglie made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3564\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...Prerelease-Alpha",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/mihomo",
+    "sourceUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+    "project": "mihomo",
+    "repo": "MetaCubeX/mihomo",
+    "slug": "mihomo",
+    "version": "Prerelease-Alpha",
+    "category": "core",
+    "tags": [
+      "mihomo",
+      "clash",
+      "meta",
+      "xhttp",
+      "tuic",
+      "ech",
+      "gost",
+      "snell",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2024-08-12T17:01:02Z",
+    "fetchedAt": "2026-12-05T00:54:16.559Z",
+    "firstSeenAt": "2026-12-05T00:54:30.403Z",
+    "updatedAt": "2026-12-05T00:54:30.403Z",
+    "hash": "d4e4d09f4598d703"
   },
   {
     "id": "46a5a0135c245b83",

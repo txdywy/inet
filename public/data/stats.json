@@ -1,15 +1,15 @@
 {
-  "totalItems": 2390,
-  "last24h": 9,
+  "totalItems": 2393,
+  "last24h": 8,
   "last7d": 63,
   "byCategory": {
-    "core": 347,
+    "core": 348,
     "client": 349,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 528,
+    "dns_rules": 529,
     "security": 150,
-    "ecosystem": 925,
+    "ecosystem": 926,
     "trend": 0
   },
   "topProjects": [
@@ -19,15 +19,15 @@
     },
     {
       "project": "mihomo",
-      "count": 247
+      "count": 248
     },
     {
       "project": "3x-ui",
-      "count": 228
+      "count": 229
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 221
+      "count": 222
     },
     {
       "project": "meta-rules-dat",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1203
+      "count": 1206
     },
     {
       "tag": "geosite",
-      "count": 504
+      "count": 505
     },
     {
       "tag": "mihomo",
-      "count": 436
+      "count": 437
     },
     {
       "tag": "MetaCubeX",
@@ -77,15 +77,15 @@
     },
     {
       "tag": "ruleset",
-      "count": 257
+      "count": 258
     },
     {
       "tag": "geoip",
-      "count": 257
+      "count": 258
     },
     {
       "tag": "xray-core",
-      "count": 206
+      "count": 207
     },
     {
       "tag": "v2fly",
@@ -93,15 +93,15 @@
     },
     {
       "tag": "x-ui",
-      "count": 146
+      "count": 147
     },
     {
       "tag": "panel",
-      "count": 146
+      "count": 147
     },
     {
       "tag": "clash",
-      "count": 137
+      "count": 138
     },
     {
       "tag": "sing-box",
@@ -117,7 +117,7 @@
     },
     {
       "tag": "xhttp",
-      "count": 109
+      "count": 110
     },
     {
       "tag": "domain-list-community",
@@ -125,7 +125,7 @@
     },
     {
       "tag": "meta",
-      "count": 100
+      "count": 101
     },
     {
       "tag": "v2ray",
@@ -136,8 +136,8 @@
       "count": 94
     }
   ],
-  "importantCount": 1212,
+  "importantCount": 1214,
   "breakingCount": 119,
   "securityCount": 204,
-  "updatedAt": "2026-12-04T20:56:23.266Z"
+  "updatedAt": "2026-12-05T00:54:32.442Z"
 }
