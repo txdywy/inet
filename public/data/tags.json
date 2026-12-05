@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1209,
-    "category": "dns_rules"
+    "count": 1211,
+    "category": "security"
   },
   {
     "tag": "geosite",
@@ -36,8 +36,8 @@
   },
   {
     "tag": "xray-core",
-    "count": 208,
-    "category": "client"
+    "count": 210,
+    "category": "security"
   },
   {
     "tag": "v2fly",
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 148,
+    "count": 149,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 148,
+    "count": 149,
     "category": "security"
   },
   {
@@ -240,6 +240,11 @@
     "category": "client"
   },
   {
+    "tag": "android",
+    "count": 37,
+    "category": "security"
+  },
+  {
     "tag": "gost",
     "count": 37,
     "category": "core"
@@ -248,11 +253,6 @@
     "tag": "naiveproxy",
     "count": 37,
     "category": "core"
-  },
-  {
-    "tag": "android",
-    "count": 36,
-    "category": "security"
   },
   {
     "tag": "go-gost",
@@ -375,6 +375,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "v2rayng",
+    "count": 22,
+    "category": "security"
+  },
+  {
     "tag": "luci",
     "count": 22,
     "category": "router"
@@ -390,8 +395,8 @@
     "category": "core"
   },
   {
-    "tag": "v2rayng",
-    "count": 21,
+    "tag": "warp",
+    "count": 20,
     "category": "security"
   },
   {
@@ -413,11 +418,6 @@
     "tag": "rematch",
     "count": 20,
     "category": "core"
-  },
-  {
-    "tag": "warp",
-    "count": 19,
-    "category": "client"
   },
   {
     "tag": "ssrplus",

@@ -1,5 +1,40 @@
 [
   {
+    "id": "9a8d44967563e022",
+    "title": "2dust/v2rayNG 2.4.5",
+    "summary": "2.4.5",
+    "rawTitle": "2.4.5",
+    "rawBody": "### 本次更新\r\n\r\n- 添加 MASQUE (+WARP) 协议支持 - #6402\r\n- 支持从 JSON 导入自定义出站配置 - #6401\r\n- 修复保留备注中包含逗号的代理链成员 #6438\r\n- Android TV 用户界面，主屏幕和设置界面优化 - #6441\r\n- 支持从剪贴板和二维码中的网络 URL 导入路由规则集\r\n- 添加 Hy2 全局端口跳转间隔设置\r\n- 添加 xdrive 传输支持 - #6464\r\n- 订阅信息从主界面移除， 订阅分组设置中添加流量信息并添加更新单个订阅\r\n- 修复一些已知的问题和改进 UI\r\n- 按测试结果排序后自动滚动到顶部\r\n- 添加巴西葡萄牙语 (pt-BR) 翻译 - #6548\r\n- Android TV 用户界面，主屏幕和设置界面重构 \r\n- 增加订阅更新（更多），用户可按需选择\r\n- https://github.com/XTLS/Xray-core/releases/tag/v26.11.9  \r\n\r\n### [发布文件介绍，不知道下载哪个文件的请看](https://github.com/2dust/v2rayNG/wiki/Release-files-introduction-for-Android)\r\n\r\n### [关于 跳过证书验证 allowInsecure 参数被移除的说明 ](https://github.com/2dust/v2rayN/discussions/9460)\r\n",
+    "sourceType": "github_release",
+    "sourceName": "2dust/v2rayNG",
+    "sourceUrl": "https://github.com/2dust/v2rayNG/releases/tag/2.4.5",
+    "project": "v2rayNG",
+    "repo": "2dust/v2rayNG",
+    "slug": "v2rayng",
+    "version": "2.4.5",
+    "category": "security",
+    "tags": [
+      "v2rayng",
+      "android",
+      "xray-core",
+      "warp",
+      "release"
+    ],
+    "platforms": [
+      "android"
+    ],
+    "importance": 5,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": true,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-05T10:32:15Z",
+    "fetchedAt": "2026-12-05T15:44:20.810Z",
+    "firstSeenAt": "2026-12-05T15:44:30.389Z",
+    "updatedAt": "2026-12-05T15:44:30.389Z",
+    "hash": "9a8d44967563e022"
+  },
+  {
     "id": "8964e5080b0bcea8",
     "title": "MetaCubeX/meta-rules-dat Release 2026-12-05 11:42",
     "summary": "Release 2026-12-05 11:42",
@@ -46059,6 +46094,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "e79787f16faebfeb",
+    "title": "MHSanaei/3x-ui Dev build 0fcf0486",
+    "summary": "Dev build 0fcf0486",
+    "rawTitle": "Dev build 0fcf0486",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=0fcf0486303e24618612ce2e203705090332c90a\nbuilt=2026-12-05T13:21:38Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-05T15:44:26.982Z",
+    "firstSeenAt": "2026-12-05T15:44:31.202Z",
+    "updatedAt": "2026-12-05T15:44:31.202Z",
+    "hash": "e79787f16faebfeb"
   },
   {
     "id": "9e5f9ab01fe05a52",
