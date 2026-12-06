@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1218,
-    "category": "core"
+    "count": 1221,
+    "category": "client"
   },
   {
     "tag": "geosite",
@@ -46,18 +46,18 @@
   },
   {
     "tag": "x-ui",
-    "count": 149,
+    "count": 150,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 149,
+    "count": 150,
     "category": "security"
   },
   {
     "tag": "sing-box",
-    "count": 139,
-    "category": "core"
+    "count": 141,
+    "category": "client"
   },
   {
     "tag": "clash",
@@ -65,19 +65,19 @@
     "category": "ecosystem"
   },
   {
+    "tag": "vless",
+    "count": 117,
+    "category": "security"
+  },
+  {
     "tag": "Sub-Store",
     "count": 117,
     "category": "ecosystem"
   },
   {
-    "tag": "vless",
-    "count": 115,
-    "category": "core"
-  },
-  {
     "tag": "xhttp",
-    "count": 110,
-    "category": "ecosystem"
+    "count": 111,
+    "category": "security"
   },
   {
     "tag": "domain-list-community",
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 94,
+    "count": 95,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 94,
+    "count": 95,
     "category": "ecosystem"
   },
   {
@@ -131,8 +131,8 @@
   },
   {
     "tag": "hysteria2",
-    "count": 80,
-    "category": "core"
+    "count": 81,
+    "category": "security"
   },
   {
     "tag": "OpenVPN",
@@ -140,14 +140,14 @@
     "category": "protocol"
   },
   {
+    "tag": "quic",
+    "count": 71,
+    "category": "security"
+  },
+  {
     "tag": "网络代理",
     "count": 71,
     "category": "ecosystem"
-  },
-  {
-    "tag": "quic",
-    "count": 70,
-    "category": "security"
   },
   {
     "tag": "rules",
@@ -185,24 +185,29 @@
     "category": "ecosystem"
   },
   {
+    "tag": "hiddify",
+    "count": 45,
+    "category": "client"
+  },
+  {
+    "tag": "universal",
+    "count": 45,
+    "category": "client"
+  },
+  {
     "tag": "网络协议",
     "count": 44,
     "category": "core"
   },
   {
-    "tag": "hiddify",
-    "count": 43,
-    "category": "client"
-  },
-  {
-    "tag": "universal",
-    "count": 43,
-    "category": "client"
-  },
-  {
     "tag": "dat",
     "count": 43,
     "category": "ecosystem"
+  },
+  {
+    "tag": "reality",
+    "count": 42,
+    "category": "security"
   },
   {
     "tag": "代理工具",
@@ -223,11 +228,6 @@
     "tag": "openwrt",
     "count": 40,
     "category": "security"
-  },
-  {
-    "tag": "reality",
-    "count": 40,
-    "category": "ecosystem"
   },
   {
     "tag": "Linux",
@@ -395,12 +395,12 @@
     "category": "core"
   },
   {
-    "tag": "ssrplus",
-    "count": 20,
+    "tag": "warp",
+    "count": 21,
     "category": "security"
   },
   {
-    "tag": "warp",
+    "tag": "ssrplus",
     "count": 20,
     "category": "security"
   },

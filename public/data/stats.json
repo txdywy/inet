@@ -1,15 +1,15 @@
 {
-  "totalItems": 2405,
-  "last24h": 8,
-  "last7d": 59,
+  "totalItems": 2408,
+  "last24h": 10,
+  "last7d": 61,
   "byCategory": {
     "core": 350,
-    "client": 351,
+    "client": 352,
     "router": 34,
     "protocol": 57,
     "dns_rules": 533,
-    "security": 152,
-    "ecosystem": 928,
+    "security": 153,
+    "ecosystem": 929,
     "trend": 0
   },
   "topProjects": [
@@ -35,7 +35,7 @@
     },
     {
       "project": "Sub-Store",
-      "count": 211
+      "count": 212
     },
     {
       "project": "metacubexd",
@@ -50,14 +50,14 @@
       "count": 61
     },
     {
-      "project": "ClashMetaForAndroid",
-      "count": 49
+      "project": "hiddify-next",
+      "count": 50
     }
   ],
   "hotTags": [
     {
       "tag": "release",
-      "count": 1218
+      "count": 1221
     },
     {
       "tag": "geosite",
@@ -93,31 +93,31 @@
     },
     {
       "tag": "x-ui",
-      "count": 149
+      "count": 150
     },
     {
       "tag": "panel",
-      "count": 149
+      "count": 150
     },
     {
       "tag": "sing-box",
-      "count": 139
+      "count": 141
     },
     {
       "tag": "clash",
       "count": 138
     },
     {
+      "tag": "vless",
+      "count": 117
+    },
+    {
       "tag": "Sub-Store",
       "count": 117
     },
     {
-      "tag": "vless",
-      "count": 115
-    },
-    {
       "tag": "xhttp",
-      "count": 110
+      "count": 111
     },
     {
       "tag": "domain-list-community",
@@ -133,11 +133,11 @@
     },
     {
       "tag": "sub-store",
-      "count": 94
+      "count": 95
     }
   ],
-  "importantCount": 1225,
-  "breakingCount": 119,
-  "securityCount": 206,
-  "updatedAt": "2026-12-06T07:43:00.950Z"
+  "importantCount": 1227,
+  "breakingCount": 120,
+  "securityCount": 207,
+  "updatedAt": "2026-12-06T15:46:22.562Z"
 }
