@@ -1,7 +1,7 @@
 [
   {
     "tag": "release",
-    "count": 1221,
+    "count": 1222,
     "category": "client"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 210,
+    "count": 211,
     "category": "security"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 150,
+    "count": 151,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 150,
+    "count": 151,
     "category": "security"
   },
   {

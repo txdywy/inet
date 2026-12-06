@@ -46483,6 +46483,40 @@
     "hash": "e54a070ca4e6a5bf"
   },
   {
+    "id": "64b2a1a2e812c183",
+    "title": "MHSanaei/3x-ui Dev build e20e1918",
+    "summary": "Dev build e20e1918",
+    "rawTitle": "Dev build e20e1918",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=e20e19187479f6bbf174e9f1cbc3649c245d2396\nbuilt=2026-12-06T19:54:12Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-06T20:37:18.880Z",
+    "firstSeenAt": "2026-12-06T20:37:22.536Z",
+    "updatedAt": "2026-12-06T20:37:22.536Z",
+    "hash": "64b2a1a2e812c183"
+  },
+  {
     "id": "e79787f16faebfeb",
     "title": "MHSanaei/3x-ui Dev build 0fcf0486",
     "summary": "Dev build 0fcf0486",
