@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1211,
-    "category": "security"
+    "count": 1213,
+    "category": "client"
   },
   {
     "tag": "geosite",
-    "count": 507,
+    "count": 508,
     "category": "dns_rules"
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 259,
+    "count": 260,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 259,
+    "count": 260,
     "category": "dns_rules"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "tag": "sing-box",
-    "count": 135,
+    "count": 136,
     "category": "client"
   },
   {
@@ -195,19 +195,19 @@
     "category": "ecosystem"
   },
   {
-    "tag": "代理工具",
-    "count": 42,
-    "category": "core"
-  },
-  {
     "tag": "hiddify",
-    "count": 41,
+    "count": 42,
     "category": "client"
   },
   {
     "tag": "universal",
-    "count": 41,
+    "count": 42,
     "category": "client"
+  },
+  {
+    "tag": "代理工具",
+    "count": 42,
+    "category": "core"
   },
   {
     "tag": "snell",
