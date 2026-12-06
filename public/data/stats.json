@@ -1,14 +1,14 @@
 {
-  "totalItems": 2400,
-  "last24h": 5,
-  "last7d": 58,
+  "totalItems": 2405,
+  "last24h": 8,
+  "last7d": 59,
   "byCategory": {
-    "core": 348,
-    "client": 350,
+    "core": 350,
+    "client": 351,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 532,
-    "security": 151,
+    "dns_rules": 533,
+    "security": 152,
     "ecosystem": 928,
     "trend": 0
   },
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 216
+      "count": 217
     },
     {
       "project": "Sub-Store",
@@ -43,7 +43,7 @@
     },
     {
       "project": "sing-box",
-      "count": 85
+      "count": 87
     },
     {
       "project": "gost",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1213
+      "count": 1218
     },
     {
       "tag": "geosite",
-      "count": 508
+      "count": 509
     },
     {
       "tag": "mihomo",
-      "count": 438
+      "count": 439
     },
     {
       "tag": "MetaCubeX",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 260
+      "count": 261
     },
     {
       "tag": "geoip",
-      "count": 260
+      "count": 261
     },
     {
       "tag": "xray-core",
@@ -100,12 +100,12 @@
       "count": 149
     },
     {
-      "tag": "clash",
-      "count": 138
+      "tag": "sing-box",
+      "count": 139
     },
     {
-      "tag": "sing-box",
-      "count": 136
+      "tag": "clash",
+      "count": 138
     },
     {
       "tag": "Sub-Store",
@@ -113,7 +113,7 @@
     },
     {
       "tag": "vless",
-      "count": 113
+      "count": 115
     },
     {
       "tag": "xhttp",
@@ -136,8 +136,8 @@
       "count": 94
     }
   ],
-  "importantCount": 1221,
+  "importantCount": 1225,
   "breakingCount": 119,
-  "securityCount": 205,
-  "updatedAt": "2026-12-06T00:00:11.510Z"
+  "securityCount": 206,
+  "updatedAt": "2026-12-06T07:43:00.950Z"
 }

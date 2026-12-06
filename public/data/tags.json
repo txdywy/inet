@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1213,
-    "category": "client"
+    "count": 1218,
+    "category": "core"
   },
   {
     "tag": "geosite",
-    "count": 508,
+    "count": 509,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 438,
+    "count": 439,
     "category": "dns_rules"
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 260,
+    "count": 261,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 260,
+    "count": 261,
     "category": "dns_rules"
   },
   {
@@ -55,14 +55,14 @@
     "category": "security"
   },
   {
+    "tag": "sing-box",
+    "count": 139,
+    "category": "core"
+  },
+  {
     "tag": "clash",
     "count": 138,
     "category": "ecosystem"
-  },
-  {
-    "tag": "sing-box",
-    "count": 136,
-    "category": "client"
   },
   {
     "tag": "Sub-Store",
@@ -71,8 +71,8 @@
   },
   {
     "tag": "vless",
-    "count": 113,
-    "category": "ecosystem"
+    "count": 115,
+    "category": "core"
   },
   {
     "tag": "xhttp",
@@ -130,14 +130,14 @@
     "category": "client"
   },
   {
+    "tag": "hysteria2",
+    "count": 80,
+    "category": "core"
+  },
+  {
     "tag": "OpenVPN",
     "count": 80,
     "category": "protocol"
-  },
-  {
-    "tag": "hysteria2",
-    "count": 78,
-    "category": "core"
   },
   {
     "tag": "网络代理",
@@ -155,14 +155,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "tuic",
+    "count": 65,
+    "category": "core"
+  },
+  {
     "tag": "wireguard",
     "count": 65,
     "category": "ecosystem"
-  },
-  {
-    "tag": "tuic",
-    "count": 62,
-    "category": "core"
   },
   {
     "tag": "开发版本",
@@ -190,19 +190,19 @@
     "category": "core"
   },
   {
-    "tag": "dat",
-    "count": 43,
-    "category": "ecosystem"
-  },
-  {
     "tag": "hiddify",
-    "count": 42,
+    "count": 43,
     "category": "client"
   },
   {
     "tag": "universal",
-    "count": 42,
+    "count": 43,
     "category": "client"
+  },
+  {
+    "tag": "dat",
+    "count": 43,
+    "category": "ecosystem"
   },
   {
     "tag": "代理工具",
@@ -220,14 +220,14 @@
     "category": "core"
   },
   {
+    "tag": "openwrt",
+    "count": 40,
+    "category": "security"
+  },
+  {
     "tag": "reality",
     "count": 40,
     "category": "ecosystem"
-  },
-  {
-    "tag": "openwrt",
-    "count": 39,
-    "category": "router"
   },
   {
     "tag": "Linux",
@@ -365,6 +365,11 @@
     "category": "protocol"
   },
   {
+    "tag": "luci",
+    "count": 23,
+    "category": "security"
+  },
+  {
     "tag": "依赖更新",
     "count": 23,
     "category": "ecosystem"
@@ -380,11 +385,6 @@
     "category": "security"
   },
   {
-    "tag": "luci",
-    "count": 22,
-    "category": "router"
-  },
-  {
     "tag": "用户界面",
     "count": 22,
     "category": "client"
@@ -393,6 +393,11 @@
     "tag": "Xray-core",
     "count": 22,
     "category": "core"
+  },
+  {
+    "tag": "ssrplus",
+    "count": 20,
+    "category": "security"
   },
   {
     "tag": "warp",
@@ -418,11 +423,6 @@
     "tag": "rematch",
     "count": 20,
     "category": "core"
-  },
-  {
-    "tag": "ssrplus",
-    "count": 19,
-    "category": "router"
   },
   {
     "tag": "macOS",
@@ -690,6 +690,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "shadow-tls",
+    "count": 8,
+    "category": "security"
+  },
+  {
     "tag": "更新",
     "count": 8,
     "category": "client"
@@ -748,11 +753,6 @@
     "tag": "安全",
     "count": 7,
     "category": "protocol"
-  },
-  {
-    "tag": "shadow-tls",
-    "count": 7,
-    "category": "ecosystem"
   },
   {
     "tag": "网络安全",
