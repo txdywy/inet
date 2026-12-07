@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1226,
-    "category": "dns_rules"
+    "count": 1229,
+    "category": "security"
   },
   {
     "tag": "geosite",
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 213,
+    "count": 214,
     "category": "security"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 153,
+    "count": 154,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 153,
+    "count": 154,
     "category": "security"
   },
   {
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 95,
+    "count": 96,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 95,
+    "count": 96,
     "category": "ecosystem"
   },
   {
@@ -261,8 +261,8 @@
   },
   {
     "tag": "v2ray-agent",
-    "count": 34,
-    "category": "ecosystem"
+    "count": 35,
+    "category": "security"
   },
   {
     "tag": "WireGuard",
@@ -331,13 +331,13 @@
   },
   {
     "tag": "script",
-    "count": 26,
-    "category": "ecosystem"
+    "count": 27,
+    "category": "security"
   },
   {
     "tag": "vps",
-    "count": 26,
-    "category": "ecosystem"
+    "count": 27,
+    "category": "security"
   },
   {
     "tag": "DNS",
