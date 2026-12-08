@@ -1,7 +1,7 @@
 {
-  "totalItems": 2422,
+  "totalItems": 2424,
   "last24h": 6,
-  "last7d": 54,
+  "last7d": 51,
   "byCategory": {
     "core": 350,
     "client": 352,
@@ -9,7 +9,7 @@
     "protocol": 57,
     "dns_rules": 539,
     "security": 154,
-    "ecosystem": 936,
+    "ecosystem": 938,
     "trend": 0
   },
   "topProjects": [
@@ -35,7 +35,7 @@
     },
     {
       "project": "Sub-Store",
-      "count": 213
+      "count": 215
     },
     {
       "project": "metacubexd",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1235
+      "count": 1237
     },
     {
       "tag": "geosite",
@@ -133,11 +133,11 @@
     },
     {
       "tag": "sub-store",
-      "count": 96
+      "count": 98
     }
   ],
-  "importantCount": 1240,
+  "importantCount": 1242,
   "breakingCount": 120,
   "securityCount": 208,
-  "updatedAt": "2026-12-08T10:59:48.070Z"
+  "updatedAt": "2026-12-08T18:41:41.086Z"
 }

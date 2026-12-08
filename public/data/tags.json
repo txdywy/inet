@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1235,
-    "category": "dns_rules"
+    "count": 1237,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
@@ -96,12 +96,12 @@
   },
   {
     "tag": "sub-store",
-    "count": 96,
+    "count": 98,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 96,
+    "count": 98,
     "category": "ecosystem"
   },
   {
