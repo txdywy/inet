@@ -1,21 +1,21 @@
 {
-  "totalItems": 2418,
-  "last24h": 3,
-  "last7d": 52,
+  "totalItems": 2422,
+  "last24h": 6,
+  "last7d": 54,
   "byCategory": {
     "core": 350,
     "client": 352,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 536,
+    "dns_rules": 539,
     "security": 154,
-    "ecosystem": 935,
+    "ecosystem": 936,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 446
+      "count": 448
     },
     {
       "project": "mihomo",
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 236
+      "count": 237
     },
     {
       "project": "v2ray-rules-dat",
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 218
+      "count": 219
     },
     {
       "project": "Sub-Store",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1231
+      "count": 1235
     },
     {
       "tag": "geosite",
-      "count": 512
+      "count": 515
     },
     {
       "tag": "mihomo",
-      "count": 440
+      "count": 441
     },
     {
       "tag": "MetaCubeX",
@@ -73,19 +73,19 @@
     },
     {
       "tag": "domain-list",
-      "count": 316
+      "count": 318
     },
     {
       "tag": "ruleset",
-      "count": 264
+      "count": 265
     },
     {
       "tag": "geoip",
-      "count": 264
+      "count": 265
     },
     {
       "tag": "xray-core",
-      "count": 215
+      "count": 216
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "x-ui",
-      "count": 155
+      "count": 156
     },
     {
       "tag": "panel",
-      "count": 155
+      "count": 156
     },
     {
       "tag": "sing-box",
@@ -136,8 +136,8 @@
       "count": 96
     }
   ],
-  "importantCount": 1237,
+  "importantCount": 1240,
   "breakingCount": 120,
   "securityCount": 208,
-  "updatedAt": "2026-12-08T06:05:33.764Z"
+  "updatedAt": "2026-12-08T10:59:48.070Z"
 }
