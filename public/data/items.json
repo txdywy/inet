@@ -1,5 +1,41 @@
 [
   {
+    "id": "bed31c103149a347",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612082203",
+    "summary": "Released on 202612082203",
+    "rawTitle": "Released on 202612082203",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612082203",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612082203",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-08T22:04:30Z",
+    "fetchedAt": "2026-12-08T23:36:30.253Z",
+    "firstSeenAt": "2026-12-08T23:36:33.026Z",
+    "updatedAt": "2026-12-08T23:36:33.026Z",
+    "hash": "bed31c103149a347"
+  },
+  {
     "id": "3e1100e187cce377",
     "title": "sub-store-org/Sub-Store 2.44.45",
     "summary": "2.44.45",
@@ -46842,6 +46878,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "2953bd55d7519cf6",
+    "title": "MHSanaei/3x-ui Dev build fa1c2997",
+    "summary": "Dev build fa1c2997",
+    "rawTitle": "Dev build fa1c2997",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=fa1c2997be599b6a44fcac99976623009bf35f97\nbuilt=2026-12-08T23:03:44Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-08T23:36:28.930Z",
+    "firstSeenAt": "2026-12-08T23:36:32.203Z",
+    "updatedAt": "2026-12-08T23:36:32.203Z",
+    "hash": "2953bd55d7519cf6"
   },
   {
     "id": "f72115872d71a184",
