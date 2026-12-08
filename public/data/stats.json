@@ -1,6 +1,6 @@
 {
   "totalItems": 2418,
-  "last24h": 4,
+  "last24h": 3,
   "last7d": 52,
   "byCategory": {
     "core": 350,
@@ -139,5 +139,5 @@
   "importantCount": 1237,
   "breakingCount": 120,
   "securityCount": 208,
-  "updatedAt": "2026-12-08T02:09:56.157Z"
+  "updatedAt": "2026-12-08T06:05:33.764Z"
 }
