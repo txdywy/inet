@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1229,
-    "category": "security"
+    "count": 1231,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 511,
+    "count": 512,
     "category": "dns_rules"
   },
   {
@@ -26,17 +26,17 @@
   },
   {
     "tag": "ruleset",
-    "count": 263,
+    "count": 264,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 263,
+    "count": 264,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 214,
+    "count": 215,
     "category": "security"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "x-ui",
-    "count": 154,
+    "count": 155,
     "category": "security"
   },
   {
     "tag": "panel",
-    "count": 154,
+    "count": 155,
     "category": "security"
   },
   {
