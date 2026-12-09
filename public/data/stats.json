@@ -1,7 +1,7 @@
 {
-  "totalItems": 2430,
-  "last24h": 6,
-  "last7d": 49,
+  "totalItems": 2435,
+  "last24h": 8,
+  "last7d": 51,
   "byCategory": {
     "core": 350,
     "client": 352,
@@ -9,7 +9,7 @@
     "protocol": 57,
     "dns_rules": 543,
     "security": 154,
-    "ecosystem": 940,
+    "ecosystem": 945,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 239
+      "count": 240
     },
     {
       "project": "v2ray-rules-dat",
@@ -35,7 +35,7 @@
     },
     {
       "project": "Sub-Store",
-      "count": 215
+      "count": 219
     },
     {
       "project": "metacubexd",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1243
+      "count": 1248
     },
     {
       "tag": "geosite",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 218
+      "count": 219
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "x-ui",
-      "count": 158
+      "count": 159
     },
     {
       "tag": "panel",
-      "count": 158
+      "count": 159
     },
     {
       "tag": "sing-box",
@@ -124,20 +124,20 @@
       "count": 109
     },
     {
+      "tag": "sub-store",
+      "count": 102
+    },
+    {
+      "tag": "subscription",
+      "count": 102
+    },
+    {
       "tag": "meta",
       "count": 101
-    },
-    {
-      "tag": "v2ray",
-      "count": 100
-    },
-    {
-      "tag": "sub-store",
-      "count": 98
     }
   ],
-  "importantCount": 1248,
+  "importantCount": 1253,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-09T11:34:51.554Z"
+  "updatedAt": "2026-12-09T21:15:37.283Z"
 }
