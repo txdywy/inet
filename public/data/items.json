@@ -1,5 +1,40 @@
 [
   {
+    "id": "e3ee65517a7b0618",
+    "title": "v2fly/domain-list-community 20261210040053",
+    "summary": "20261210040053",
+    "rawTitle": "20261210040053",
+    "rawBody": "## What's Changed\n* qingtingfm: add more domains by @MkQtS in https://github.com/v2fly/domain-list-community/pull/4440\n\n\n**Full Changelog**: https://github.com/v2fly/domain-list-community/compare/20261209110047...20261210040053",
+    "sourceType": "github_release",
+    "sourceName": "v2fly/domain-list-community",
+    "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/tag/20261210040053",
+    "project": "domain-list-community",
+    "repo": "v2fly/domain-list-community",
+    "slug": "domain-list-community",
+    "version": "20261210040053",
+    "category": "dns_rules",
+    "tags": [
+      "geosite",
+      "domain-list",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-10T04:01:02Z",
+    "fetchedAt": "2026-12-10T07:35:42.888Z",
+    "firstSeenAt": "2026-12-10T07:35:44.528Z",
+    "updatedAt": "2026-12-10T07:35:44.528Z",
+    "hash": "e3ee65517a7b0618"
+  },
+  {
     "id": "10c8ab6352aed967",
     "title": "Loyalsoldier/v2ray-rules-dat Released on 202612092204",
     "summary": "Released on 202612092204",
@@ -75580,6 +75615,48 @@
     "firstSeenAt": "2026-05-07T04:09:04.362Z",
     "updatedAt": "2026-05-07T04:09:04.362Z",
     "hash": "5e6adb84fbb7f312"
+  },
+  {
+    "id": "fb5c43963f6c3743",
+    "title": "MetaCubeX/mihomo Prerelease-Alpha",
+    "summary": "Prerelease-Alpha",
+    "rawTitle": "Prerelease-Alpha",
+    "rawBody": "Release created at  Thu Dec 10 14:55:13 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n<br>\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: use correct format verb for subscription-userinfo parse errors by @AaronChen0 in https://github.com/MetaCubeX/mihomo/pull/3455\n* feat(snell): support optional userkey for Snell v6 outbound by @CatMsg in https://github.com/MetaCubeX/mihomo/pull/3460\n* fix(xhttp): skip expired entries when picking reusable connections by @echoowall in https://github.com/MetaCubeX/mihomo/pull/3479\n* feat: allow disable redir-host mapping in fake-ip mode by @i40e in https://github.com/MetaCubeX/mihomo/pull/3496\n* fix: correct msftncsi hostname typo in default fake-ip-filter by @xiky in https://github.com/MetaCubeX/mihomo/pull/3481\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3514\n* feat: add WebSocket support to GOST relay by @ztywyj in https://github.com/MetaCubeX/mihomo/pull/3507\n* fix(adapter): close the outbound when smux options are invalid by @lovitus in https://github.com/MetaCubeX/mihomo/pull/3517\n* fix: avoid xhttp init panic when the system clock is wrong by @BukeLy in https://github.com/MetaCubeX/mihomo/pull/3521\n* fix: pass valid rAddrPort in Tailscale SystemPacketListener by @chenx-dust in https://github.com/MetaCubeX/mihomo/pull/3535\n* fix(hysteria): reset defragger when FragCount does not match by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3537\n* feat: allow configuring XHTTP HTTP/2 stream receive window by @Chen017 in https://github.com/MetaCubeX/mihomo/pull/3331\n* fix(vmess): validate websocket upgrade and Hijacker before writing 101 by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3538\n* fix(dns): forget in-flight lookups on ResetConnection by @abh1g in https://github.com/MetaCubeX/mihomo/pull/3533\n* fix: do not cache zero-byte closed connections in sniffer skipList by @semanym in https://github.com/MetaCubeX/mihomo/pull/3550\n* fix: apply ech-opts in tuic outbound dial by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3564\n* fix: keep snell inbound records in sync across read deadlines by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3597\n* fix(convert): decode Hysteria2 URI userinfo by @nikolya-prodigy in https://github.com/MetaCubeX/mihomo/pull/3575\n\n## New Contributors\n* @CatMsg made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3460\n* @echoowall made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3479\n* @i40e made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3496\n* @xiky made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3481\n* @lovitus made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3517\n* @BukeLy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3521\n* @Rerowros made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3537\n* @Chen017 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3331\n* @abh1g made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3533\n* @semanym made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3550\n* @Henglie made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3564\n* @nikolya-prodigy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3575\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...Prerelease-Alpha",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/mihomo",
+    "sourceUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+    "project": "mihomo",
+    "repo": "MetaCubeX/mihomo",
+    "slug": "mihomo",
+    "version": "Prerelease-Alpha",
+    "category": "core",
+    "tags": [
+      "mihomo",
+      "clash",
+      "meta",
+      "xhttp",
+      "hysteria2",
+      "tuic",
+      "ech",
+      "gost",
+      "snell",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2024-08-12T17:01:02Z",
+    "fetchedAt": "2026-12-10T07:35:29.449Z",
+    "firstSeenAt": "2026-12-10T07:35:43.715Z",
+    "updatedAt": "2026-12-10T07:35:43.715Z",
+    "hash": "fb5c43963f6c3743"
   },
   {
     "id": "d4e4d09f4598d703",

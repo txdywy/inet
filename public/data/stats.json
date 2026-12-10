@@ -1,13 +1,13 @@
 {
-  "totalItems": 2437,
+  "totalItems": 2439,
   "last24h": 8,
-  "last7d": 50,
+  "last7d": 49,
   "byCategory": {
-    "core": 350,
+    "core": 351,
     "client": 352,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 544,
+    "dns_rules": 545,
     "security": 154,
     "ecosystem": 946,
     "trend": 0
@@ -15,11 +15,11 @@
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 450
+      "count": 451
     },
     {
       "project": "mihomo",
-      "count": 248
+      "count": 249
     },
     {
       "project": "3x-ui",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1250
+      "count": 1252
     },
     {
       "tag": "geosite",
-      "count": 520
+      "count": 521
     },
     {
       "tag": "mihomo",
-      "count": 442
+      "count": 443
     },
     {
       "tag": "MetaCubeX",
@@ -73,7 +73,7 @@
     },
     {
       "tag": "domain-list",
-      "count": 320
+      "count": 321
     },
     {
       "tag": "ruleset",
@@ -105,7 +105,7 @@
     },
     {
       "tag": "clash",
-      "count": 138
+      "count": 139
     },
     {
       "tag": "vless",
@@ -117,7 +117,7 @@
     },
     {
       "tag": "xhttp",
-      "count": 111
+      "count": 112
     },
     {
       "tag": "domain-list-community",
@@ -133,11 +133,11 @@
     },
     {
       "tag": "meta",
-      "count": 101
+      "count": 102
     }
   ],
-  "importantCount": 1255,
+  "importantCount": 1256,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-10T03:12:32.063Z"
+  "updatedAt": "2026-12-10T07:35:45.039Z"
 }

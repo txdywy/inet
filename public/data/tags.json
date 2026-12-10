@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1250,
+    "count": 1252,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 520,
+    "count": 521,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 442,
+    "count": 443,
     "category": "dns_rules"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 320,
+    "count": 321,
     "category": "dns_rules"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "tag": "clash",
-    "count": 138,
+    "count": 139,
     "category": "ecosystem"
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "tag": "xhttp",
-    "count": 111,
+    "count": 112,
     "category": "security"
   },
   {
@@ -96,7 +96,7 @@
   },
   {
     "tag": "meta",
-    "count": 101,
+    "count": 102,
     "category": "security"
   },
   {
@@ -115,12 +115,17 @@
     "category": "ecosystem"
   },
   {
+    "tag": "ech",
+    "count": 83,
+    "category": "security"
+  },
+  {
     "tag": "3x-ui",
     "count": 83,
     "category": "client"
   },
   {
-    "tag": "ech",
+    "tag": "hysteria2",
     "count": 82,
     "category": "security"
   },
@@ -128,11 +133,6 @@
     "tag": "metacubexd",
     "count": 82,
     "category": "client"
-  },
-  {
-    "tag": "hysteria2",
-    "count": 81,
-    "category": "security"
   },
   {
     "tag": "OpenVPN",
@@ -161,7 +161,7 @@
   },
   {
     "tag": "tuic",
-    "count": 65,
+    "count": 66,
     "category": "core"
   },
   {
@@ -210,14 +210,14 @@
     "category": "security"
   },
   {
+    "tag": "snell",
+    "count": 42,
+    "category": "ecosystem"
+  },
+  {
     "tag": "代理工具",
     "count": 42,
     "category": "core"
-  },
-  {
-    "tag": "snell",
-    "count": 41,
-    "category": "ecosystem"
   },
   {
     "tag": "SagerNet",
@@ -228,6 +228,11 @@
     "tag": "openwrt",
     "count": 40,
     "category": "security"
+  },
+  {
+    "tag": "gost",
+    "count": 38,
+    "category": "core"
   },
   {
     "tag": "Linux",
@@ -243,11 +248,6 @@
     "tag": "android",
     "count": 37,
     "category": "security"
-  },
-  {
-    "tag": "gost",
-    "count": 37,
-    "category": "core"
   },
   {
     "tag": "naiveproxy",
