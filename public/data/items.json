@@ -1,5 +1,110 @@
 [
   {
+    "id": "54a5289213cd3db8",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612102204",
+    "summary": "Released on 202612102204",
+    "rawTitle": "Released on 202612102204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612102204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612102204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-10T22:05:27Z",
+    "fetchedAt": "2026-12-10T22:59:07.544Z",
+    "firstSeenAt": "2026-12-10T22:59:12.451Z",
+    "updatedAt": "2026-12-10T22:59:12.451Z",
+    "hash": "54a5289213cd3db8"
+  },
+  {
+    "id": "9d687befda69595a",
+    "title": "MetaCubeX/metacubexd v1.279.1",
+    "summary": "v1.279.1",
+    "rawTitle": "v1.279.1",
+    "rawBody": "## [1.279.1](https://github.com/MetaCubeX/metacubexd/compare/v1.279.0...v1.279.1) (2026-12-10)\n\n\n### Bug Fixes\n\n* **agent:** harden supervisor lifecycle, scheduler, validation and split router ([530d078](https://github.com/MetaCubeX/metacubexd/commit/530d0786d5c5f40847d45beb6968847d349e1187))\n* **config-editor:** prevent conflict mutations and split editor modules ([31522ea](https://github.com/MetaCubeX/metacubexd/commit/31522ea69c4b6c5cffec21affffea708736a269e))\n* **desktop:** eliminate sysproxy shell injection, harden helper IPC and split main ([0304b87](https://github.com/MetaCubeX/metacubexd/commit/0304b87329bea8f6e81620f16f7df5f8a9c146e8))\n* **server:** unify control auth, fix SPA fallback path and add shutdown cleanup ([644bbe6](https://github.com/MetaCubeX/metacubexd/commit/644bbe6620a30be33c0ddd8ba199355100846449))\n* **ui:** fix connection/shortcut/latency bugs, clean dead code and split views ([b02eb47](https://github.com/MetaCubeX/metacubexd/commit/b02eb47b123bc582efb09669a40e582231045032))",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/metacubexd",
+    "sourceUrl": "https://github.com/MetaCubeX/metacubexd/releases/tag/v1.279.1",
+    "project": "metacubexd",
+    "repo": "MetaCubeX/metacubexd",
+    "slug": "metacubexd",
+    "version": "1.279.1",
+    "category": "ecosystem",
+    "tags": [
+      "dashboard",
+      "mihomo",
+      "clash",
+      "release"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-10T19:43:12Z",
+    "fetchedAt": "2026-12-10T22:59:07.860Z",
+    "firstSeenAt": "2026-12-10T22:59:10.830Z",
+    "updatedAt": "2026-12-10T22:59:10.830Z",
+    "hash": "9d687befda69595a"
+  },
+  {
+    "id": "f5e311b7290bc732",
+    "title": "MetaCubeX/metacubexd v1.279.0",
+    "summary": "v1.279.0",
+    "rawTitle": "v1.279.0",
+    "rawBody": "## [1.279.0](https://github.com/MetaCubeX/metacubexd/compare/v1.278.1...v1.279.0) (2026-12-10)\n\n\n### Features\n\n* **agent,ui:** add scheduled WebDAV backups ([#2296](https://github.com/MetaCubeX/metacubexd/issues/2296)) ([2fc89b4](https://github.com/MetaCubeX/metacubexd/commit/2fc89b4121184ab34318bd01794316d6dc4a347a))\n* **ui:** add Arabic (ar) locale ([#2297](https://github.com/MetaCubeX/metacubexd/issues/2297)) ([eea9466](https://github.com/MetaCubeX/metacubexd/commit/eea946691b1e6d0b09a8ef71495b9c0e757dd91c))\n* **ui:** bring the group actions to the master-detail view ([#2291](https://github.com/MetaCubeX/metacubexd/issues/2291)) ([883922d](https://github.com/MetaCubeX/metacubexd/commit/883922d4d5fe43f09e64cc4d040be5ec04c2fbff))\n* **ui:** edit DNS through the managed Profile editor ([#2300](https://github.com/MetaCubeX/metacubexd/issues/2300)) ([4095b70](https://github.com/MetaCubeX/metacubexd/commit/4095b706da43ac030752964f9bfeafce549f6e9d))\n* **ui:** label and align panel/kernel version badges ([#2292](https://github.com/MetaCubeX/metacubexd/issues/2292)) ([80a05c2](https://github.com/MetaCubeX/metacubexd/commit/80a05c204b55f2baf40fa09cc00eb9fd334494ca))\n\n\n### Bug Fixes\n\n* **agent:** compare the control API token in constant time ([#2301](https://github.com/MetaCubeX/metacubexd/issues/2301)) ([b007114](https://github.com/MetaCubeX/metacubexd/commit/b0071143004867b94164efc4ff54b84bb756a003))\n* **ui:** retrieve latency for selector/fallback/urltest/loadbalance groups ([#2294](https://github.com/MetaCubeX/metacubexd/issues/2294)) ([0656190](https://github.com/MetaCubeX/metacubexd/commit/0656190181ce46634da79e431fee72ec8de874ff))\n* **ui:** show unknown, not clean, when an IP answer has no VPN flag ([#2298](https://github.com/MetaCubeX/metacubexd/issues/2298)) ([e3f9c12](https://github.com/MetaCubeX/metacubexd/commit/e3f9c127d6bfc628d1b2a7fdd42c55879fa9a174))",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/metacubexd",
+    "sourceUrl": "https://github.com/MetaCubeX/metacubexd/releases/tag/v1.279.0",
+    "project": "metacubexd",
+    "repo": "MetaCubeX/metacubexd",
+    "slug": "metacubexd",
+    "version": "1.279.0",
+    "category": "ecosystem",
+    "tags": [
+      "dashboard",
+      "mihomo",
+      "clash",
+      "panel",
+      "release"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-10T19:21:53Z",
+    "fetchedAt": "2026-12-10T22:59:07.860Z",
+    "firstSeenAt": "2026-12-10T22:59:11.641Z",
+    "updatedAt": "2026-12-10T22:59:11.641Z",
+    "hash": "f5e311b7290bc732"
+  },
+  {
     "id": "ef549d3c6817e272",
     "title": "MetaCubeX/meta-rules-dat Release 2026-12-10 18:34",
     "summary": "Release 2026-12-10 18:34",
@@ -47244,6 +47349,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "3a140dbf22c6f55b",
+    "title": "MHSanaei/3x-ui Dev build da09b699",
+    "summary": "Dev build da09b699",
+    "rawTitle": "Dev build da09b699",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=da09b699e5cbde21777cdd9d02631094eaeb2816\nbuilt=2026-12-10T19:47:11Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-10T22:59:06.128Z",
+    "firstSeenAt": "2026-12-10T22:59:10.009Z",
+    "updatedAt": "2026-12-10T22:59:10.009Z",
+    "hash": "3a140dbf22c6f55b"
   },
   {
     "id": "877ae4db362e0d14",

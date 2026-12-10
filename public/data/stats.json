@@ -1,15 +1,15 @@
 {
-  "totalItems": 2441,
-  "last24h": 6,
+  "totalItems": 2445,
+  "last24h": 5,
   "last7d": 45,
   "byCategory": {
     "core": 351,
     "client": 352,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 546,
+    "dns_rules": 547,
     "security": 154,
-    "ecosystem": 947,
+    "ecosystem": 950,
     "trend": 0
   },
   "topProjects": [
@@ -23,11 +23,11 @@
     },
     {
       "project": "3x-ui",
-      "count": 242
+      "count": 243
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 227
+      "count": 228
     },
     {
       "project": "meta-rules-dat",
@@ -39,7 +39,7 @@
     },
     {
       "project": "metacubexd",
-      "count": 106
+      "count": 108
     },
     {
       "project": "sing-box",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1254
+      "count": 1258
     },
     {
       "tag": "geosite",
-      "count": 522
+      "count": 523
     },
     {
       "tag": "mihomo",
-      "count": 444
+      "count": 446
     },
     {
       "tag": "MetaCubeX",
@@ -77,35 +77,35 @@
     },
     {
       "tag": "ruleset",
-      "count": 269
+      "count": 270
     },
     {
       "tag": "geoip",
-      "count": 269
+      "count": 270
     },
     {
       "tag": "xray-core",
-      "count": 221
+      "count": 222
     },
     {
       "tag": "v2fly",
       "count": 203
     },
     {
-      "tag": "x-ui",
-      "count": 161
+      "tag": "panel",
+      "count": 163
     },
     {
-      "tag": "panel",
-      "count": 161
+      "tag": "x-ui",
+      "count": 162
+    },
+    {
+      "tag": "clash",
+      "count": 141
     },
     {
       "tag": "sing-box",
       "count": 141
-    },
-    {
-      "tag": "clash",
-      "count": 139
     },
     {
       "tag": "vless",
@@ -136,8 +136,8 @@
       "count": 102
     }
   ],
-  "importantCount": 1258,
+  "importantCount": 1261,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-10T14:32:54.321Z"
+  "updatedAt": "2026-12-10T22:59:12.866Z"
 }

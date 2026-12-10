@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1254,
+    "count": 1258,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 522,
+    "count": 523,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 444,
-    "category": "dns_rules"
+    "count": 446,
+    "category": "ecosystem"
   },
   {
     "tag": "MetaCubeX",
@@ -26,17 +26,17 @@
   },
   {
     "tag": "ruleset",
-    "count": 269,
+    "count": 270,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 269,
+    "count": 270,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 221,
+    "count": 222,
     "category": "security"
   },
   {
@@ -45,24 +45,24 @@
     "category": "ecosystem"
   },
   {
+    "tag": "panel",
+    "count": 163,
+    "category": "ecosystem"
+  },
+  {
     "tag": "x-ui",
-    "count": 161,
+    "count": 162,
     "category": "security"
   },
   {
-    "tag": "panel",
-    "count": 161,
-    "category": "security"
+    "tag": "clash",
+    "count": 141,
+    "category": "ecosystem"
   },
   {
     "tag": "sing-box",
     "count": 141,
     "category": "client"
-  },
-  {
-    "tag": "clash",
-    "count": 139,
-    "category": "ecosystem"
   },
   {
     "tag": "vless",
@@ -385,6 +385,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "dashboard",
+    "count": 22,
+    "category": "ecosystem"
+  },
+  {
     "tag": "v2rayng",
     "count": 22,
     "category": "security"
@@ -403,11 +408,6 @@
     "tag": "ssrplus",
     "count": 20,
     "category": "security"
-  },
-  {
-    "tag": "dashboard",
-    "count": 20,
-    "category": "ecosystem"
   },
   {
     "tag": "anytls",
