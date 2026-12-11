@@ -1,15 +1,15 @@
 {
-  "totalItems": 2451,
-  "last24h": 7,
+  "totalItems": 2455,
+  "last24h": 9,
   "last7d": 47,
   "byCategory": {
     "core": 354,
     "client": 353,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 547,
+    "dns_rules": 548,
     "security": 154,
-    "ecosystem": 952,
+    "ecosystem": 955,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 245
+      "count": 246
     },
     {
       "project": "v2ray-rules-dat",
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 221
+      "count": 222
     },
     {
       "project": "Sub-Store",
@@ -39,7 +39,7 @@
     },
     {
       "project": "metacubexd",
-      "count": 108
+      "count": 110
     },
     {
       "project": "sing-box",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1264
+      "count": 1268
     },
     {
       "tag": "geosite",
-      "count": 523
+      "count": 524
     },
     {
       "tag": "mihomo",
-      "count": 447
+      "count": 450
     },
     {
       "tag": "MetaCubeX",
@@ -77,15 +77,15 @@
     },
     {
       "tag": "ruleset",
-      "count": 270
+      "count": 271
     },
     {
       "tag": "geoip",
-      "count": 270
+      "count": 271
     },
     {
       "tag": "xray-core",
-      "count": 225
+      "count": 226
     },
     {
       "tag": "v2fly",
@@ -93,19 +93,19 @@
     },
     {
       "tag": "panel",
-      "count": 165
+      "count": 166
     },
     {
       "tag": "x-ui",
-      "count": 164
+      "count": 165
+    },
+    {
+      "tag": "clash",
+      "count": 144
     },
     {
       "tag": "sing-box",
       "count": 143
-    },
-    {
-      "tag": "clash",
-      "count": 142
     },
     {
       "tag": "vless",
@@ -136,8 +136,8 @@
       "count": 102
     }
   ],
-  "importantCount": 1266,
+  "importantCount": 1269,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-11T09:10:36.390Z"
+  "updatedAt": "2026-12-11T15:16:49.477Z"
 }

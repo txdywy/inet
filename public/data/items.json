@@ -1,5 +1,110 @@
 [
   {
+    "id": "7abac0954d5ae5f7",
+    "title": "MetaCubeX/metacubexd v1.280.1",
+    "summary": "v1.280.1",
+    "rawTitle": "v1.280.1",
+    "rawBody": "## [1.280.1](https://github.com/MetaCubeX/metacubexd/compare/v1.280.0...v1.280.1) (2026-12-11)\n\n\n### Bug Fixes\n\n* **agent:** invoke System32 bsdtar explicitly for Windows zip extraction ([9841e62](https://github.com/MetaCubeX/metacubexd/commit/9841e627672f693e15b62525874d29f74f62115e))",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/metacubexd",
+    "sourceUrl": "https://github.com/MetaCubeX/metacubexd/releases/tag/v1.280.1",
+    "project": "metacubexd",
+    "repo": "MetaCubeX/metacubexd",
+    "slug": "metacubexd",
+    "version": "1.280.1",
+    "category": "ecosystem",
+    "tags": [
+      "dashboard",
+      "mihomo",
+      "clash",
+      "release"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "importance": 2,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-11T12:29:31Z",
+    "fetchedAt": "2026-12-11T15:16:44.152Z",
+    "firstSeenAt": "2026-12-11T15:16:47.302Z",
+    "updatedAt": "2026-12-11T15:16:47.302Z",
+    "hash": "7abac0954d5ae5f7"
+  },
+  {
+    "id": "de87576b9140a6d3",
+    "title": "MetaCubeX/metacubexd v1.280.0",
+    "summary": "v1.280.0",
+    "rawTitle": "v1.280.0",
+    "rawBody": "## [1.280.0](https://github.com/MetaCubeX/metacubexd/compare/v1.279.1...v1.280.0) (2026-12-11)\n\n\n### Features\n\n* **ui:** support cross-origin credentials for cookie-authenticated backends ([3d34445](https://github.com/MetaCubeX/metacubexd/commit/3d34445df89e239bfb603c5027e27178395b4810)), closes [#2302](https://github.com/MetaCubeX/metacubexd/issues/2302)\n\n\n### Bug Fixes\n\n* **desktop:** load compiled ESM preload bundle index.mjs ([6c1fb23](https://github.com/MetaCubeX/metacubexd/commit/6c1fb23dea9315e029dad5e9fd26f40270b06f8f)), closes [#2306](https://github.com/MetaCubeX/metacubexd/issues/2306)\n* **ui:** keep mobile dock More button within bounds and use rem label sizing ([c99f76a](https://github.com/MetaCubeX/metacubexd/commit/c99f76ad41d3b79cac2d78d0b521b94bdb847d88)), closes [#2299](https://github.com/MetaCubeX/metacubexd/issues/2299)",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/metacubexd",
+    "sourceUrl": "https://github.com/MetaCubeX/metacubexd/releases/tag/v1.280.0",
+    "project": "metacubexd",
+    "repo": "MetaCubeX/metacubexd",
+    "slug": "metacubexd",
+    "version": "1.280.0",
+    "category": "ecosystem",
+    "tags": [
+      "dashboard",
+      "mihomo",
+      "clash",
+      "release"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-11T12:11:57Z",
+    "fetchedAt": "2026-12-11T15:16:44.152Z",
+    "firstSeenAt": "2026-12-11T15:16:48.124Z",
+    "updatedAt": "2026-12-11T15:16:48.124Z",
+    "hash": "de87576b9140a6d3"
+  },
+  {
+    "id": "c916215b436af8dc",
+    "title": "MetaCubeX/meta-rules-dat Release 2026-12-11 19:38",
+    "summary": "Release 2026-12-11 19:38",
+    "rawTitle": "Release 2026-12-11 19:38",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/meta-rules-dat",
+    "sourceUrl": "https://github.com/MetaCubeX/meta-rules-dat/releases/tag/latest",
+    "project": "meta-rules-dat",
+    "repo": "MetaCubeX/meta-rules-dat",
+    "slug": "meta-rules-dat",
+    "version": "latest",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "mihomo",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-11T11:41:34Z",
+    "fetchedAt": "2026-12-11T15:16:44.123Z",
+    "firstSeenAt": "2026-12-11T15:16:48.935Z",
+    "updatedAt": "2026-12-11T15:16:48.935Z",
+    "hash": "c916215b436af8dc"
+  },
+  {
     "id": "d6bcb3be2f633943",
     "title": "2dust/v2rayN 8.0.4",
     "summary": "8.0.4",
@@ -47462,6 +47567,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "e5664dfba8f30fde",
+    "title": "MHSanaei/3x-ui Dev build e4d941ee",
+    "summary": "Dev build e4d941ee",
+    "rawTitle": "Dev build e4d941ee",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=e4d941ee96bbf7b1b621450896c3574d1b319e45\nbuilt=2026-12-11T13:49:01Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-11T15:16:42.812Z",
+    "firstSeenAt": "2026-12-11T15:16:46.482Z",
+    "updatedAt": "2026-12-11T15:16:46.482Z",
+    "hash": "e5664dfba8f30fde"
   },
   {
     "id": "b4a62457e361b05c",
