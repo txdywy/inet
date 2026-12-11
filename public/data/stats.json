@@ -1,15 +1,15 @@
 {
-  "totalItems": 2445,
-  "last24h": 5,
-  "last7d": 45,
+  "totalItems": 2448,
+  "last24h": 6,
+  "last7d": 47,
   "byCategory": {
-    "core": 351,
+    "core": 353,
     "client": 352,
     "router": 34,
     "protocol": 57,
     "dns_rules": 547,
     "security": 154,
-    "ecosystem": 950,
+    "ecosystem": 951,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 243
+      "count": 244
     },
     {
       "project": "v2ray-rules-dat",
@@ -43,7 +43,7 @@
     },
     {
       "project": "sing-box",
-      "count": 87
+      "count": 89
     },
     {
       "project": "gost",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1258
+      "count": 1261
     },
     {
       "tag": "geosite",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 222
+      "count": 223
     },
     {
       "tag": "v2fly",
@@ -93,23 +93,23 @@
     },
     {
       "tag": "panel",
-      "count": 163
+      "count": 164
     },
     {
       "tag": "x-ui",
-      "count": 162
+      "count": 163
+    },
+    {
+      "tag": "sing-box",
+      "count": 143
     },
     {
       "tag": "clash",
       "count": 141
     },
     {
-      "tag": "sing-box",
-      "count": 141
-    },
-    {
       "tag": "vless",
-      "count": 117
+      "count": 119
     },
     {
       "tag": "Sub-Store",
@@ -136,8 +136,8 @@
       "count": 102
     }
   ],
-  "importantCount": 1261,
+  "importantCount": 1264,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-10T22:59:12.866Z"
+  "updatedAt": "2026-12-11T05:56:30.457Z"
 }

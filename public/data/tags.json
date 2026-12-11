@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1258,
-    "category": "dns_rules"
+    "count": 1261,
+    "category": "core"
   },
   {
     "tag": "geosite",
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 222,
+    "count": 223,
     "category": "security"
   },
   {
@@ -46,13 +46,18 @@
   },
   {
     "tag": "panel",
-    "count": 163,
+    "count": 164,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 162,
+    "count": 163,
     "category": "security"
+  },
+  {
+    "tag": "sing-box",
+    "count": 143,
+    "category": "core"
   },
   {
     "tag": "clash",
@@ -60,14 +65,9 @@
     "category": "ecosystem"
   },
   {
-    "tag": "sing-box",
-    "count": 141,
-    "category": "client"
-  },
-  {
     "tag": "vless",
-    "count": 117,
-    "category": "security"
+    "count": 119,
+    "category": "core"
   },
   {
     "tag": "Sub-Store",
@@ -115,6 +115,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "hysteria2",
+    "count": 84,
+    "category": "core"
+  },
+  {
     "tag": "ech",
     "count": 83,
     "category": "security"
@@ -123,11 +128,6 @@
     "tag": "3x-ui",
     "count": 83,
     "category": "client"
-  },
-  {
-    "tag": "hysteria2",
-    "count": 82,
-    "category": "security"
   },
   {
     "tag": "metacubexd",
@@ -150,6 +150,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "tuic",
+    "count": 68,
+    "category": "core"
+  },
+  {
     "tag": "rules",
     "count": 67,
     "category": "ecosystem"
@@ -158,11 +163,6 @@
     "tag": "wireguard",
     "count": 66,
     "category": "ecosystem"
-  },
-  {
-    "tag": "tuic",
-    "count": 66,
-    "category": "core"
   },
   {
     "tag": "开发版本",
