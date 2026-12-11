@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1261,
-    "category": "core"
+    "count": 1264,
+    "category": "client"
   },
   {
     "tag": "geosite",
@@ -11,7 +11,7 @@
   },
   {
     "tag": "mihomo",
-    "count": 446,
+    "count": 447,
     "category": "ecosystem"
   },
   {
@@ -36,8 +36,8 @@
   },
   {
     "tag": "xray-core",
-    "count": 223,
-    "category": "security"
+    "count": 225,
+    "category": "client"
   },
   {
     "tag": "v2fly",
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 164,
+    "count": 165,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 163,
+    "count": 164,
     "category": "security"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "tag": "clash",
-    "count": 141,
+    "count": 142,
     "category": "ecosystem"
   },
   {
@@ -76,13 +76,18 @@
   },
   {
     "tag": "xhttp",
-    "count": 112,
+    "count": 113,
     "category": "security"
   },
   {
     "tag": "domain-list-community",
     "count": 109,
     "category": "ecosystem"
+  },
+  {
+    "tag": "meta",
+    "count": 103,
+    "category": "security"
   },
   {
     "tag": "sub-store",
@@ -93,11 +98,6 @@
     "tag": "subscription",
     "count": 102,
     "category": "ecosystem"
-  },
-  {
-    "tag": "meta",
-    "count": 102,
-    "category": "security"
   },
   {
     "tag": "v2ray",
@@ -116,12 +116,12 @@
   },
   {
     "tag": "hysteria2",
-    "count": 84,
+    "count": 85,
     "category": "core"
   },
   {
     "tag": "ech",
-    "count": 83,
+    "count": 84,
     "category": "security"
   },
   {
@@ -151,7 +151,7 @@
   },
   {
     "tag": "tuic",
-    "count": 68,
+    "count": 69,
     "category": "core"
   },
   {
@@ -200,6 +200,11 @@
     "category": "core"
   },
   {
+    "tag": "snell",
+    "count": 43,
+    "category": "ecosystem"
+  },
+  {
     "tag": "dat",
     "count": 43,
     "category": "ecosystem"
@@ -208,11 +213,6 @@
     "tag": "reality",
     "count": 42,
     "category": "security"
-  },
-  {
-    "tag": "snell",
-    "count": 42,
-    "category": "ecosystem"
   },
   {
     "tag": "代理工具",
@@ -231,7 +231,7 @@
   },
   {
     "tag": "gost",
-    "count": 38,
+    "count": 39,
     "category": "core"
   },
   {
@@ -360,14 +360,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "warp",
+    "count": 24,
+    "category": "client"
+  },
+  {
     "tag": "HTTP/2",
     "count": 24,
     "category": "protocol"
-  },
-  {
-    "tag": "warp",
-    "count": 23,
-    "category": "ecosystem"
   },
   {
     "tag": "luci",
@@ -450,6 +450,16 @@
     "category": "core"
   },
   {
+    "tag": "v2rayn",
+    "count": 17,
+    "category": "client"
+  },
+  {
+    "tag": "windows",
+    "count": 17,
+    "category": "client"
+  },
+  {
     "tag": "desktop",
     "count": 17,
     "category": "client"
@@ -472,16 +482,6 @@
   {
     "tag": "TLSAuth",
     "count": 17,
-    "category": "client"
-  },
-  {
-    "tag": "v2rayn",
-    "count": 16,
-    "category": "client"
-  },
-  {
-    "tag": "windows",
-    "count": 16,
     "category": "client"
   },
   {

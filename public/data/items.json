@@ -1,5 +1,40 @@
 [
   {
+    "id": "d6bcb3be2f633943",
+    "title": "2dust/v2rayN 8.0.4",
+    "summary": "8.0.4",
+    "rawTitle": "8.0.4",
+    "rawBody": "### 本次更新\r\n\r\n- 新增 WebUI 功能，添加无头 WebAPI 支持 - #10300  \r\n- v2rayN WebAPI / WebUI 配置指南 https://github.com/2dust/v2rayN/discussions/10438\r\n- 支持原生 Aot，release中下载带有 aot - #10295 \r\n- 升级 ReactiveUI  ，desktop 版本升级 ProDataGrid ，支持列的动态调整\r\n- 添加 MASQUE warp 支持 - #10498\r\n- 订阅中新增配配置域名预解析功能，可以按设置解析域名为 IP - #10220\r\n- 添加 Xray XDRIVE transport- #10546\r\n- 扩展 CustomOutbound 以支持多个出站 - #10578\r\n- 将 v2rayN WPF 项目重命名为 v2rayN.Windows\r\n- 优化自动更新，通过 GitInfoRefs  - #10668\r\n- WebAPI : 补齐预解析、MASQUE/WARP 与 XDRIVE 配置项\r\n- Desktop 版支持所有表格拖放排序 - #10741\r\n- 添加阿拉伯语 (ar) - #10759\r\n- 将所有路由规则替换为最终的出站路由规则 - #10776\r\n- 订阅分组中增加类型： Group / Subscription \r\n- 订阅菜单中添加 `订阅更新工作流` ，实现基础的订阅后测试等自动化\r\n- 配置右键菜单中添加` 移除不安全的配置` ，删除逻辑是依据 xray 的安全要求；同时测延迟时会自动应用\r\n- 日志每个文件大小限制 20M\r\n\r\n\r\n\r\n \r\n\r\n\r\n \r\n\r\n\r\n\r\n\r\n### [发布文件介绍，不知道下载哪个文件的请看](https://github.com/2dust/v2rayN/wiki/Release-files-introduction)\r\n ",
+    "sourceType": "github_release",
+    "sourceName": "2dust/v2rayN",
+    "sourceUrl": "https://github.com/2dust/v2rayN/releases/tag/8.0.4",
+    "project": "v2rayN",
+    "repo": "2dust/v2rayN",
+    "slug": "v2rayn",
+    "version": "8.0.4",
+    "category": "client",
+    "tags": [
+      "v2rayn",
+      "windows",
+      "xray-core",
+      "warp",
+      "release"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-11T07:41:37Z",
+    "fetchedAt": "2026-12-11T09:10:24.388Z",
+    "firstSeenAt": "2026-12-11T09:10:34.876Z",
+    "updatedAt": "2026-12-11T09:10:34.876Z",
+    "hash": "d6bcb3be2f633943"
+  },
+  {
     "id": "5a70426040a177f5",
     "title": "SagerNet/sing-box 1.15.0-alpha.18",
     "summary": "1.15.0-alpha.18",
@@ -47429,6 +47464,40 @@
     "hash": "e54a070ca4e6a5bf"
   },
   {
+    "id": "b4a62457e361b05c",
+    "title": "MHSanaei/3x-ui Dev build bb136fc2",
+    "summary": "Dev build bb136fc2",
+    "rawTitle": "Dev build bb136fc2",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=bb136fc2e99e7b1addf8c8905de7ae186e544064\nbuilt=2026-12-11T08:35:45Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-11T09:10:30.658Z",
+    "firstSeenAt": "2026-12-11T09:10:35.687Z",
+    "updatedAt": "2026-12-11T09:10:35.687Z",
+    "hash": "b4a62457e361b05c"
+  },
+  {
     "id": "353a662a665f61fa",
     "title": "MHSanaei/3x-ui Dev build 809773f6",
     "summary": "Dev build 809773f6",
@@ -75937,6 +76006,48 @@
     "firstSeenAt": "2026-05-07T04:09:04.362Z",
     "updatedAt": "2026-05-07T04:09:04.362Z",
     "hash": "5e6adb84fbb7f312"
+  },
+  {
+    "id": "82f973d46dc8166a",
+    "title": "MetaCubeX/mihomo Prerelease-Alpha",
+    "summary": "Prerelease-Alpha",
+    "rawTitle": "Prerelease-Alpha",
+    "rawBody": "Release created at  Fri Dec 11 15:51:01 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n<br>\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* fix: use correct format verb for subscription-userinfo parse errors by @AaronChen0 in https://github.com/MetaCubeX/mihomo/pull/3455\n* feat(snell): support optional userkey for Snell v6 outbound by @CatMsg in https://github.com/MetaCubeX/mihomo/pull/3460\n* fix(xhttp): skip expired entries when picking reusable connections by @echoowall in https://github.com/MetaCubeX/mihomo/pull/3479\n* feat: allow disable redir-host mapping in fake-ip mode by @i40e in https://github.com/MetaCubeX/mihomo/pull/3496\n* fix: correct msftncsi hostname typo in default fake-ip-filter by @xiky in https://github.com/MetaCubeX/mihomo/pull/3481\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3514\n* feat: add WebSocket support to GOST relay by @ztywyj in https://github.com/MetaCubeX/mihomo/pull/3507\n* fix(adapter): close the outbound when smux options are invalid by @lovitus in https://github.com/MetaCubeX/mihomo/pull/3517\n* fix: avoid xhttp init panic when the system clock is wrong by @BukeLy in https://github.com/MetaCubeX/mihomo/pull/3521\n* fix: pass valid rAddrPort in Tailscale SystemPacketListener by @chenx-dust in https://github.com/MetaCubeX/mihomo/pull/3535\n* fix(hysteria): reset defragger when FragCount does not match by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3537\n* feat: allow configuring XHTTP HTTP/2 stream receive window by @Chen017 in https://github.com/MetaCubeX/mihomo/pull/3331\n* fix(vmess): validate websocket upgrade and Hijacker before writing 101 by @Rerowros in https://github.com/MetaCubeX/mihomo/pull/3538\n* fix(dns): forget in-flight lookups on ResetConnection by @abh1g in https://github.com/MetaCubeX/mihomo/pull/3533\n* fix: do not cache zero-byte closed connections in sniffer skipList by @semanym in https://github.com/MetaCubeX/mihomo/pull/3550\n* fix: apply ech-opts in tuic outbound dial by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3564\n* fix: keep snell inbound records in sync across read deadlines by @Henglie in https://github.com/MetaCubeX/mihomo/pull/3597\n* fix(convert): decode Hysteria2 URI userinfo by @nikolya-prodigy in https://github.com/MetaCubeX/mihomo/pull/3575\n* fix(convert): keep IPv6 Hysteria2 links with port hopping by @AresWei in https://github.com/MetaCubeX/mihomo/pull/3610\n\n## New Contributors\n* @CatMsg made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3460\n* @echoowall made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3479\n* @i40e made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3496\n* @xiky made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3481\n* @lovitus made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3517\n* @BukeLy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3521\n* @Rerowros made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3537\n* @Chen017 made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3331\n* @abh1g made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3533\n* @semanym made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3550\n* @Henglie made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3564\n* @nikolya-prodigy made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3575\n* @AresWei made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3610\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.34...Prerelease-Alpha",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/mihomo",
+    "sourceUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+    "project": "mihomo",
+    "repo": "MetaCubeX/mihomo",
+    "slug": "mihomo",
+    "version": "Prerelease-Alpha",
+    "category": "core",
+    "tags": [
+      "mihomo",
+      "clash",
+      "meta",
+      "xhttp",
+      "hysteria2",
+      "tuic",
+      "ech",
+      "gost",
+      "snell",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2024-08-12T17:01:02Z",
+    "fetchedAt": "2026-12-11T09:10:19.489Z",
+    "firstSeenAt": "2026-12-11T09:10:34.066Z",
+    "updatedAt": "2026-12-11T09:10:34.066Z",
+    "hash": "82f973d46dc8166a"
   },
   {
     "id": "fb5c43963f6c3743",
