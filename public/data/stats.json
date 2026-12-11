@@ -1,15 +1,15 @@
 {
-  "totalItems": 2455,
-  "last24h": 9,
-  "last7d": 47,
+  "totalItems": 2459,
+  "last24h": 8,
+  "last7d": 45,
   "byCategory": {
-    "core": 354,
+    "core": 355,
     "client": 353,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 548,
+    "dns_rules": 549,
     "security": 154,
-    "ecosystem": 955,
+    "ecosystem": 957,
     "trend": 0
   },
   "topProjects": [
@@ -19,15 +19,15 @@
     },
     {
       "project": "mihomo",
-      "count": 250
+      "count": 251
     },
     {
       "project": "3x-ui",
-      "count": 246
+      "count": 247
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 228
+      "count": 229
     },
     {
       "project": "meta-rules-dat",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1268
+      "count": 1272
     },
     {
       "tag": "geosite",
-      "count": 524
+      "count": 525
     },
     {
       "tag": "mihomo",
-      "count": 450
+      "count": 451
     },
     {
       "tag": "MetaCubeX",
@@ -77,15 +77,15 @@
     },
     {
       "tag": "ruleset",
-      "count": 271
+      "count": 272
     },
     {
       "tag": "geoip",
-      "count": 271
+      "count": 272
     },
     {
       "tag": "xray-core",
-      "count": 226
+      "count": 227
     },
     {
       "tag": "v2fly",
@@ -93,15 +93,15 @@
     },
     {
       "tag": "panel",
-      "count": 166
+      "count": 167
     },
     {
       "tag": "x-ui",
-      "count": 165
+      "count": 166
     },
     {
       "tag": "clash",
-      "count": 144
+      "count": 145
     },
     {
       "tag": "sing-box",
@@ -117,7 +117,7 @@
     },
     {
       "tag": "xhttp",
-      "count": 113
+      "count": 114
     },
     {
       "tag": "domain-list-community",
@@ -125,7 +125,7 @@
     },
     {
       "tag": "meta",
-      "count": 103
+      "count": 104
     },
     {
       "tag": "sub-store",
@@ -136,8 +136,8 @@
       "count": 102
     }
   ],
-  "importantCount": 1269,
+  "importantCount": 1272,
   "breakingCount": 121,
   "securityCount": 208,
-  "updatedAt": "2026-12-11T15:16:49.477Z"
+  "updatedAt": "2026-12-11T23:41:05.118Z"
 }
