@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1278,
-    "category": "dns_rules"
+    "count": 1285,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
-    "count": 528,
+    "count": 529,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 451,
-    "category": "ecosystem"
+    "count": 456,
+    "category": "client"
   },
   {
     "tag": "domain-list",
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 272,
+    "count": 273,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 272,
+    "count": 273,
     "category": "dns_rules"
   },
   {
@@ -56,8 +56,8 @@
   },
   {
     "tag": "clash",
-    "count": 145,
-    "category": "ecosystem"
+    "count": 148,
+    "category": "security"
   },
   {
     "tag": "sing-box",
@@ -76,7 +76,7 @@
   },
   {
     "tag": "xhttp",
-    "count": 114,
+    "count": 115,
     "category": "security"
   },
   {
@@ -86,17 +86,17 @@
   },
   {
     "tag": "meta",
-    "count": 104,
+    "count": 105,
     "category": "security"
   },
   {
     "tag": "sub-store",
-    "count": 102,
+    "count": 104,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 102,
+    "count": 104,
     "category": "ecosystem"
   },
   {
@@ -105,24 +105,24 @@
     "category": "ecosystem"
   },
   {
+    "tag": "hysteria2",
+    "count": 88,
+    "category": "security"
+  },
+  {
     "tag": "meta-rules-dat",
     "count": 88,
     "category": "ecosystem"
   },
   {
-    "tag": "hysteria2",
-    "count": 87,
-    "category": "core"
+    "tag": "ech",
+    "count": 86,
+    "category": "security"
   },
   {
     "tag": "Loyalsoldier",
     "count": 86,
     "category": "ecosystem"
-  },
-  {
-    "tag": "ech",
-    "count": 85,
-    "category": "security"
   },
   {
     "tag": "3x-ui",
@@ -141,8 +141,8 @@
   },
   {
     "tag": "tuic",
-    "count": 71,
-    "category": "core"
+    "count": 72,
+    "category": "security"
   },
   {
     "tag": "quic",
@@ -185,6 +185,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "snell",
+    "count": 45,
+    "category": "security"
+  },
+  {
     "tag": "hiddify",
     "count": 45,
     "category": "client"
@@ -195,14 +200,14 @@
     "category": "client"
   },
   {
-    "tag": "snell",
-    "count": 44,
-    "category": "ecosystem"
-  },
-  {
     "tag": "网络协议",
     "count": 44,
     "category": "core"
+  },
+  {
+    "tag": "reality",
+    "count": 43,
+    "category": "client"
   },
   {
     "tag": "dat",
@@ -210,14 +215,14 @@
     "category": "ecosystem"
   },
   {
-    "tag": "reality",
-    "count": 42,
-    "category": "security"
-  },
-  {
     "tag": "代理工具",
     "count": 42,
     "category": "core"
+  },
+  {
+    "tag": "gost",
+    "count": 41,
+    "category": "security"
   },
   {
     "tag": "SagerNet",
@@ -230,9 +235,9 @@
     "category": "security"
   },
   {
-    "tag": "gost",
-    "count": 40,
-    "category": "core"
+    "tag": "android",
+    "count": 39,
+    "category": "client"
   },
   {
     "tag": "Linux",
@@ -243,11 +248,6 @@
     "tag": "Windows",
     "count": 38,
     "category": "client"
-  },
-  {
-    "tag": "android",
-    "count": 37,
-    "category": "security"
   },
   {
     "tag": "naiveproxy",
@@ -435,6 +435,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "desktop",
+    "count": 18,
+    "category": "client"
+  },
+  {
     "tag": "xtls",
     "count": 18,
     "category": "security"
@@ -456,11 +461,6 @@
   },
   {
     "tag": "windows",
-    "count": 17,
-    "category": "client"
-  },
-  {
-    "tag": "desktop",
     "count": 17,
     "category": "client"
   },
@@ -555,6 +555,11 @@
     "category": "core"
   },
   {
+    "tag": "clash-verge",
+    "count": 13,
+    "category": "client"
+  },
+  {
     "tag": "amneziawg",
     "count": 13,
     "category": "security"
@@ -572,11 +577,6 @@
   {
     "tag": "SOCKS",
     "count": 13,
-    "category": "client"
-  },
-  {
-    "tag": "clash-verge",
-    "count": 12,
     "category": "client"
   },
   {
@@ -1070,6 +1070,11 @@
     "category": "client"
   },
   {
+    "tag": "shadowtls",
+    "count": 3,
+    "category": "security"
+  },
+  {
     "tag": "http/3",
     "count": 3,
     "category": "security"
@@ -1303,11 +1308,6 @@
     "tag": "protocol",
     "count": 3,
     "category": "protocol"
-  },
-  {
-    "tag": "shadowtls",
-    "count": 2,
-    "category": "security"
   },
   {
     "tag": "社区",

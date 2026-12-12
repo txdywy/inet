@@ -1,15 +1,15 @@
 {
-  "totalItems": 2465,
-  "last24h": 9,
-  "last7d": 47,
+  "totalItems": 2472,
+  "last24h": 13,
+  "last7d": 53,
   "byCategory": {
     "core": 356,
-    "client": 353,
+    "client": 356,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 552,
-    "security": 154,
-    "ecosystem": 959,
+    "dns_rules": 553,
+    "security": 155,
+    "ecosystem": 961,
     "trend": 0
   },
   "topProjects": [
@@ -19,7 +19,7 @@
     },
     {
       "project": "mihomo",
-      "count": 251
+      "count": 252
     },
     {
       "project": "3x-ui",
@@ -31,11 +31,11 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 222
+      "count": 223
     },
     {
       "project": "Sub-Store",
-      "count": 219
+      "count": 221
     },
     {
       "project": "metacubexd",
@@ -50,22 +50,22 @@
       "count": 61
     },
     {
-      "project": "hiddify-next",
-      "count": 50
+      "project": "ClashMetaForAndroid",
+      "count": 51
     }
   ],
   "hotTags": [
     {
       "tag": "release",
-      "count": 1278
+      "count": 1285
     },
     {
       "tag": "geosite",
-      "count": 528
+      "count": 529
     },
     {
       "tag": "mihomo",
-      "count": 451
+      "count": 456
     },
     {
       "tag": "domain-list",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 272
+      "count": 273
     },
     {
       "tag": "geoip",
-      "count": 272
+      "count": 273
     },
     {
       "tag": "xray-core",
@@ -101,7 +101,7 @@
     },
     {
       "tag": "clash",
-      "count": 145
+      "count": 148
     },
     {
       "tag": "sing-box",
@@ -117,7 +117,7 @@
     },
     {
       "tag": "xhttp",
-      "count": 114
+      "count": 115
     },
     {
       "tag": "domain-list-community",
@@ -125,19 +125,19 @@
     },
     {
       "tag": "meta",
-      "count": 104
+      "count": 105
     },
     {
       "tag": "sub-store",
-      "count": 102
+      "count": 104
     },
     {
       "tag": "subscription",
-      "count": 102
+      "count": 104
     }
   ],
-  "importantCount": 1278,
-  "breakingCount": 121,
-  "securityCount": 208,
-  "updatedAt": "2026-12-12T09:28:47.913Z"
+  "importantCount": 1282,
+  "breakingCount": 122,
+  "securityCount": 209,
+  "updatedAt": "2026-12-12T14:53:26.792Z"
 }
