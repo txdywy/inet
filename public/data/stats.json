@@ -1,15 +1,15 @@
 {
-  "totalItems": 2472,
-  "last24h": 13,
-  "last7d": 53,
+  "totalItems": 2475,
+  "last24h": 14,
+  "last7d": 54,
   "byCategory": {
     "core": 356,
     "client": 356,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 553,
-    "security": 155,
-    "ecosystem": 961,
+    "dns_rules": 554,
+    "security": 156,
+    "ecosystem": 962,
     "trend": 0
   },
   "topProjects": [
@@ -23,11 +23,11 @@
     },
     {
       "project": "3x-ui",
-      "count": 249
+      "count": 250
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 229
+      "count": 230
     },
     {
       "project": "meta-rules-dat",
@@ -57,11 +57,11 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1285
+      "count": 1288
     },
     {
       "tag": "geosite",
-      "count": 529
+      "count": 530
     },
     {
       "tag": "mihomo",
@@ -77,15 +77,15 @@
     },
     {
       "tag": "ruleset",
-      "count": 273
+      "count": 274
     },
     {
       "tag": "geoip",
-      "count": 273
+      "count": 274
     },
     {
       "tag": "xray-core",
-      "count": 229
+      "count": 230
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "panel",
-      "count": 169
+      "count": 170
     },
     {
       "tag": "x-ui",
-      "count": 168
+      "count": 169
     },
     {
       "tag": "clash",
@@ -109,7 +109,7 @@
     },
     {
       "tag": "vless",
-      "count": 120
+      "count": 121
     },
     {
       "tag": "Sub-Store",
@@ -136,8 +136,8 @@
       "count": 104
     }
   ],
-  "importantCount": 1282,
+  "importantCount": 1284,
   "breakingCount": 122,
-  "securityCount": 209,
-  "updatedAt": "2026-12-12T14:53:26.792Z"
+  "securityCount": 210,
+  "updatedAt": "2026-12-12T22:22:35.742Z"
 }

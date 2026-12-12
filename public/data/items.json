@@ -1,5 +1,77 @@
 [
   {
+    "id": "3a97dbb43ab779ae",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612122204",
+    "summary": "Released on 202612122204",
+    "rawTitle": "Released on 202612122204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612122204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612122204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-12T22:05:20Z",
+    "fetchedAt": "2026-12-12T22:22:31.830Z",
+    "firstSeenAt": "2026-12-12T22:22:35.347Z",
+    "updatedAt": "2026-12-12T22:22:35.347Z",
+    "hash": "3a97dbb43ab779ae"
+  },
+  {
+    "id": "bfa3a1ad82ed4e11",
+    "title": "fw876/helloworld v198.7",
+    "summary": "v198.7",
+    "rawTitle": "v198.7",
+    "rawBody": "# helloworld v198.7\n\nChanges since v198.6:\n\n- luci-app-ssr-plus: bump version to v198.7 (`54a582f`)\n- luci-app-ssr-plus: verify Google connectivity with HTTPS generate_204 (`4b5fbf0`)\n- ipt2socks: defer TCP accept and use TLS SNI for SOCKS5 CONNECT (`7256289`)\n- luci-app-ssr-plus: defer TCP accept for Xray SOCKS5 with IPv6 enabled (`5610316`)\n- Merge pull request #2102 from angryyogurt/fix-concurrent-restart-and-chinaipset (`8285189`)\n- ci: Upgrade Node.js from 20 to 24. (`95563ee`)\n- luci-app-ssr-plus: fix(xray): correct legacy mux placement and unify mux handling (`66d350b`)\n- luci-app-ssr-plus: fix concurrent restart race and chinaipset reload (`ed07002`)\n- luci-app-ssr-plus: fix(ipv6): clean up leftover ipsets on stop (`a42a911`)\n- luci-app-ssr-plus: feat(xray): move multiplex to outbound settings for newer Xray (`9b489df`)\n- luci-app-ssr-plus: feat(xray): support flattened outbound format for vmess/vless (`f06a6b8`)\n- luci-app-ssr-plus: add IPv6 proxy support for ip6tables (`b719f62`)\n\nPackages:\n- luci-app-ssr-plus\n- xray-core\n- mihomo\n- luci-i18n-ssr-plus-zh-cn\n- dns2tcp\n- ipt2socks\n- lua-neturl\n",
+    "sourceType": "github_release",
+    "sourceName": "fw876/helloworld",
+    "sourceUrl": "https://github.com/fw876/helloworld/releases/tag/v198.7",
+    "project": "helloworld",
+    "repo": "fw876/helloworld",
+    "slug": "helloworld",
+    "version": "198.7",
+    "category": "security",
+    "tags": [
+      "ssrplus",
+      "openwrt",
+      "luci",
+      "vless",
+      "release"
+    ],
+    "platforms": [
+      "openwrt",
+      "router"
+    ],
+    "importance": 3,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": true,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-12T16:16:12Z",
+    "fetchedAt": "2026-12-12T22:22:27.887Z",
+    "firstSeenAt": "2026-12-12T22:22:33.693Z",
+    "updatedAt": "2026-12-12T22:22:33.693Z",
+    "hash": "bfa3a1ad82ed4e11"
+  },
+  {
     "id": "1227b491d30d4c7c",
     "title": "sub-store-org/Sub-Store 2.44.51",
     "summary": "2.44.51",
@@ -48044,6 +48116,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "f358a2217c879a4e",
+    "title": "MHSanaei/3x-ui Dev build 0ae2fffb",
+    "summary": "Dev build 0ae2fffb",
+    "rawTitle": "Dev build 0ae2fffb",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=0ae2fffb26b88f5cf9b3400c29fb008a16a4e9ae\nbuilt=2026-12-12T21:11:55Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-12T22:22:30.582Z",
+    "firstSeenAt": "2026-12-12T22:22:34.519Z",
+    "updatedAt": "2026-12-12T22:22:34.519Z",
+    "hash": "f358a2217c879a4e"
   },
   {
     "id": "029502bb1d3779ae",
