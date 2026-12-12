@@ -1,5 +1,79 @@
 [
   {
+    "id": "ecd2484e84e2bca3",
+    "title": "v2fly/domain-list-community 20261212083538",
+    "summary": "20261212083538",
+    "rawTitle": "20261212083538",
+    "rawBody": "## What's Changed\n* category-ai-!cn: add qwen.com by @MkQtS in https://github.com/v2fly/domain-list-community/pull/4450\n\n\n**Full Changelog**: https://github.com/v2fly/domain-list-community/compare/20261212032952...20261212083538",
+    "sourceType": "github_release",
+    "sourceName": "v2fly/domain-list-community",
+    "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/tag/20261212083538",
+    "project": "domain-list-community",
+    "repo": "v2fly/domain-list-community",
+    "slug": "domain-list-community",
+    "version": "20261212083538",
+    "category": "dns_rules",
+    "tags": [
+      "geosite",
+      "domain-list",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-12T08:35:47Z",
+    "fetchedAt": "2026-12-12T09:28:45.349Z",
+    "firstSeenAt": "2026-12-12T09:28:47.540Z",
+    "updatedAt": "2026-12-12T09:28:47.540Z",
+    "hash": "ecd2484e84e2bca3"
+  },
+  {
+    "id": "80ae8216d1317bf5",
+    "title": "SagerNet/sing-box 1.15.0-beta.1",
+    "summary": "1.15.0-beta.1",
+    "rawTitle": "1.15.0-beta.1",
+    "rawBody": "## :memo: Release Notes\n\n* Add IKEv2 client and server support **1**\n* Improve MASQUE client interoperability **2**\n* Fixes and improvements\n\n**1**:\n\nThe new [IKEv2 Client](https://sing-box.sagernet.org/configuration/endpoint/ikev2-client/) and [IKEv2 Server](https://sing-box.sagernet.org/configuration/endpoint/ikev2-server/) endpoints provide IKEv2/IPsec VPN support. The new [IKEv2 DNS server](https://sing-box.sagernet.org/configuration/dns/server/ikev2/) uses DNS settings provided by the VPN server.\n\n**2**:\n\nThe [MASQUE Client](https://sing-box.sagernet.org/configuration/endpoint/masque-client/) now supports static tunnel addresses and new protocol options for compatibility with more servers.\n",
+    "sourceType": "github_release",
+    "sourceName": "SagerNet/sing-box",
+    "sourceUrl": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.1",
+    "project": "sing-box",
+    "repo": "SagerNet/sing-box",
+    "slug": "sing-box",
+    "version": "1.15.0-beta.1",
+    "category": "core",
+    "tags": [
+      "sing-box",
+      "vless",
+      "hysteria2",
+      "tuic",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-12T08:09:07Z",
+    "fetchedAt": "2026-12-12T09:28:32.839Z",
+    "firstSeenAt": "2026-12-12T09:28:45.934Z",
+    "updatedAt": "2026-12-12T09:28:45.934Z",
+    "hash": "80ae8216d1317bf5"
+  },
+  {
     "id": "9709ae84ed6730ff",
     "title": "v2fly/domain-list-community 20261212032952",
     "summary": "20261212032952",
@@ -47711,6 +47785,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "029502bb1d3779ae",
+    "title": "MHSanaei/3x-ui Dev build ed2edf65",
+    "summary": "Dev build ed2edf65",
+    "rawTitle": "Dev build ed2edf65",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=ed2edf65709e27be4d315d9cbbfd52c794f71ae2\nbuilt=2026-12-12T08:29:55Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-12T09:28:42.807Z",
+    "firstSeenAt": "2026-12-12T09:28:46.738Z",
+    "updatedAt": "2026-12-12T09:28:46.738Z",
+    "hash": "029502bb1d3779ae"
   },
   {
     "id": "df820bbd3858a063",

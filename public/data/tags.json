@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1275,
+    "count": 1278,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 527,
+    "count": 528,
     "category": "dns_rules"
   },
   {
@@ -16,7 +16,7 @@
   },
   {
     "tag": "domain-list",
-    "count": 323,
+    "count": 324,
     "category": "dns_rules"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 228,
+    "count": 229,
     "category": "client"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 168,
+    "count": 169,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 167,
+    "count": 168,
     "category": "security"
   },
   {
@@ -61,12 +61,12 @@
   },
   {
     "tag": "sing-box",
-    "count": 143,
+    "count": 144,
     "category": "core"
   },
   {
     "tag": "vless",
-    "count": 119,
+    "count": 120,
     "category": "core"
   },
   {
@@ -111,7 +111,7 @@
   },
   {
     "tag": "hysteria2",
-    "count": 86,
+    "count": 87,
     "category": "core"
   },
   {
@@ -140,6 +140,11 @@
     "category": "protocol"
   },
   {
+    "tag": "tuic",
+    "count": 71,
+    "category": "core"
+  },
+  {
     "tag": "quic",
     "count": 71,
     "category": "security"
@@ -148,11 +153,6 @@
     "tag": "网络代理",
     "count": 71,
     "category": "ecosystem"
-  },
-  {
-    "tag": "tuic",
-    "count": 70,
-    "category": "core"
   },
   {
     "tag": "wireguard",
