@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1272,
-    "category": "ecosystem"
+    "count": 1275,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 525,
+    "count": 527,
     "category": "dns_rules"
   },
   {
@@ -15,14 +15,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "domain-list",
+    "count": 323,
+    "category": "dns_rules"
+  },
+  {
     "tag": "MetaCubeX",
     "count": 322,
     "category": "ecosystem"
-  },
-  {
-    "tag": "domain-list",
-    "count": 321,
-    "category": "dns_rules"
   },
   {
     "tag": "ruleset",
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 227,
+    "count": 228,
     "category": "client"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 167,
+    "count": 168,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 166,
+    "count": 167,
     "category": "security"
   },
   {
