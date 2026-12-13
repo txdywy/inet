@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1292,
-    "category": "dns_rules"
+    "count": 1294,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 233,
+    "count": 234,
     "category": "security"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 171,
+    "count": 172,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 170,
+    "count": 171,
     "category": "security"
   },
   {
@@ -106,8 +106,8 @@
   },
   {
     "tag": "hysteria2",
-    "count": 88,
-    "category": "security"
+    "count": 89,
+    "category": "ecosystem"
   },
   {
     "tag": "meta-rules-dat",
@@ -156,7 +156,7 @@
   },
   {
     "tag": "wireguard",
-    "count": 67,
+    "count": 68,
     "category": "ecosystem"
   },
   {
@@ -255,14 +255,14 @@
     "category": "core"
   },
   {
+    "tag": "v2ray-agent",
+    "count": 36,
+    "category": "ecosystem"
+  },
+  {
     "tag": "go-gost",
     "count": 36,
     "category": "core"
-  },
-  {
-    "tag": "v2ray-agent",
-    "count": 35,
-    "category": "security"
   },
   {
     "tag": "WireGuard",
@@ -331,13 +331,13 @@
   },
   {
     "tag": "script",
-    "count": 27,
-    "category": "security"
+    "count": 28,
+    "category": "ecosystem"
   },
   {
     "tag": "vps",
-    "count": 27,
-    "category": "security"
+    "count": 28,
+    "category": "ecosystem"
   },
   {
     "tag": "warp",

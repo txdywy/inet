@@ -1,5 +1,41 @@
 [
   {
+    "id": "50bb9bea7643c400",
+    "title": "mack-a/v2ray-agent v3.6.1",
+    "summary": "v3.6.1",
+    "rawTitle": "v3.6.1",
+    "rawBody": "fix(install): 修复 sing-box 和 Xray 重装配置残留及核心切换问题\r\n\r\n- 修复 sing-box 重装后残留白名单路由导致 outbound not found 的问题\r\n- 完善黑白名单、IPv6、WireGuard、DNS、SOCKS5 分流及历史配置清理\r\n- 重置 Xray 默认 DNS，清理废弃协议及冗余出站配置\r\n- 移除 Xray 原生 Hysteria2 安装时跳过 sing-box 清理的旧逻辑\r\n- 清理废弃的 Nginx 配置及端口跳跃规则\r\n- 优化重装顺序，新核心启动成功后再清理旧核心\r\n- 增加配置备份及失败回滚机制\r\n- 保留增量安装时的原有分流配置",
+    "sourceType": "github_release",
+    "sourceName": "mack-a/v2ray-agent",
+    "sourceUrl": "https://github.com/mack-a/v2ray-agent/releases/tag/v3.6.1",
+    "project": "v2ray-agent",
+    "repo": "mack-a/v2ray-agent",
+    "slug": "v2ray-agent",
+    "version": "3.6.1",
+    "category": "ecosystem",
+    "tags": [
+      "v2ray-agent",
+      "script",
+      "vps",
+      "hysteria2",
+      "wireguard",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-13T16:12:32Z",
+    "fetchedAt": "2026-12-13T21:51:39.119Z",
+    "firstSeenAt": "2026-12-13T21:51:43.452Z",
+    "updatedAt": "2026-12-13T21:51:43.452Z",
+    "hash": "50bb9bea7643c400"
+  },
+  {
     "id": "acc3f50a65e7b00b",
     "title": "MetaCubeX/meta-rules-dat Release 2026-12-13 17:42",
     "summary": "Release 2026-12-13 17:42",
@@ -48223,6 +48259,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "977bf28d69c3c6a4",
+    "title": "MHSanaei/3x-ui Dev build 4359c15f",
+    "summary": "Dev build 4359c15f",
+    "rawTitle": "Dev build 4359c15f",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=4359c15f827659a24d583c487808408996cf0d3f\nbuilt=2026-12-13T20:28:31Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-13T21:51:39.242Z",
+    "firstSeenAt": "2026-12-13T21:51:42.640Z",
+    "updatedAt": "2026-12-13T21:51:42.640Z",
+    "hash": "977bf28d69c3c6a4"
   },
   {
     "id": "83ff0dee111bb3ba",

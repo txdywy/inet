@@ -1,7 +1,7 @@
 {
-  "totalItems": 2479,
+  "totalItems": 2481,
   "last24h": 5,
-  "last7d": 48,
+  "last7d": 49,
   "byCategory": {
     "core": 356,
     "client": 357,
@@ -9,7 +9,7 @@
     "protocol": 57,
     "dns_rules": 555,
     "security": 157,
-    "ecosystem": 963,
+    "ecosystem": 965,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 251
+      "count": 252
     },
     {
       "project": "v2ray-rules-dat",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1292
+      "count": 1294
     },
     {
       "tag": "geosite",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 233
+      "count": 234
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "panel",
-      "count": 171
+      "count": 172
     },
     {
       "tag": "x-ui",
-      "count": 170
+      "count": 171
     },
     {
       "tag": "clash",
@@ -136,8 +136,8 @@
       "count": 104
     }
   ],
-  "importantCount": 1288,
+  "importantCount": 1290,
   "breakingCount": 122,
   "securityCount": 211,
-  "updatedAt": "2026-12-13T13:33:12.336Z"
+  "updatedAt": "2026-12-13T21:51:43.877Z"
 }
