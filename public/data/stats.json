@@ -1,10 +1,10 @@
 {
-  "totalItems": 2475,
-  "last24h": 11,
-  "last7d": 50,
+  "totalItems": 2476,
+  "last24h": 12,
+  "last7d": 49,
   "byCategory": {
     "core": 356,
-    "client": 356,
+    "client": 357,
     "router": 34,
     "protocol": 57,
     "dns_rules": 554,
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1288
+      "count": 1289
     },
     {
       "tag": "geosite",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 230
+      "count": 231
     },
     {
       "tag": "v2fly",
@@ -136,8 +136,8 @@
       "count": 104
     }
   ],
-  "importantCount": 1284,
+  "importantCount": 1285,
   "breakingCount": 122,
   "securityCount": 210,
-  "updatedAt": "2026-12-13T04:33:45.059Z"
+  "updatedAt": "2026-12-13T07:31:17.762Z"
 }

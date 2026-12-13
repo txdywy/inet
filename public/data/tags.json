@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1288,
-    "category": "dns_rules"
+    "count": 1289,
+    "category": "client"
   },
   {
     "tag": "geosite",
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 230,
+    "count": 231,
     "category": "client"
   },
   {
@@ -345,6 +345,11 @@
     "category": "dns_rules"
   },
   {
+    "tag": "warp",
+    "count": 25,
+    "category": "client"
+  },
+  {
     "tag": "tunnel",
     "count": 25,
     "category": "core"
@@ -368,11 +373,6 @@
     "tag": "dashboard",
     "count": 24,
     "category": "ecosystem"
-  },
-  {
-    "tag": "warp",
-    "count": 24,
-    "category": "client"
   },
   {
     "tag": "HTTP/2",
@@ -435,6 +435,16 @@
     "category": "ecosystem"
   },
   {
+    "tag": "v2rayn",
+    "count": 18,
+    "category": "client"
+  },
+  {
+    "tag": "windows",
+    "count": 18,
+    "category": "client"
+  },
+  {
     "tag": "desktop",
     "count": 18,
     "category": "client"
@@ -453,16 +463,6 @@
     "tag": "Xray",
     "count": 18,
     "category": "core"
-  },
-  {
-    "tag": "v2rayn",
-    "count": 17,
-    "category": "client"
-  },
-  {
-    "tag": "windows",
-    "count": 17,
-    "category": "client"
   },
   {
     "tag": "TLS",

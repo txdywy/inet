@@ -1,5 +1,40 @@
 [
   {
+    "id": "f171a1445b70f1b7",
+    "title": "2dust/v2rayN 8.0.5",
+    "summary": "8.0.5",
+    "rawTitle": "8.0.5",
+    "rawBody": "### 本次更新\r\n\r\n- 新增 WebUI 功能，添加无头 WebAPI 支持 - #10300  \r\n- v2rayN WebAPI / WebUI 配置指南 https://github.com/2dust/v2rayN/discussions/10438\r\n- 支持原生 Aot，release中下载带有 aot - #10295 \r\n- 升级 ReactiveUI  ，desktop 版本升级 ProDataGrid ，支持列的动态调整\r\n- 添加 MASQUE warp 支持 - #10498\r\n- 订阅中新增配配置域名预解析功能，可以按设置解析域名为 IP - #10220\r\n- 添加 Xray XDRIVE transport- #10546\r\n- 扩展 CustomOutbound 以支持多个出站 - #10578\r\n- 将 v2rayN WPF 项目重命名为 v2rayN.Windows\r\n- 优化自动更新，通过 GitInfoRefs  - #10668\r\n- WebAPI : 补齐预解析、MASQUE/WARP 与 XDRIVE 配置项\r\n- Desktop 版支持所有表格拖放排序 - #10741\r\n- 添加阿拉伯语 (ar) - #10759\r\n- 将所有路由规则替换为最终的出站路由规则 - #10776\r\n- 订阅分组中增加类型： Group / Subscription \r\n- 订阅菜单中添加 `订阅更新工作流` ，实现基础的订阅后测试等自动化\r\n- 配置右键菜单中添加` 移除不安全的配置` ，删除逻辑是依据 xray 的安全要求；同时测延迟时会自动应用\r\n- 日志每个文件大小限制 20M\r\n- 路由规则中，Domain / IP / 进程 和其他条件一样，都是 `与`  `and ` 的关系 ，和 xray 文档一致\r\n- 精简 Linux 发布架构 https://github.com/2dust/v2rayN/discussions/10821  \r\n\r\n \r\n\r\n\r\n \r\n\r\n\r\n\r\n\r\n### [发布文件介绍，不知道下载哪个文件的请看](https://github.com/2dust/v2rayN/wiki/Release-files-introduction)\r\n ",
+    "sourceType": "github_release",
+    "sourceName": "2dust/v2rayN",
+    "sourceUrl": "https://github.com/2dust/v2rayN/releases/tag/8.0.5",
+    "project": "v2rayN",
+    "repo": "2dust/v2rayN",
+    "slug": "v2rayn",
+    "version": "8.0.5",
+    "category": "client",
+    "tags": [
+      "v2rayn",
+      "windows",
+      "xray-core",
+      "warp",
+      "release"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-13T06:33:16Z",
+    "fetchedAt": "2026-12-13T07:31:08.567Z",
+    "firstSeenAt": "2026-12-13T07:31:17.341Z",
+    "updatedAt": "2026-12-13T07:31:17.341Z",
+    "hash": "f171a1445b70f1b7"
+  },
+  {
     "id": "3a97dbb43ab779ae",
     "title": "Loyalsoldier/v2ray-rules-dat Released on 202612122204",
     "summary": "Released on 202612122204",
