@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1289,
-    "category": "client"
+    "count": 1292,
+    "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 530,
+    "count": 531,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 456,
-    "category": "client"
+    "count": 457,
+    "category": "dns_rules"
   },
   {
     "tag": "domain-list",
@@ -26,18 +26,18 @@
   },
   {
     "tag": "ruleset",
-    "count": 274,
+    "count": 275,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 274,
+    "count": 275,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 231,
-    "category": "client"
+    "count": 233,
+    "category": "security"
   },
   {
     "tag": "v2fly",
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 170,
+    "count": 171,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 169,
+    "count": 170,
     "category": "security"
   },
   {
@@ -236,8 +236,8 @@
   },
   {
     "tag": "android",
-    "count": 39,
-    "category": "client"
+    "count": 40,
+    "category": "security"
   },
   {
     "tag": "Linux",
@@ -340,14 +340,14 @@
     "category": "security"
   },
   {
+    "tag": "warp",
+    "count": 26,
+    "category": "security"
+  },
+  {
     "tag": "DNS",
     "count": 26,
     "category": "dns_rules"
-  },
-  {
-    "tag": "warp",
-    "count": 25,
-    "category": "client"
   },
   {
     "tag": "tunnel",
@@ -380,6 +380,11 @@
     "category": "protocol"
   },
   {
+    "tag": "v2rayng",
+    "count": 23,
+    "category": "security"
+  },
+  {
     "tag": "依赖更新",
     "count": 23,
     "category": "ecosystem"
@@ -388,11 +393,6 @@
     "tag": "VLESS",
     "count": 23,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2rayng",
-    "count": 22,
-    "category": "security"
   },
   {
     "tag": "用户界面",
