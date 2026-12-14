@@ -1,25 +1,25 @@
 {
-  "totalItems": 2484,
-  "last24h": 3,
-  "last7d": 48,
+  "totalItems": 2492,
+  "last24h": 9,
+  "last7d": 55,
   "byCategory": {
     "core": 356,
     "client": 357,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 556,
+    "dns_rules": 562,
     "security": 157,
-    "ecosystem": 967,
+    "ecosystem": 969,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 454
+      "count": 459
     },
     {
       "project": "3x-ui",
-      "count": 254
+      "count": 255
     },
     {
       "project": "mihomo",
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 224
+      "count": 225
     },
     {
       "project": "Sub-Store",
@@ -39,7 +39,7 @@
     },
     {
       "project": "metacubexd",
-      "count": 110
+      "count": 111
     },
     {
       "project": "sing-box",
@@ -57,19 +57,19 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1297
+      "count": 1305
     },
     {
       "tag": "geosite",
-      "count": 532
+      "count": 538
     },
     {
       "tag": "mihomo",
-      "count": 457
+      "count": 459
     },
     {
       "tag": "domain-list",
-      "count": 324
+      "count": 329
     },
     {
       "tag": "MetaCubeX",
@@ -77,15 +77,15 @@
     },
     {
       "tag": "ruleset",
-      "count": 276
+      "count": 277
     },
     {
       "tag": "geoip",
-      "count": 276
+      "count": 277
     },
     {
       "tag": "xray-core",
-      "count": 236
+      "count": 237
     },
     {
       "tag": "v2fly",
@@ -93,15 +93,15 @@
     },
     {
       "tag": "panel",
-      "count": 174
+      "count": 175
     },
     {
       "tag": "x-ui",
-      "count": 173
+      "count": 174
     },
     {
       "tag": "clash",
-      "count": 148
+      "count": 149
     },
     {
       "tag": "sing-box",
@@ -136,8 +136,8 @@
       "count": 104
     }
   ],
-  "importantCount": 1293,
+  "importantCount": 1300,
   "breakingCount": 122,
   "securityCount": 211,
-  "updatedAt": "2026-12-14T07:47:18.508Z"
+  "updatedAt": "2026-12-14T14:20:07.275Z"
 }

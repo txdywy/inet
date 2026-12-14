@@ -1,22 +1,22 @@
 [
   {
     "tag": "release",
-    "count": 1297,
+    "count": 1305,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 532,
+    "count": 538,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 457,
-    "category": "dns_rules"
+    "count": 459,
+    "category": "ecosystem"
   },
   {
     "tag": "domain-list",
-    "count": 324,
+    "count": 329,
     "category": "dns_rules"
   },
   {
@@ -26,17 +26,17 @@
   },
   {
     "tag": "ruleset",
-    "count": 276,
+    "count": 277,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 276,
+    "count": 277,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 236,
+    "count": 237,
     "category": "security"
   },
   {
@@ -46,18 +46,18 @@
   },
   {
     "tag": "panel",
-    "count": 174,
+    "count": 175,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 173,
+    "count": 174,
     "category": "security"
   },
   {
     "tag": "clash",
-    "count": 148,
-    "category": "security"
+    "count": 149,
+    "category": "ecosystem"
   },
   {
     "tag": "sing-box",
@@ -350,6 +350,11 @@
     "category": "dns_rules"
   },
   {
+    "tag": "dashboard",
+    "count": 25,
+    "category": "ecosystem"
+  },
+  {
     "tag": "tunnel",
     "count": 25,
     "category": "core"
@@ -368,11 +373,6 @@
     "tag": "luci",
     "count": 24,
     "category": "security"
-  },
-  {
-    "tag": "dashboard",
-    "count": 24,
-    "category": "ecosystem"
   },
   {
     "tag": "HTTP/2",
