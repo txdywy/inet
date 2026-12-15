@@ -1,15 +1,15 @@
 {
-  "totalItems": 2502,
-  "last24h": 13,
-  "last7d": 56,
+  "totalItems": 2505,
+  "last24h": 9,
+  "last7d": 58,
   "byCategory": {
-    "core": 357,
+    "core": 359,
     "client": 358,
     "router": 34,
     "protocol": 57,
     "dns_rules": 567,
     "security": 157,
-    "ecosystem": 972,
+    "ecosystem": 973,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "mihomo",
-      "count": 253
+      "count": 254
     },
     {
       "project": "v2ray-rules-dat",
@@ -35,7 +35,7 @@
     },
     {
       "project": "Sub-Store",
-      "count": 221
+      "count": 222
     },
     {
       "project": "metacubexd",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1315
+      "count": 1318
     },
     {
       "tag": "geosite",
@@ -65,7 +65,7 @@
     },
     {
       "tag": "mihomo",
-      "count": 461
+      "count": 462
     },
     {
       "tag": "domain-list",
@@ -101,7 +101,7 @@
     },
     {
       "tag": "clash",
-      "count": 150
+      "count": 151
     },
     {
       "tag": "sing-box",
@@ -125,19 +125,19 @@
     },
     {
       "tag": "meta",
-      "count": 106
+      "count": 107
     },
     {
       "tag": "sub-store",
-      "count": 104
+      "count": 105
     },
     {
       "tag": "subscription",
-      "count": 104
+      "count": 105
     }
   ],
-  "importantCount": 1309,
-  "breakingCount": 122,
+  "importantCount": 1311,
+  "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-15T10:07:03.631Z"
+  "updatedAt": "2026-12-15T13:52:37.238Z"
 }

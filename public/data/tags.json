@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1315,
-    "category": "client"
+    "count": 1318,
+    "category": "ecosystem"
   },
   {
     "tag": "geosite",
@@ -11,7 +11,7 @@
   },
   {
     "tag": "mihomo",
-    "count": 461,
+    "count": 462,
     "category": "client"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
     "tag": "clash",
-    "count": 150,
+    "count": 151,
     "category": "ecosystem"
   },
   {
@@ -86,17 +86,17 @@
   },
   {
     "tag": "meta",
-    "count": 106,
+    "count": 107,
     "category": "security"
   },
   {
     "tag": "sub-store",
-    "count": 104,
+    "count": 105,
     "category": "ecosystem"
   },
   {
     "tag": "subscription",
-    "count": 104,
+    "count": 105,
     "category": "ecosystem"
   },
   {
@@ -275,6 +275,11 @@
     "category": "client"
   },
   {
+    "tag": "sudoku",
+    "count": 33,
+    "category": "core"
+  },
+  {
     "tag": "Snell",
     "count": 33,
     "category": "protocol"
@@ -296,11 +301,6 @@
   },
   {
     "tag": "transparent-proxy",
-    "count": 32,
-    "category": "security"
-  },
-  {
-    "tag": "sudoku",
     "count": 32,
     "category": "security"
   },
@@ -835,6 +835,11 @@
     "category": "ecosystem"
   },
   {
+    "tag": "obfuscation",
+    "count": 5,
+    "category": "core"
+  },
+  {
     "tag": "Avalonia",
     "count": 5,
     "category": "security"
@@ -943,11 +948,6 @@
     "tag": "linux",
     "count": 4,
     "category": "core"
-  },
-  {
-    "tag": "obfuscation",
-    "count": 4,
-    "category": "security"
   },
   {
     "tag": "中间人攻击",
