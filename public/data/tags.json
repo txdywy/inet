@@ -1,22 +1,22 @@
 [
   {
     "tag": "release",
-    "count": 1305,
+    "count": 1309,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 538,
+    "count": 540,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 459,
+    "count": 460,
     "category": "ecosystem"
   },
   {
     "tag": "domain-list",
-    "count": 329,
+    "count": 330,
     "category": "dns_rules"
   },
   {
@@ -26,17 +26,17 @@
   },
   {
     "tag": "ruleset",
-    "count": 277,
+    "count": 278,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 277,
+    "count": 278,
     "category": "dns_rules"
   },
   {
     "tag": "xray-core",
-    "count": 237,
+    "count": 238,
     "category": "security"
   },
   {
@@ -46,17 +46,17 @@
   },
   {
     "tag": "panel",
-    "count": 175,
+    "count": 176,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 174,
+    "count": 175,
     "category": "security"
   },
   {
     "tag": "clash",
-    "count": 149,
+    "count": 150,
     "category": "ecosystem"
   },
   {
@@ -86,7 +86,7 @@
   },
   {
     "tag": "meta",
-    "count": 105,
+    "count": 106,
     "category": "security"
   },
   {

@@ -1,5 +1,76 @@
 [
   {
+    "id": "b825ffa3a69a27e1",
+    "title": "v2fly/domain-list-community 20261215004532",
+    "summary": "20261215004532",
+    "rawTitle": "20261215004532",
+    "rawBody": "## What's Changed\n* add new Google domains by @dirrect1 in https://github.com/v2fly/domain-list-community/pull/4445\n\n## New Contributors\n* @dirrect1 made their first contribution in https://github.com/v2fly/domain-list-community/pull/4445\n\n**Full Changelog**: https://github.com/v2fly/domain-list-community/compare/20261214122920...20261215004532",
+    "sourceType": "github_release",
+    "sourceName": "v2fly/domain-list-community",
+    "sourceUrl": "https://github.com/v2fly/domain-list-community/releases/tag/20261215004532",
+    "project": "domain-list-community",
+    "repo": "v2fly/domain-list-community",
+    "slug": "domain-list-community",
+    "version": "20261215004532",
+    "category": "dns_rules",
+    "tags": [
+      "geosite",
+      "domain-list",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-15T00:45:44Z",
+    "fetchedAt": "2026-12-15T02:00:58.771Z",
+    "firstSeenAt": "2026-12-15T02:01:01.825Z",
+    "updatedAt": "2026-12-15T02:01:01.825Z",
+    "hash": "b825ffa3a69a27e1"
+  },
+  {
+    "id": "4adfd2bb5a28519d",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612142204",
+    "summary": "Released on 202612142204",
+    "rawTitle": "Released on 202612142204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612142204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612142204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-14T22:05:15Z",
+    "fetchedAt": "2026-12-15T02:00:57.447Z",
+    "firstSeenAt": "2026-12-15T02:01:01.020Z",
+    "updatedAt": "2026-12-15T02:01:01.020Z",
+    "hash": "4adfd2bb5a28519d"
+  },
+  {
     "id": "5d746180ad59183d",
     "title": "v2fly/domain-list-community 20261214122920",
     "summary": "20261214122920",
@@ -48543,6 +48614,40 @@
     "hash": "e54a070ca4e6a5bf"
   },
   {
+    "id": "a2614078da69ed32",
+    "title": "MHSanaei/3x-ui Dev build 094cda94",
+    "summary": "Dev build 094cda94",
+    "rawTitle": "Dev build 094cda94",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=094cda94b34b6054bb5ec15d1f8b81a5904a0596\nbuilt=2026-12-15T01:32:26Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-15T02:00:56.171Z",
+    "firstSeenAt": "2026-12-15T02:01:00.217Z",
+    "updatedAt": "2026-12-15T02:01:00.217Z",
+    "hash": "a2614078da69ed32"
+  },
+  {
     "id": "bfd2623c5bd82fd2",
     "title": "MHSanaei/3x-ui Dev build 2dbb8729",
     "summary": "Dev build 2dbb8729",
@@ -77425,6 +77530,42 @@
     "firstSeenAt": "2026-05-07T04:09:04.362Z",
     "updatedAt": "2026-05-07T04:09:04.362Z",
     "hash": "5e6adb84fbb7f312"
+  },
+  {
+    "id": "6060f825627618a7",
+    "title": "MetaCubeX/mihomo Prerelease-Alpha",
+    "summary": "Prerelease-Alpha",
+    "rawTitle": "Prerelease-Alpha",
+    "rawBody": "Release created at  Tue Dec 15 08:32:51 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n<br>\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3638\n* feat: support `advertise-tags` for Tailscale outbound by @ppanphper in https://github.com/MetaCubeX/mihomo/pull/3632\n* feat(route): support preserving fixed selection in group delay test by @wangdiandao in https://github.com/MetaCubeX/mihomo/pull/3626\n* fix: fall back to KERN_PROCARGS2 for process path on macOS by @Kernel-Hunter in https://github.com/MetaCubeX/mihomo/pull/3630\n\n## New Contributors\n* @ppanphper made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3632\n* @wangdiandao made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3626\n* @Kernel-Hunter made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3630\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...Prerelease-Alpha",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/mihomo",
+    "sourceUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+    "project": "mihomo",
+    "repo": "MetaCubeX/mihomo",
+    "slug": "mihomo",
+    "version": "Prerelease-Alpha",
+    "category": "core",
+    "tags": [
+      "mihomo",
+      "clash",
+      "meta",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2024-08-12T17:01:02Z",
+    "fetchedAt": "2026-12-15T02:00:45.488Z",
+    "firstSeenAt": "2026-12-15T02:00:59.413Z",
+    "updatedAt": "2026-12-15T02:00:59.413Z",
+    "hash": "6060f825627618a7"
   },
   {
     "id": "953909b5695e2355",
