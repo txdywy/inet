@@ -1,15 +1,15 @@
 {
-  "totalItems": 2505,
-  "last24h": 9,
-  "last7d": 58,
+  "totalItems": 2509,
+  "last24h": 12,
+  "last7d": 59,
   "byCategory": {
-    "core": 359,
-    "client": 358,
+    "core": 360,
+    "client": 359,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 567,
+    "dns_rules": 568,
     "security": 157,
-    "ecosystem": 973,
+    "ecosystem": 974,
     "trend": 0
   },
   "topProjects": [
@@ -23,7 +23,7 @@
     },
     {
       "project": "mihomo",
-      "count": 254
+      "count": 255
     },
     {
       "project": "v2ray-rules-dat",
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 225
+      "count": 226
     },
     {
       "project": "Sub-Store",
@@ -50,22 +50,22 @@
       "count": 61
     },
     {
-      "project": "ClashMetaForAndroid",
+      "project": "hiddify-next",
       "count": 51
     }
   ],
   "hotTags": [
     {
       "tag": "release",
-      "count": 1318
+      "count": 1322
     },
     {
       "tag": "geosite",
-      "count": 543
+      "count": 544
     },
     {
       "tag": "mihomo",
-      "count": 462
+      "count": 464
     },
     {
       "tag": "domain-list",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 278
+      "count": 279
     },
     {
       "tag": "geoip",
-      "count": 278
+      "count": 279
     },
     {
       "tag": "xray-core",
@@ -101,11 +101,11 @@
     },
     {
       "tag": "clash",
-      "count": 151
+      "count": 152
     },
     {
       "tag": "sing-box",
-      "count": 144
+      "count": 145
     },
     {
       "tag": "vless",
@@ -125,7 +125,7 @@
     },
     {
       "tag": "meta",
-      "count": 107
+      "count": 108
     },
     {
       "tag": "sub-store",
@@ -136,8 +136,8 @@
       "count": 105
     }
   ],
-  "importantCount": 1311,
+  "importantCount": 1314,
   "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-15T13:52:37.238Z"
+  "updatedAt": "2026-12-15T19:36:25.877Z"
 }

@@ -1,18 +1,18 @@
 [
   {
     "tag": "release",
-    "count": 1318,
-    "category": "ecosystem"
+    "count": 1322,
+    "category": "client"
   },
   {
     "tag": "geosite",
-    "count": 543,
+    "count": 544,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 462,
-    "category": "client"
+    "count": 464,
+    "category": "dns_rules"
   },
   {
     "tag": "domain-list",
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 278,
+    "count": 279,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 278,
+    "count": 279,
     "category": "dns_rules"
   },
   {
@@ -56,13 +56,13 @@
   },
   {
     "tag": "clash",
-    "count": 151,
+    "count": 152,
     "category": "ecosystem"
   },
   {
     "tag": "sing-box",
-    "count": 144,
-    "category": "core"
+    "count": 145,
+    "category": "client"
   },
   {
     "tag": "vless",
@@ -86,7 +86,7 @@
   },
   {
     "tag": "meta",
-    "count": 107,
+    "count": 108,
     "category": "security"
   },
   {
@@ -141,8 +141,8 @@
   },
   {
     "tag": "tuic",
-    "count": 72,
-    "category": "security"
+    "count": 73,
+    "category": "ecosystem"
   },
   {
     "tag": "quic",
@@ -175,6 +175,16 @@
     "category": "client"
   },
   {
+    "tag": "hiddify",
+    "count": 46,
+    "category": "client"
+  },
+  {
+    "tag": "universal",
+    "count": 46,
+    "category": "client"
+  },
+  {
     "tag": "开源",
     "count": 46,
     "category": "core"
@@ -185,24 +195,14 @@
     "category": "ecosystem"
   },
   {
+    "tag": "reality",
+    "count": 45,
+    "category": "ecosystem"
+  },
+  {
     "tag": "snell",
     "count": 45,
     "category": "security"
-  },
-  {
-    "tag": "hiddify",
-    "count": 45,
-    "category": "client"
-  },
-  {
-    "tag": "universal",
-    "count": 45,
-    "category": "client"
-  },
-  {
-    "tag": "reality",
-    "count": 44,
-    "category": "client"
   },
   {
     "tag": "网络协议",
@@ -250,14 +250,14 @@
     "category": "client"
   },
   {
+    "tag": "v2ray-agent",
+    "count": 37,
+    "category": "ecosystem"
+  },
+  {
     "tag": "naiveproxy",
     "count": 37,
     "category": "core"
-  },
-  {
-    "tag": "v2ray-agent",
-    "count": 36,
-    "category": "ecosystem"
   },
   {
     "tag": "go-gost",
@@ -315,6 +315,16 @@
     "category": "core"
   },
   {
+    "tag": "script",
+    "count": 29,
+    "category": "ecosystem"
+  },
+  {
+    "tag": "vps",
+    "count": 29,
+    "category": "ecosystem"
+  },
+  {
     "tag": "shadowsocks",
     "count": 29,
     "category": "security"
@@ -327,16 +337,6 @@
   {
     "tag": "自动化构建",
     "count": 29,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "script",
-    "count": 28,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "vps",
-    "count": 28,
     "category": "ecosystem"
   },
   {
