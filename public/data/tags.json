@@ -1,22 +1,22 @@
 [
   {
     "tag": "release",
-    "count": 1309,
-    "category": "dns_rules"
+    "count": 1315,
+    "category": "client"
   },
   {
     "tag": "geosite",
-    "count": 540,
+    "count": 543,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 460,
-    "category": "ecosystem"
+    "count": 461,
+    "category": "client"
   },
   {
     "tag": "domain-list",
-    "count": 330,
+    "count": 333,
     "category": "dns_rules"
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "tag": "xray-core",
-    "count": 238,
+    "count": 239,
     "category": "security"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 176,
+    "count": 177,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 175,
+    "count": 176,
     "category": "security"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "tag": "wireguard",
-    "count": 68,
+    "count": 69,
     "category": "ecosystem"
   },
   {
@@ -200,14 +200,14 @@
     "category": "client"
   },
   {
+    "tag": "reality",
+    "count": 44,
+    "category": "client"
+  },
+  {
     "tag": "网络协议",
     "count": 44,
     "category": "core"
-  },
-  {
-    "tag": "reality",
-    "count": 43,
-    "category": "client"
   },
   {
     "tag": "dat",
@@ -425,6 +425,11 @@
     "category": "core"
   },
   {
+    "tag": "desktop",
+    "count": 19,
+    "category": "client"
+  },
+  {
     "tag": "macOS",
     "count": 19,
     "category": "client"
@@ -441,11 +446,6 @@
   },
   {
     "tag": "windows",
-    "count": 18,
-    "category": "client"
-  },
-  {
-    "tag": "desktop",
     "count": 18,
     "category": "client"
   },
@@ -485,6 +485,11 @@
     "category": "client"
   },
   {
+    "tag": "tailscale",
+    "count": 16,
+    "category": "ecosystem"
+  },
+  {
     "tag": "v2ray-core",
     "count": 16,
     "category": "security"
@@ -515,7 +520,7 @@
     "category": "ecosystem"
   },
   {
-    "tag": "tailscale",
+    "tag": "mesh",
     "count": 15,
     "category": "ecosystem"
   },
@@ -535,9 +540,9 @@
     "category": "ecosystem"
   },
   {
-    "tag": "mesh",
+    "tag": "clash-verge",
     "count": 14,
-    "category": "ecosystem"
+    "category": "client"
   },
   {
     "tag": "v2rayA",
@@ -553,11 +558,6 @@
     "tag": "SUDOKU-ASCII",
     "count": 14,
     "category": "core"
-  },
-  {
-    "tag": "clash-verge",
-    "count": 13,
-    "category": "client"
   },
   {
     "tag": "amneziawg",

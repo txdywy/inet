@@ -1,25 +1,25 @@
 {
-  "totalItems": 2496,
-  "last24h": 9,
-  "last7d": 54,
+  "totalItems": 2502,
+  "last24h": 13,
+  "last7d": 56,
   "byCategory": {
     "core": 357,
-    "client": 357,
+    "client": 358,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 564,
+    "dns_rules": 567,
     "security": 157,
-    "ecosystem": 970,
+    "ecosystem": 972,
     "trend": 0
   },
   "topProjects": [
     {
       "project": "domain-list-community",
-      "count": 460
+      "count": 463
     },
     {
       "project": "3x-ui",
-      "count": 256
+      "count": 257
     },
     {
       "project": "mihomo",
@@ -57,19 +57,19 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1309
+      "count": 1315
     },
     {
       "tag": "geosite",
-      "count": 540
+      "count": 543
     },
     {
       "tag": "mihomo",
-      "count": 460
+      "count": 461
     },
     {
       "tag": "domain-list",
-      "count": 330
+      "count": 333
     },
     {
       "tag": "MetaCubeX",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 238
+      "count": 239
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "panel",
-      "count": 176
+      "count": 177
     },
     {
       "tag": "x-ui",
-      "count": 175
+      "count": 176
     },
     {
       "tag": "clash",
@@ -136,8 +136,8 @@
       "count": 104
     }
   ],
-  "importantCount": 1303,
+  "importantCount": 1309,
   "breakingCount": 122,
   "securityCount": 211,
-  "updatedAt": "2026-12-15T02:01:02.191Z"
+  "updatedAt": "2026-12-15T10:07:03.631Z"
 }
