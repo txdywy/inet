@@ -1,15 +1,15 @@
 {
-  "totalItems": 2526,
-  "last24h": 12,
-  "last7d": 63,
+  "totalItems": 2529,
+  "last24h": 14,
+  "last7d": 65,
   "byCategory": {
     "core": 363,
-    "client": 360,
+    "client": 361,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 578,
+    "dns_rules": 579,
     "security": 157,
-    "ecosystem": 977,
+    "ecosystem": 978,
     "trend": 0
   },
   "topProjects": [
@@ -27,7 +27,7 @@
     },
     {
       "project": "v2ray-rules-dat",
-      "count": 233
+      "count": 234
     },
     {
       "project": "meta-rules-dat",
@@ -51,17 +51,17 @@
     },
     {
       "project": "hiddify-next",
-      "count": 52
+      "count": 53
     }
   ],
   "hotTags": [
     {
       "tag": "release",
-      "count": 1339
+      "count": 1342
     },
     {
       "tag": "geosite",
-      "count": 554
+      "count": 555
     },
     {
       "tag": "mihomo",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 284
+      "count": 285
     },
     {
       "tag": "geoip",
-      "count": 284
+      "count": 285
     },
     {
       "tag": "xray-core",
@@ -105,7 +105,7 @@
     },
     {
       "tag": "sing-box",
-      "count": 146
+      "count": 147
     },
     {
       "tag": "vless",
@@ -136,8 +136,8 @@
       "count": 105
     }
   ],
-  "importantCount": 1328,
+  "importantCount": 1331,
   "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-16T21:08:55.456Z"
+  "updatedAt": "2026-12-16T23:59:40.930Z"
 }

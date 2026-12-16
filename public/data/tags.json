@@ -1,12 +1,12 @@
 [
   {
     "tag": "release",
-    "count": 1339,
+    "count": 1342,
     "category": "client"
   },
   {
     "tag": "geosite",
-    "count": 554,
+    "count": 555,
     "category": "dns_rules"
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 284,
+    "count": 285,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 284,
+    "count": 285,
     "category": "dns_rules"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
     "tag": "sing-box",
-    "count": 146,
+    "count": 147,
     "category": "client"
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "tag": "wireguard",
-    "count": 69,
+    "count": 70,
     "category": "ecosystem"
   },
   {
@@ -176,12 +176,12 @@
   },
   {
     "tag": "hiddify",
-    "count": 47,
+    "count": 48,
     "category": "client"
   },
   {
     "tag": "universal",
-    "count": 47,
+    "count": 48,
     "category": "client"
   },
   {
@@ -465,6 +465,11 @@
     "category": "core"
   },
   {
+    "tag": "tailscale",
+    "count": 17,
+    "category": "ecosystem"
+  },
+  {
     "tag": "TLS",
     "count": 17,
     "category": "ecosystem"
@@ -485,7 +490,7 @@
     "category": "client"
   },
   {
-    "tag": "tailscale",
+    "tag": "mesh",
     "count": 16,
     "category": "ecosystem"
   },
@@ -517,11 +522,6 @@
   {
     "tag": "Alpha",
     "count": 16,
-    "category": "ecosystem"
-  },
-  {
-    "tag": "mesh",
-    "count": 15,
     "category": "ecosystem"
   },
   {
