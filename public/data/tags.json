@@ -1,17 +1,17 @@
 [
   {
     "tag": "release",
-    "count": 1330,
+    "count": 1332,
     "category": "dns_rules"
   },
   {
     "tag": "geosite",
-    "count": 549,
+    "count": 550,
     "category": "dns_rules"
   },
   {
     "tag": "mihomo",
-    "count": 466,
+    "count": 468,
     "category": "dns_rules"
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "tag": "ruleset",
-    "count": 282,
+    "count": 283,
     "category": "dns_rules"
   },
   {
     "tag": "geoip",
-    "count": 282,
+    "count": 283,
     "category": "dns_rules"
   },
   {
@@ -56,7 +56,7 @@
   },
   {
     "tag": "clash",
-    "count": 152,
+    "count": 153,
     "category": "ecosystem"
   },
   {
@@ -80,14 +80,14 @@
     "category": "security"
   },
   {
+    "tag": "meta",
+    "count": 109,
+    "category": "security"
+  },
+  {
     "tag": "domain-list-community",
     "count": 109,
     "category": "ecosystem"
-  },
-  {
-    "tag": "meta",
-    "count": 108,
-    "category": "security"
   },
   {
     "tag": "sub-store",

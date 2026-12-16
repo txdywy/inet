@@ -1,5 +1,42 @@
 [
   {
+    "id": "aee9ec1724995ca6",
+    "title": "MetaCubeX/meta-rules-dat Release 2026-12-16 18:22",
+    "summary": "Release 2026-12-16 18:22",
+    "rawTitle": "Release 2026-12-16 18:22",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/meta-rules-dat",
+    "sourceUrl": "https://github.com/MetaCubeX/meta-rules-dat/releases/tag/latest",
+    "project": "meta-rules-dat",
+    "repo": "MetaCubeX/meta-rules-dat",
+    "slug": "meta-rules-dat",
+    "version": "latest",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "mihomo",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-16T10:24:53Z",
+    "fetchedAt": "2026-12-16T11:47:26.193Z",
+    "firstSeenAt": "2026-12-16T11:47:29.087Z",
+    "updatedAt": "2026-12-16T11:47:29.087Z",
+    "hash": "aee9ec1724995ca6"
+  },
+  {
     "id": "631c46663f177799",
     "title": "MetaCubeX/meta-rules-dat Release 2026-12-16 14:53",
     "summary": "Release 2026-12-16 14:53",
@@ -78211,6 +78248,42 @@
     "firstSeenAt": "2026-05-07T04:09:04.362Z",
     "updatedAt": "2026-05-07T04:09:04.362Z",
     "hash": "5e6adb84fbb7f312"
+  },
+  {
+    "id": "34b535add10032e2",
+    "title": "MetaCubeX/mihomo Prerelease-Alpha",
+    "summary": "Prerelease-Alpha",
+    "rawTitle": "Prerelease-Alpha",
+    "rawBody": "Release created at  Wed Dec 16 17:22:46 CST 2026\nSynchronize Alpha branch code updates, keeping only the latest version\n<br>\n[我应该下载哪个文件? / Which file should I download?](https://github.com/MetaCubeX/mihomo/wiki/FAQ)\n[二进制文件筛选 / Binary file selector](https://metacubex.github.io/Meta-Docs/startup/#_1)\n[查看文档 / Docs](https://metacubex.github.io/Meta-Docs/)\n\n\n## What's Changed\n* chore: update mieru version by @enfein in https://github.com/MetaCubeX/mihomo/pull/3638\n* feat: support `advertise-tags` for Tailscale outbound by @ppanphper in https://github.com/MetaCubeX/mihomo/pull/3632\n* feat(route): support preserving fixed selection in group delay test by @wangdiandao in https://github.com/MetaCubeX/mihomo/pull/3626\n* fix: fall back to KERN_PROCARGS2 for process path on macOS by @Kernel-Hunter in https://github.com/MetaCubeX/mihomo/pull/3630\n\n## New Contributors\n* @ppanphper made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3632\n* @wangdiandao made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3626\n* @Kernel-Hunter made their first contribution in https://github.com/MetaCubeX/mihomo/pull/3630\n\n**Full Changelog**: https://github.com/MetaCubeX/mihomo/compare/v1.19.35...Prerelease-Alpha",
+    "sourceType": "github_release",
+    "sourceName": "MetaCubeX/mihomo",
+    "sourceUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/Prerelease-Alpha",
+    "project": "mihomo",
+    "repo": "MetaCubeX/mihomo",
+    "slug": "mihomo",
+    "version": "Prerelease-Alpha",
+    "category": "core",
+    "tags": [
+      "mihomo",
+      "clash",
+      "meta",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2024-08-12T17:01:02Z",
+    "fetchedAt": "2026-12-16T11:47:14.163Z",
+    "firstSeenAt": "2026-12-16T11:47:28.266Z",
+    "updatedAt": "2026-12-16T11:47:28.266Z",
+    "hash": "34b535add10032e2"
   },
   {
     "id": "e613513c81d3124a",
