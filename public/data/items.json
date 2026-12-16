@@ -1,5 +1,76 @@
 [
   {
+    "id": "6431516683f5be2a",
+    "title": "apernet/hysteria app/v2.14.1",
+    "summary": "app/v2.14.1",
+    "rawTitle": "app/v2.14.1",
+    "rawBody": "- The `direct` outbound now reuses the resolved IP address for consecutive UDP packets to the same destination. Repeated DNS lookups could send packets from the same UDP session to different IP addresses\n- Fixed unnecessary client reconnects when the QUIC stream limit is reached\n- Fixed client connection timeouts on IPv4-only interfaces such as Linux GRE tunnels\n- Fixed handling of bracketed IPv6 addresses without an explicit port (e.g. `[2001:db8::1]`) in server addresses, share links, DNS resolvers and HTTP outbounds. The default port is now applied correctly\n- Fixed hangs in some applications, including Claude Code on Linux x86-64, when using Hysteria's HTTP proxy\n- Fixed [legacy ACL rules](https://hysteria.network/docs/advanced/ACL/#legacy-syntax) rejecting outbound names containing hyphens\n- [Masquerade](https://hysteria.network/docs/advanced/Full-Server-Config/#masquerade) in `string` and `file` modes now returns `405 Method Not Allowed` for HTTP `CONNECT` requests to avoid false reports of an open proxy\n- Fixed resource leaks after failed authentication and when closing port-hopping connections\n- Fixed a possible crash when shutting down SOCKS5 and HTTP proxies sharing the same port\n- Fixed a possible crash when a UDP message required more than 255 fragments\n- Fixed an integer overflow when parsing very large bandwidth limits\n- Various dependency updates\n\n---\n\n- 修复 `direct` 出站对发往同一目标的每个 UDP 包都重复解析域名的问题。重复解析可能导致同一 UDP 会话的数据包被发送到不同的 IP 地址\n- 修复达到 QUIC 并发流数量上限时客户端不必要的重连\n- 修复客户端在仅支持 IPv4 的网络接口（如 Linux GRE 隧道）上连接超时的问题\n- 修复服务器地址、分享链接、DNS 解析器和 HTTP 出站中，带方括号但未指定端口的 IPv6 地址（如 `[2001:db8::1]`）无法正确使用默认端口的问题\n- 修复部分应用（如 Linux x86-64 上的 Claude Code）使用 Hysteria 的 HTTP 代理时可能卡住的问题\n- 修复[旧版 ACL 规则](https://hysteria.network/zh/docs/advanced/ACL/#legacy-syntax)无法使用带连字符的出站名称的问题\n- [伪装](https://hysteria.network/zh/docs/advanced/Full-Server-Config/#masquerade)的 `string` 和 `file` 模式现在对 HTTP `CONNECT` 请求返回 `405 Method Not Allowed`，避免被误判为开放代理\n- 修复验证失败以及关闭端口跳跃连接时可能出现的资源泄漏\n- 修复关闭共用同一端口的 SOCKS5 和 HTTP 代理时可能发生的崩溃\n- 修复单个 UDP 消息需要分成超过 255 个片段时可能发生的崩溃\n- 修复解析过大的带宽限制值时可能发生的整数溢出\n- 若干依赖更新\n",
+    "sourceType": "github_release",
+    "sourceName": "apernet/hysteria",
+    "sourceUrl": "https://github.com/HyNetworks/hysteria/releases/tag/app/v2.14.1",
+    "project": "hysteria",
+    "repo": "apernet/hysteria",
+    "slug": "hysteria",
+    "version": "app/v2.14.1",
+    "category": "core",
+    "tags": [
+      "hysteria2",
+      "quic",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-16T00:46:19Z",
+    "fetchedAt": "2026-12-16T02:26:24.012Z",
+    "firstSeenAt": "2026-12-16T02:26:36.030Z",
+    "updatedAt": "2026-12-16T02:26:36.030Z",
+    "hash": "6431516683f5be2a"
+  },
+  {
+    "id": "7bf9e3f53d90d634",
+    "title": "Loyalsoldier/v2ray-rules-dat Released on 202612152204",
+    "summary": "Released on 202612152204",
+    "rawTitle": "Released on 202612152204",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "Loyalsoldier/v2ray-rules-dat",
+    "sourceUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/tag/202612152204",
+    "project": "v2ray-rules-dat",
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "slug": "v2ray-rules-dat",
+    "version": "202612152204",
+    "category": "dns_rules",
+    "tags": [
+      "ruleset",
+      "geosite",
+      "geoip",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-15T22:05:18Z",
+    "fetchedAt": "2026-12-16T02:26:34.191Z",
+    "firstSeenAt": "2026-12-16T02:26:37.664Z",
+    "updatedAt": "2026-12-16T02:26:37.664Z",
+    "hash": "7bf9e3f53d90d634"
+  },
+  {
     "id": "476e26223f006b1c",
     "title": "hiddify/hiddify-next draft",
     "summary": "draft",
@@ -48976,6 +49047,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "2c37469f7fb03ff2",
+    "title": "MHSanaei/3x-ui Dev build b1c2f8b8",
+    "summary": "Dev build b1c2f8b8",
+    "rawTitle": "Dev build b1c2f8b8",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=b1c2f8b8a617e143aa7c06afabb11fe1e1c9c096\nbuilt=2026-12-15T23:33:39Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-16T02:26:32.870Z",
+    "firstSeenAt": "2026-12-16T02:26:36.840Z",
+    "updatedAt": "2026-12-16T02:26:36.840Z",
+    "hash": "2c37469f7fb03ff2"
   },
   {
     "id": "06d913e9b859a317",
