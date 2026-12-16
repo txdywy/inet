@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1338,
-    "category": "dns_rules"
+    "count": 1339,
+    "category": "client"
   },
   {
     "tag": "geosite",
@@ -61,7 +61,7 @@
   },
   {
     "tag": "sing-box",
-    "count": 145,
+    "count": 146,
     "category": "client"
   },
   {
@@ -176,12 +176,12 @@
   },
   {
     "tag": "hiddify",
-    "count": 46,
+    "count": 47,
     "category": "client"
   },
   {
     "tag": "universal",
-    "count": 46,
+    "count": 47,
     "category": "client"
   },
   {

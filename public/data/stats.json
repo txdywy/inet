@@ -1,10 +1,10 @@
 {
-  "totalItems": 2525,
-  "last24h": 11,
-  "last7d": 62,
+  "totalItems": 2526,
+  "last24h": 12,
+  "last7d": 63,
   "byCategory": {
     "core": 363,
-    "client": 359,
+    "client": 360,
     "router": 34,
     "protocol": 57,
     "dns_rules": 578,
@@ -51,13 +51,13 @@
     },
     {
       "project": "hiddify-next",
-      "count": 51
+      "count": 52
     }
   ],
   "hotTags": [
     {
       "tag": "release",
-      "count": 1338
+      "count": 1339
     },
     {
       "tag": "geosite",
@@ -105,7 +105,7 @@
     },
     {
       "tag": "sing-box",
-      "count": 145
+      "count": 146
     },
     {
       "tag": "vless",
@@ -136,8 +136,8 @@
       "count": 105
     }
   ],
-  "importantCount": 1327,
+  "importantCount": 1328,
   "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-16T17:22:13.115Z"
+  "updatedAt": "2026-12-16T21:08:55.456Z"
 }
