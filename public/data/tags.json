@@ -1,8 +1,8 @@
 [
   {
     "tag": "release",
-    "count": 1343,
-    "category": "dns_rules"
+    "count": 1346,
+    "category": "client"
   },
   {
     "tag": "geosite",
@@ -36,8 +36,8 @@
   },
   {
     "tag": "xray-core",
-    "count": 242,
-    "category": "security"
+    "count": 244,
+    "category": "client"
   },
   {
     "tag": "v2fly",
@@ -46,12 +46,12 @@
   },
   {
     "tag": "panel",
-    "count": 180,
+    "count": 181,
     "category": "ecosystem"
   },
   {
     "tag": "x-ui",
-    "count": 179,
+    "count": 180,
     "category": "security"
   },
   {
@@ -280,6 +280,21 @@
     "category": "client"
   },
   {
+    "tag": "v2raya",
+    "count": 33,
+    "category": "client"
+  },
+  {
+    "tag": "web",
+    "count": 33,
+    "category": "client"
+  },
+  {
+    "tag": "transparent-proxy",
+    "count": 33,
+    "category": "client"
+  },
+  {
     "tag": "Snell",
     "count": 33,
     "category": "protocol"
@@ -288,21 +303,6 @@
     "tag": "xhttp-opts",
     "count": 33,
     "category": "core"
-  },
-  {
-    "tag": "v2raya",
-    "count": 32,
-    "category": "security"
-  },
-  {
-    "tag": "web",
-    "count": 32,
-    "category": "security"
-  },
-  {
-    "tag": "transparent-proxy",
-    "count": 32,
-    "category": "security"
   },
   {
     "tag": "自动构建",
@@ -425,6 +425,16 @@
     "category": "core"
   },
   {
+    "tag": "v2rayn",
+    "count": 19,
+    "category": "client"
+  },
+  {
+    "tag": "windows",
+    "count": 19,
+    "category": "client"
+  },
+  {
     "tag": "desktop",
     "count": 19,
     "category": "client"
@@ -438,16 +448,6 @@
     "tag": "CHACHA20-POLY1305",
     "count": 19,
     "category": "ecosystem"
-  },
-  {
-    "tag": "v2rayn",
-    "count": 18,
-    "category": "client"
-  },
-  {
-    "tag": "windows",
-    "count": 18,
-    "category": "client"
   },
   {
     "tag": "xtls",

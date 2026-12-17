@@ -1,15 +1,15 @@
 {
-  "totalItems": 2530,
-  "last24h": 11,
-  "last7d": 65,
+  "totalItems": 2533,
+  "last24h": 9,
+  "last7d": 66,
   "byCategory": {
     "core": 363,
-    "client": 361,
+    "client": 363,
     "router": 34,
     "protocol": 57,
     "dns_rules": 580,
     "security": 157,
-    "ecosystem": 978,
+    "ecosystem": 979,
     "trend": 0
   },
   "topProjects": [
@@ -19,7 +19,7 @@
     },
     {
       "project": "3x-ui",
-      "count": 260
+      "count": 261
     },
     {
       "project": "mihomo",
@@ -57,7 +57,7 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1343
+      "count": 1346
     },
     {
       "tag": "geosite",
@@ -85,7 +85,7 @@
     },
     {
       "tag": "xray-core",
-      "count": 242
+      "count": 244
     },
     {
       "tag": "v2fly",
@@ -93,11 +93,11 @@
     },
     {
       "tag": "panel",
-      "count": 180
+      "count": 181
     },
     {
       "tag": "x-ui",
-      "count": 179
+      "count": 180
     },
     {
       "tag": "clash",
@@ -136,8 +136,8 @@
       "count": 105
     }
   ],
-  "importantCount": 1332,
+  "importantCount": 1334,
   "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-17T06:00:26.047Z"
+  "updatedAt": "2026-12-17T13:20:55.480Z"
 }

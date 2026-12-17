@@ -1,5 +1,75 @@
 [
   {
+    "id": "69163087ac99d7db",
+    "title": "v2rayA/v2rayA v2.5.18",
+    "summary": "v2.5.18",
+    "rawTitle": "v2.5.18",
+    "rawBody": "## What's Changed\n* chore(deps): bump vue-i18n from 11.4.14 to 11.4.22 in /gui by @dependabot[bot] in https://github.com/v2rayA/v2rayA/pull/2174\n* fix(asset): reject asset names that are paths by @Zakkaus in https://github.com/v2rayA/v2rayA/pull/2189\n* build(core): update klauspost/compress to 1.20.5 by @Zakkaus in https://github.com/v2rayA/v2rayA/pull/2190\n* build(gui): resolve every yarn.lock entry from registry.yarnpkg.com by @Zakkaus in https://github.com/v2rayA/v2rayA/pull/2191\n* chore(deps-dev): bump vite from 6.4.5 to 6.4.6 in /gui by @dependabot[bot] in https://github.com/v2rayA/v2rayA/pull/2192\n* fix(gui): remember the selected proxy group by @Zakkaus in https://github.com/v2rayA/v2rayA/pull/2193\n* fix: terminate the Linux core when its parent dies by @wywywywycloud in https://github.com/v2rayA/v2rayA/pull/2176\n* Prevent false GeoIP and GeoSite warnings during concurrent version checks by @wywywywycloud in https://github.com/v2rayA/v2rayA/pull/2178\n* Restore resolv.conf whenever the DNS hijacker stops by @wywywywycloud in https://github.com/v2rayA/v2rayA/pull/2177\n\n\n**Full Changelog**: https://github.com/v2rayA/v2rayA/compare/v2.5.17...v2.5.18",
+    "sourceType": "github_release",
+    "sourceName": "v2rayA/v2rayA",
+    "sourceUrl": "https://github.com/v2rayA/v2rayA/releases/tag/v2.5.18",
+    "project": "v2rayA",
+    "repo": "v2rayA/v2rayA",
+    "slug": "v2raya",
+    "version": "2.5.18",
+    "category": "client",
+    "tags": [
+      "v2raya",
+      "web",
+      "transparent-proxy",
+      "release"
+    ],
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "importance": 2,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-12-17T12:18:11Z",
+    "fetchedAt": "2026-12-17T13:20:45.202Z",
+    "firstSeenAt": "2026-12-17T13:20:54.128Z",
+    "updatedAt": "2026-12-17T13:20:54.128Z",
+    "hash": "69163087ac99d7db"
+  },
+  {
+    "id": "c800976a41df9054",
+    "title": "2dust/v2rayN 8.0.6",
+    "summary": "8.0.6",
+    "rawTitle": "8.0.6",
+    "rawBody": "",
+    "sourceType": "github_release",
+    "sourceName": "2dust/v2rayN",
+    "sourceUrl": "https://github.com/2dust/v2rayN/releases/tag/8.0.6",
+    "project": "v2rayN",
+    "repo": "2dust/v2rayN",
+    "slug": "v2rayn",
+    "version": "8.0.6",
+    "category": "client",
+    "tags": [
+      "v2rayn",
+      "windows",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "windows"
+    ],
+    "importance": 4,
+    "confidence": 0.7999999999999999,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": false,
+    "publishedAt": "2026-12-17T11:08:24Z",
+    "fetchedAt": "2026-12-17T13:20:43.578Z",
+    "firstSeenAt": "2026-12-17T13:20:53.304Z",
+    "updatedAt": "2026-12-17T13:20:53.304Z",
+    "hash": "c800976a41df9054"
+  },
+  {
     "id": "0a55ce6953738ace",
     "title": "MetaCubeX/meta-rules-dat Release 2026-12-17 10:38",
     "summary": "Release 2026-12-17 10:38",
@@ -49557,6 +49627,40 @@
     "firstSeenAt": "2026-06-25T04:36:16.426Z",
     "updatedAt": "2026-06-25T04:36:16.426Z",
     "hash": "e54a070ca4e6a5bf"
+  },
+  {
+    "id": "884802e310c2d3d6",
+    "title": "MHSanaei/3x-ui Dev build af5ce5ad",
+    "summary": "Dev build af5ce5ad",
+    "rawTitle": "Dev build af5ce5ad",
+    "rawBody": "Rolling development build — installs via the panel's Dev update channel.\n\ncommit=af5ce5ad4b2fa5cff171bab9cfad63ffd4ff653d\nbuilt=2026-12-17T12:57:06Z\n\nAutomated per-commit build from main. Not a stable release.",
+    "sourceType": "github_release",
+    "sourceName": "MHSanaei/3x-ui",
+    "sourceUrl": "https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest",
+    "project": "3x-ui",
+    "repo": "MHSanaei/3x-ui",
+    "slug": "3x-ui",
+    "version": "dev-latest",
+    "category": "ecosystem",
+    "tags": [
+      "x-ui",
+      "panel",
+      "xray-core",
+      "release"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "importance": 4,
+    "confidence": 0.85,
+    "isBreaking": false,
+    "isSecurityRelated": false,
+    "isProtocolRelated": true,
+    "publishedAt": "2026-06-24T16:17:06Z",
+    "fetchedAt": "2026-12-17T13:20:49.650Z",
+    "firstSeenAt": "2026-12-17T13:20:54.969Z",
+    "updatedAt": "2026-12-17T13:20:54.969Z",
+    "hash": "884802e310c2d3d6"
   },
   {
     "id": "64c2b01cce88a1f6",
