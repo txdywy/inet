@@ -1,13 +1,13 @@
 {
-  "totalItems": 2529,
-  "last24h": 14,
+  "totalItems": 2530,
+  "last24h": 11,
   "last7d": 65,
   "byCategory": {
     "core": 363,
     "client": 361,
     "router": 34,
     "protocol": 57,
-    "dns_rules": 579,
+    "dns_rules": 580,
     "security": 157,
     "ecosystem": 978,
     "trend": 0
@@ -31,7 +31,7 @@
     },
     {
       "project": "meta-rules-dat",
-      "count": 230
+      "count": 231
     },
     {
       "project": "Sub-Store",
@@ -57,15 +57,15 @@
   "hotTags": [
     {
       "tag": "release",
-      "count": 1342
+      "count": 1343
     },
     {
       "tag": "geosite",
-      "count": 555
+      "count": 556
     },
     {
       "tag": "mihomo",
-      "count": 470
+      "count": 471
     },
     {
       "tag": "domain-list",
@@ -77,11 +77,11 @@
     },
     {
       "tag": "ruleset",
-      "count": 285
+      "count": 286
     },
     {
       "tag": "geoip",
-      "count": 285
+      "count": 286
     },
     {
       "tag": "xray-core",
@@ -136,8 +136,8 @@
       "count": 105
     }
   ],
-  "importantCount": 1331,
+  "importantCount": 1332,
   "breakingCount": 123,
   "securityCount": 211,
-  "updatedAt": "2026-12-16T23:59:40.930Z"
+  "updatedAt": "2026-12-17T06:00:26.047Z"
 }
